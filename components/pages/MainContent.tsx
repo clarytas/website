@@ -1492,7 +1492,18 @@ export default function MainContent() {
             <li>CourtListener</li>
             <li>ASIC</li>
           </ul>
-          <a href="/integrations/">Data coverage →</a>
+          <a href="/platform/data-coverage/">Data coverage →</a>
+        </div>
+      </section>
+      <section className="sources" aria-label="Who we work with" style={{ borderTop: "0" }}>
+        <div className="wrap sources-in">
+          <span className="sources-l">Who we work with</span>
+          <ul>
+            <li>BDO GCI</li>
+            <li>Maltego</li>
+            <li>OSINT Moldova</li>
+          </ul>
+          <a href="/partners/#relationships">Our relationships →</a>
         </div>
       </section>
       <section className="wf-sec" aria-label="How a Clarytas check works">

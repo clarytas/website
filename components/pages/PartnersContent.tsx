@@ -1,5 +1,6 @@
 import Faq from "@/components/Faq";
 import Workflow from "@/components/Workflow";
+import Relationships from "@/components/Relationships";
 /* Generated from the approved mockup (Partners.html); edit freely. */
 
 export default function PartnersContent() {
@@ -243,6 +244,11 @@ export default function PartnersContent() {
               <span>A named partner manager and joint account planning</span>
             </li>
           </ul>
+        </div>
+      </section>
+      <section className="alt" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
+        <div className="wrap" style={{ paddingTop: "88px", paddingBottom: "88px" }}>
+          <Relationships />
         </div>
       </section>
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>

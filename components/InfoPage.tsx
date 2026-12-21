@@ -1,0 +1,212 @@
+import Link from "next/link";
+import JsonLd from "./JsonLd";
+import Workflow from "./Workflow";
+import OwnershipMap from "./OwnershipMap";
+import LevelFinder from "./LevelFinder";
+import Relationships from "./Relationships";
+import { breadcrumbs } from "@/lib/seo";
+import { INFO, type Info, type Section } from "@/lib/info";
+
+// Layout shared by the Platform, Solutions, Resources and Company sub-pages. Text lives in lib/info.ts.
+const name = (href: string) => {
+  const hit = INFO.find((i) => i.path === href.replace(/\/$/, ""));
+  if (hit) return hit.menu;
+  const known: Record<string, string> = {
+    "/platform": "Claire platform", "/integrations": "Integrations & MCP", "/service-levels": "Service levels", "/partners": "Partners",
+    "/about": "About Clarytas", "/resources/what-ai-cannot-see": "What AI cannot see", "/resources/clean-report": "A clean report is not a complete report",
+    "/resources/identity": "Is this the same person?", "/resources/sources": "Ranking sources in a report",
+  };
+  if (known[href]) return known[href];
+  const last = href.split("/").filter(Boolean).pop() || "";
+  const acr: Record<string, string> = { ubo: "UBO", pep: "PEP", kyc: "KYC", kyb: "KYB", aml: "AML" };
+  if (acr[last]) return acr[last];
+  const label = last.replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
+  return href.startsWith("/glossary/") ? label + " (glossary)" : label;
+};
+
+function Block({ s }: { s: Section }) {
+  switch (s.type) {
+    case "cards":
+      return (
+        <div className="ip-block">
+          <h2 className="ip-h2">{s.title}</h2>
+          {s.intro && <p className="ip-intro">{s.intro}</p>}
+          <div className="ip-cards">
+            {s.items.map((c) => {
+              const inner = (
+                <>
+                  <b>{c.title}</b>
+                  <span>{c.text}</span>
+                  {c.href && <em>Learn more →</em>}
+                </>
+              );
+              return c.href ? (
+                <Link key={c.title} href={c.href} className="ip-card card">{inner}</Link>
+              ) : (
+                <div key={c.title} className="ip-card">{inner}</div>
+              );
+            })}
+          </div>
+        </div>
+      );
+    case "lists":
+      return (
+        <div className="ip-block">
+          {s.title && <h2 className="ip-h2">{s.title}</h2>}
+          <div className="ip-lists" style={{ ["--cols" as string]: Math.min(3, s.items.length) }}>
+            {s.items.map((l) => (
+              <div key={l.title} className="ip-list">
+                <h3>{l.title}</h3>
+                <ul>{l.points.map((p) => <li key={p}>{p}</li>)}</ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      );
+    case "text":
+      return (
+        <div className="ip-block ip-texts">
+          {s.items.map((t) => (
+            <div key={t.title} className="ip-text">
+              <h3>{t.title}</h3>
+              <p>{t.text}</p>
+            </div>
+          ))}
+        </div>
+      );
+    case "steps":
+      return (
+        <div className="ip-block">
+          <h2 className="ip-h2">{s.title}</h2>
+          {s.intro && <p className="ip-intro">{s.intro}</p>}
+          <div style={{ marginTop: "36px" }}>
+            <Workflow label={s.title} steps={s.steps} />
+          </div>
+        </div>
+      );
+    case "table":
+      return (
+        <div className="ip-block">
+          <h2 className="ip-h2">{s.title}</h2>
+          <div className="ip-tablewrap">
+            <table className="ip-table">
+              <thead><tr>{s.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
+              <tbody>
+                {s.rows.map((r) => (
+                  <tr key={r[0]}>{r.map((c, i) => (i === 0 ? <th key={i} scope="row">{c}</th> : <td key={i}>{c}</td>))}</tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      );
+    case "faq":
+      return (
+        <div className="ip-block">
+          <div className="ip-faq">
+            {s.items.map((f) => (
+              <details key={f.q} className="faq">
+                <summary><span>{f.q}</span><span className="pl" aria-hidden="true">+</span></summary>
+                <p>{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      );
+    case "cases":
+      return (
+        <div className="ip-block">
+          <p className="ip-note">{s.note}</p>
+          <div className="ip-cases">
+            {s.items.map((c) => (
+              <article key={c.title} className="ip-case">
+                <span className="eyebrow">{c.tag}</span>
+                <h3>{c.title}</h3>
+                <dl>
+                  <dt>Challenge</dt><dd>{c.challenge}</dd>
+                  <dt>How Claire helped</dt><dd>{c.help}</dd>
+                  <dt>Outcome</dt><dd>{c.outcome}</dd>
+                </dl>
+              </article>
+            ))}
+          </div>
+        </div>
+      );
+    case "widget":
+      return (
+        <div className="ip-block">
+          {s.name === "ownership" && <OwnershipMap />}
+          {s.name === "levels" && <LevelFinder />}
+          {s.name === "relationships" && <Relationships />}
+        </div>
+      );
+  }
+}
+
+export default function InfoPage({ page }: { page: Info }) {
+  const crumbs = [{ name: "Home", path: "/" }];
+  const parts = page.path.split("/").filter(Boolean);
+  if (parts.length > 1) crumbs.push({ name: name("/" + parts[0]), path: "/" + parts[0] });
+  crumbs.push({ name: page.menu, path: page.path });
+  const ld: object[] = [breadcrumbs(crumbs)];
+  for (const s of page.sections)
+    if (s.type === "faq")
+      ld.push({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: s.items.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      });
+  return (
+    <>
+      <JsonLd data={ld} />
+      <section className="ip-hero">
+        <div className="gridbg" aria-hidden="true" style={{ position: "absolute", inset: 0 }} />
+        <div className="wrap ip-hero-in" data-panel={page.panel ? "1" : "0"}>
+          <div className="ip-hero-text">
+            <span className="eyebrow">{page.eyebrow}</span>
+            <h1>{page.h1}</h1>
+            <p>{page.lead}</p>
+            <div className="ip-actions">
+              <Link href={page.cta.href} className="btn-primary">{page.cta.label} ↗</Link>
+            </div>
+          </div>
+          {page.panel && (
+            <div className="panel" role="table" aria-label={page.panel.title}>
+              <div className="panel-head" role="rowgroup"><span role="columnheader">{page.panel.title}</span></div>
+              {page.panel.rows.map(([a, b], i) => (
+                <div key={a} className="panel-row" role="row">
+                  <strong role="cell">{a}</strong>
+                  <span role="cell" className={"tone-" + (page.panel?.tone?.[i] || "")}>{b}</span>
+                </div>
+              ))}
+              {page.panel.note && <div className="panel-foot">{page.panel.note}</div>}
+            </div>
+          )}
+        </div>
+      </section>
+      <div className="wrap ip-body">
+        {page.sections.map((s, i) => <Block key={i} s={s} />)}
+        {page.related.length > 0 && (
+          <nav className="ip-related" aria-label="Related pages">
+            <h2>Related pages</h2>
+            <div>
+              {page.related.map((r) => (
+                <Link key={r} href={r + "/"} className="ip-rel card">{name(r)} →</Link>
+              ))}
+            </div>
+          </nav>
+        )}
+      </div>
+      <section className="ip-cta">
+        <div className="wrap">
+          <h2>See Clarytas on <b>your own subject.</b></h2>
+          <p>A live walkthrough with our team.</p>
+          <div className="ip-actions" style={{ justifyContent: "center" }}>
+            <Link href="/contact/" className="btn-primary">Request a demo ↗</Link>
+            <Link href="/service-levels/" className="btn-ghost">Compare service levels</Link>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

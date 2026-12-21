@@ -1,4 +1,5 @@
 import Faq from "@/components/Faq";
+import LevelFinder from "@/components/LevelFinder";
 /* Generated from the approved mockup (ServiceLevels.html); edit freely. */
 
 export default function ServiceLevelsContent() {
@@ -252,6 +253,11 @@ export default function ServiceLevelsContent() {
               </ul>
             </div>
           </div>
+        </div>
+      </section>
+      <section className="alt" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
+        <div className="wrap" style={{ paddingTop: "88px", paddingBottom: "88px" }}>
+          <LevelFinder />
         </div>
       </section>
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
