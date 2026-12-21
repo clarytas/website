@@ -2,6 +2,7 @@
 import { useHomeAnimations } from "@/lib/home/useHomeAnimations";
 import Workflow from "@/components/Workflow";
 import LogoMarquee from "@/components/LogoMarquee";
+import Pillars from "@/components/Pillars";
 /* Generated from the approved mockup (Main.html); edit freely. */
 
 export default function MainContent() {
@@ -1659,6 +1660,7 @@ export default function MainContent() {
           </div>
         </div>
       </section>
+      <Pillars />
       <section id="report" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
         <div
           className="wrap"

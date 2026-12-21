@@ -1,4 +1,5 @@
 import Workflow from "@/components/Workflow";
+import Pillars from "@/components/Pillars";
 /* Generated from the approved mockup (Platform.html); edit freely. */
 
 export default function PlatformContent() {
@@ -529,6 +530,7 @@ export default function PlatformContent() {
           </div>
         </div>
       </section>
+      <Pillars />
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
