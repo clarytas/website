@@ -311,7 +311,8 @@ main h2{letter-spacing:-.035em!important}
 @keyframes lm-run{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.lm-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}.lm-row[aria-hidden]{display:none}}
 .card:has(> .co-logo){position:relative}
-.co-logo{position:absolute;top:24px;right:24px;height:28px;width:auto;max-width:96px;object-fit:contain;opacity:.9}
+.co-logo{position:absolute;top:24px;right:24px;height:28px;width:auto;max-width:78px;object-fit:contain;opacity:.9}
+.co-logo[src$='academia-osint.svg']{height:36px;top:20px;right:20px}
 /* framed2 */
 ul:has(> li > .mk){background:#FFFFFF;border:1px solid rgba(27,58,107,.12);border-radius:18px;padding:28px 30px!important;box-shadow:0 1px 2px rgba(11,23,54,.04)}
 [style*="border:1px"] ul:has(> li > .mk),.card ul:has(> li > .mk),.navyband ul:has(> li > .mk){background:none;border:0;border-radius:0;padding:0!important;box-shadow:none}

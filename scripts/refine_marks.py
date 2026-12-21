@@ -59,7 +59,7 @@ import os
 ab = f"{root}/components/pages/AboutContent.tsx"
 s = open(ab).read()
 s = s.replace("Part of Clarytas Group. One-line description to confirm.", "Detect. Explain. Report. Part of Clarytas Group.")
-CO = {"Clarytas": "/brand/clarytas-mark.png", "Vector": "/logos/vector.png", "Academia OSINT": "/logos/academia-osint.png"}
+CO = {"Clarytas": "/brand/clarytas-mark.png", "Vector": "/logos/vector.png", "Academia OSINT": "/logos/academia-osint.svg"}
 for name, src in CO.items():
     if not os.path.exists(f"{root}/public{src}"):
         continue
@@ -68,7 +68,7 @@ for name, src in CO.items():
 open(ab, "w").write(s)
 s = open(g).read()
 if ".co-logo" not in s:
-    open(g, "a").write(".card:has(> .co-logo){position:relative}\n.co-logo{position:absolute;top:24px;right:24px;height:28px;width:auto;max-width:96px;object-fit:contain;opacity:.9}\n")
+    open(g, "a").write(".card:has(> .co-logo){position:relative}\n.co-logo{position:absolute;top:24px;right:24px;height:28px;width:auto;max-width:78px;object-fit:contain;opacity:.9}\n.co-logo[src$='academia-osint.svg']{height:36px;top:20px;right:20px}\n")
 
 # frame loose text: lists with check marks and info-page text blocks become cards
 s = open(g).read()
