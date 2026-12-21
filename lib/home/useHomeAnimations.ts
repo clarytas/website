@@ -154,7 +154,7 @@ export function useHomeAnimations() {
       setFpPaused(true);
       setRwPaused(true);
     }
-    const scene = fp.current ? startScene(fp.current, reduce, () => {}) : null;
+    const scene = fp.current ? startScene(fp.current, reduce) : null;
     let world: Country[] | null = null;
     const view = { lon: REG_STEPS[0].lon, lat: REG_STEPS[0].lat };
     let smallLon = 20;
