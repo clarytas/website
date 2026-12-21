@@ -58,7 +58,7 @@ if ".lm{" not in s:
 import os
 ab = f"{root}/components/pages/AboutContent.tsx"
 s = open(ab).read()
-s = s.replace("Part of Clarytas Group. One-line description to confirm.", "Part of Clarytas Group.")
+s = s.replace("Part of Clarytas Group. One-line description to confirm.", "Detect. Explain. Report. Part of Clarytas Group.")
 CO = {"Clarytas": "/brand/clarytas-mark.png", "Vector": "/logos/vector.png", "Academia OSINT": "/logos/academia-osint.png"}
 for name, src in CO.items():
     if not os.path.exists(f"{root}/public{src}"):

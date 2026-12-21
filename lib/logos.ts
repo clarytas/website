@@ -7,6 +7,6 @@ export const LOGOS: LogoItem[] = [
   { name: "Globalworth", logo: "/logos/globalworth.png", h: 40 },
   { name: "Integrity Risk International", logo: "/logos/integrity-risk-international.png", h: 38 },
   { name: "Carstens Consulting Global", logo: "/logos/carstens-consulting.png", h: 48 },
-  { name: "Vector AI", logo: null },
+  { name: "Vector AI", logo: "/logos/vector.png", h: 30 },
   { name: "Academia OSINT", logo: null },
 ];
