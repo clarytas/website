@@ -25,3 +25,31 @@ g = f"{root}/app/globals.css"
 s = open(g).read()
 if ".mk{" not in s:
     open(g, "a").write(css)
+
+# homepage: replace the two text strips with a running logo band
+mc = f"{root}/components/pages/MainContent.tsx"
+s = open(mc).read()
+a = s.find('<section className="sources" aria-label="Selected integrated sources">')
+b = s.find('<section className="wf-sec"')
+if a > 0 and b > a:
+    s = s[:a] + "<LogoMarquee />\n      " + s[b:]
+    s = s.replace('import Workflow from "@/components/Workflow";', 'import Workflow from "@/components/Workflow";\nimport LogoMarquee from "@/components/LogoMarquee";', 1)
+    open(mc, "w").write(s)
+    print("refine_marks: logo marquee")
+css2 = """
+.lm{border-top:1px solid rgba(27,58,107,.10);border-bottom:1px solid rgba(27,58,107,.10);background:#FFFFFF;padding:26px 0 30px}
+.lm-l{margin:0 0 16px;text-align:center;font-size:13px;letter-spacing:.04em;color:#64748B}
+.lm-view{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.lm-track{display:flex;width:max-content;animation:lm-run 38s linear infinite}
+.lm:hover .lm-track{animation-play-state:paused}
+.lm-row{display:flex;align-items:center;gap:72px;margin:0;padding:0 36px;list-style:none}
+.lm-row li{display:flex;align-items:center;height:40px;white-space:nowrap}
+.lm-row img{display:block;width:auto;max-width:180px;object-fit:contain;filter:grayscale(1);opacity:.72;transition:filter .2s,opacity .2s}
+.lm-row li:hover img{filter:none;opacity:1}
+.lm-word{font-size:22px;font-weight:600;letter-spacing:-.02em;color:#334155;opacity:.78}
+@keyframes lm-run{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.lm-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}.lm-row[aria-hidden]{display:none}}
+"""
+s = open(g).read()
+if ".lm{" not in s:
+    open(g, "a").write(css2)

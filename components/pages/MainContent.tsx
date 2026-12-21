@@ -1,6 +1,7 @@
 "use client";
 import { useHomeAnimations } from "@/lib/home/useHomeAnimations";
 import Workflow from "@/components/Workflow";
+import LogoMarquee from "@/components/LogoMarquee";
 /* Generated from the approved mockup (Main.html); edit freely. */
 
 export default function MainContent() {
@@ -1454,30 +1455,7 @@ export default function MainContent() {
           </div>
         </div>
       </section>
-      <section className="sources" aria-label="Selected integrated sources">
-        <div className="wrap sources-in">
-          <span className="sources-l">Selected integrated sources</span>
-          <ul>
-            <li>OpenCorporates</li>
-            <li>PACER</li>
-            <li>SEC EDGAR</li>
-            <li>CourtListener</li>
-            <li>ASIC</li>
-          </ul>
-          <a href="/platform/data-coverage/">Data coverage →</a>
-        </div>
-      </section>
-      <section className="sources" aria-label="Who we work with" style={{ borderTop: "0" }}>
-        <div className="wrap sources-in">
-          <span className="sources-l">Who we work with</span>
-          <ul>
-            <li>BDO GCI</li>
-            <li>Maltego</li>
-            <li>OSINT Moldova</li>
-          </ul>
-          <a href="/partners/#relationships">Our relationships →</a>
-        </div>
-      </section>
+      <LogoMarquee />
       <section className="wf-sec" aria-label="How a Clarytas check works">
         <div className="wrap" style={{ paddingTop: "64px", paddingBottom: "64px" }}>
           <Workflow label="How a Clarytas check works" steps={[{"icon": "search", "title": "Query the records", "text": "Litigation, sanctions, PEP and corporate registries, not just web mentions."}, {"icon": "link", "title": "Connect the findings", "text": "Claire links people, companies and events into one subject file."}, {"icon": "check", "title": "Verify with an analyst", "text": "Compliance professionals review findings before they reach you."}, {"icon": "doc", "title": "Deliver a sourced report", "text": "Numbered footnotes link every claim to its source."}]} />

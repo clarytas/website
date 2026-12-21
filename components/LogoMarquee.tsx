@@ -1,0 +1,32 @@
+import { LOGOS } from "@/lib/logos";
+
+function Row({ hidden }: { hidden?: boolean }) {
+  return (
+    <ul className="lm-row" aria-hidden={hidden ? "true" : undefined}>
+      {LOGOS.map((l) => (
+        <li key={l.name}>
+          {l.logo ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={l.logo} alt={hidden ? "" : l.name} style={{ height: `${l.h ?? 30}px` }} />
+          ) : (
+            <span className="lm-word">{l.name}</span>
+          )}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export default function LogoMarquee() {
+  return (
+    <section className="lm" aria-label="Who we work with">
+      <p className="lm-l">Who we work with</p>
+      <div className="lm-view">
+        <div className="lm-track">
+          <Row />
+          <Row hidden />
+        </div>
+      </div>
+    </section>
+  );
+}
