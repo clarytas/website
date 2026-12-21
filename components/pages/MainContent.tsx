@@ -1,5 +1,6 @@
 "use client";
 import { useHomeAnimations } from "@/lib/home/useHomeAnimations";
+import Workflow from "@/components/Workflow";
 /* Generated from the approved mockup (Main.html); edit freely. */
 
 export default function MainContent() {
@@ -143,56 +144,12 @@ export default function MainContent() {
               }}
               aria-hidden="true"
             >
-              <img
-                src="/brand/fingerprint.webp"
-                alt=""
-                style={{
-                  position: "absolute",
-                  inset: "0",
-                  width: "100%",
-                  height: "100%",
-                  filter: "drop-shadow(0 0 24px rgba(47,123,255,.35))",
-                }}
-              />
               <canvas
                 ref={v.fpRef}
                 width="1320"
                 height="1320"
                 style={{ position: "relative", width: "100%", height: "100%", display: "block" }}
               ></canvas>
-            </div>
-            <div
-              style={{
-                position: "absolute",
-                left: "0",
-                bottom: "0",
-                zIndex: "2",
-                display: "flex",
-                alignItems: "center",
-                gap: "12px",
-                fontFamily: "var(--font-mono), monospace",
-                fontSize: "11px",
-                letterSpacing: ".12em",
-                color: "#64748B",
-              }}
-            >
-              <span>FIG. 01 · IDENTITY SCAN</span>
-              <button
-                onClick={v.toggleFp}
-                aria-label={v.fpLabel}
-                style={{
-                  width: "44px",
-                  height: "44px",
-                  borderRadius: "50%",
-                  border: "1px solid rgba(27,58,107,.3)",
-                  background: "rgba(255,255,255,.85)",
-                  color: "#334155",
-                  fontSize: "13px",
-                  cursor: "pointer",
-                }}
-              >
-                {v.fpIcon}
-              </button>
             </div>
           </div>
         </div>
@@ -1538,47 +1495,9 @@ export default function MainContent() {
           <a href="/integrations/">Data coverage →</a>
         </div>
       </section>
-      <section
-        style={{ borderTop: "1px solid rgba(27,58,107,.08)", borderBottom: "1px solid rgba(27,58,107,.08)" }}
-      >
-        <div
-          className="wrap"
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))",
-            gap: "32px",
-            paddingTop: "56px",
-            paddingBottom: "56px",
-          }}
-        >
-          <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>01</span>
-            <span style={{ fontSize: "16px", fontWeight: "500", color: "#0B1736" }}>Direct database access</span>
-            <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-              Litigation, sanctions, PEP and corporate registries, not just web mentions.
-            </span>
-          </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>02</span>
-            <span style={{ fontSize: "16px", fontWeight: "500", color: "#0B1736" }}>Human-verified</span>
-            <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-              Compliance professionals review findings before they reach you.
-            </span>
-          </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>03</span>
-            <span style={{ fontSize: "16px", fontWeight: "500", color: "#0B1736" }}>Sourced findings</span>
-            <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-              Numbered footnotes link every claim to its source.
-            </span>
-          </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>04</span>
-            <span style={{ fontSize: "16px", fontWeight: "500", color: "#0B1736" }}>Built for deal teams</span>
-            <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-              For private equity, venture, compliance teams and boutique consultancies.
-            </span>
-          </div>
+      <section className="wf-sec" aria-label="How a Clarytas check works">
+        <div className="wrap" style={{ paddingTop: "64px", paddingBottom: "64px" }}>
+          <Workflow label="How a Clarytas check works" steps={[{"icon": "search", "title": "Query the records", "text": "Litigation, sanctions, PEP and corporate registries, not just web mentions."}, {"icon": "link", "title": "Connect the findings", "text": "Claire links people, companies and events into one subject file."}, {"icon": "check", "title": "Verify with an analyst", "text": "Compliance professionals review findings before they reach you."}, {"icon": "doc", "title": "Deliver a sourced report", "text": "Numbered footnotes link every claim to its source."}]} />
         </div>
       </section>
       <section id="platform" style={{ position: "relative", paddingTop: "120px", paddingBottom: "120px" }}>

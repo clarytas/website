@@ -1,4 +1,5 @@
 import Faq from "@/components/Faq";
+import Workflow from "@/components/Workflow";
 /* Generated from the approved mockup (Partners.html); edit freely. */
 
 export default function PartnersContent() {
@@ -264,62 +265,7 @@ export default function PartnersContent() {
               From first call to first client
             </h2>
           </div>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "28px" }}>
-            <div
-              style={{
-                flex: "1 1 260px",
-                borderTop: "2px solid #22B8D6",
-                paddingTop: "20px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "10px",
-              }}
-            >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#2457E8", fontSize: "13px" }}>
-                Step 1
-              </span>
-              <h3 style={{ margin: "0", fontSize: "21px", fontWeight: "400", color: "#0B1736" }}>Apply</h3>
-              <p style={{ margin: "0", color: "#475569", lineHeight: "1.6" }}>
-                Tell us about your firm, your clients and the programme that fits.
-              </p>
-            </div>
-            <div
-              style={{
-                flex: "1 1 260px",
-                borderTop: "2px solid rgba(27,58,107,.2)",
-                paddingTop: "20px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "10px",
-              }}
-            >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#2457E8", fontSize: "13px" }}>
-                Step 2
-              </span>
-              <h3 style={{ margin: "0", fontSize: "21px", fontWeight: "400", color: "#0B1736" }}>Get set up</h3>
-              <p style={{ margin: "0", color: "#475569", lineHeight: "1.6" }}>
-                We agree terms, train your team and give you partner access to the platform.
-              </p>
-            </div>
-            <div
-              style={{
-                flex: "1 1 260px",
-                borderTop: "2px solid rgba(27,58,107,.2)",
-                paddingTop: "20px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "10px",
-              }}
-            >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#2457E8", fontSize: "13px" }}>
-                Step 3
-              </span>
-              <h3 style={{ margin: "0", fontSize: "21px", fontWeight: "400", color: "#0B1736" }}>Grow together</h3>
-              <p style={{ margin: "0", color: "#475569", lineHeight: "1.6" }}>
-                Joint pitches, co-branded material and a named partner manager.
-              </p>
-            </div>
-          </div>
+          <Workflow label="From first call to first client" steps={[{"icon": "user", "title": "Apply", "text": "Tell us about your firm, your clients and the programme that fits."}, {"icon": "gear", "title": "Get set up", "text": "We agree terms, train your team and give you partner access to the platform."}, {"icon": "grow", "title": "Grow together", "text": "Joint pitches, co-branded material and a named partner manager."}]} />
         </div>
       </section>
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>

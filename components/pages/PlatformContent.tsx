@@ -1,3 +1,4 @@
+import Workflow from "@/components/Workflow";
 /* Generated from the approved mockup (Platform.html); edit freely. */
 
 export default function PlatformContent() {
@@ -386,96 +387,7 @@ export default function PlatformContent() {
               Five steps, one subject file
             </h2>
           </div>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
-            <div
-              style={{
-                flex: "1 1 180px",
-                border: "1px solid rgba(27,58,107,.14)",
-                borderRadius: "16px",
-                padding: "20px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "6px",
-                background: "#FFFFFF",
-              }}
-            >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>1</span>
-              <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Search</b>
-              <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>Enter a company or person</span>
-            </div>
-            <div
-              style={{
-                flex: "1 1 180px",
-                border: "1px solid rgba(27,58,107,.14)",
-                borderRadius: "16px",
-                padding: "20px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "6px",
-                background: "#FFFFFF",
-              }}
-            >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>2</span>
-              <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Cross-check</b>
-              <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>
-                AI queries every source in parallel
-              </span>
-            </div>
-            <div
-              style={{
-                flex: "1 1 180px",
-                border: "1px solid rgba(27,58,107,.14)",
-                borderRadius: "16px",
-                padding: "20px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "6px",
-                background: "#FFFFFF",
-              }}
-            >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>3</span>
-              <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Verify</b>
-              <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>
-                A certified analyst confirms findings
-              </span>
-            </div>
-            <div
-              style={{
-                flex: "1 1 180px",
-                border: "1px solid rgba(27,58,107,.14)",
-                borderRadius: "16px",
-                padding: "20px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "6px",
-                background: "#FFFFFF",
-              }}
-            >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>4</span>
-              <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Report</b>
-              <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>
-                Sourced report, ready to file
-              </span>
-            </div>
-            <div
-              style={{
-                flex: "1 1 180px",
-                border: "1px solid rgba(27,58,107,.14)",
-                borderRadius: "16px",
-                padding: "20px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "6px",
-                background: "#FFFFFF",
-              }}
-            >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>5</span>
-              <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Monitor</b>
-              <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>
-                Alerts when anything changes
-              </span>
-            </div>
-          </div>
+          <Workflow label="Five steps, one subject file" steps={[{"icon": "search", "title": "Search", "text": "Enter a company or person"}, {"icon": "link", "title": "Cross-check", "text": "AI queries every source in parallel"}, {"icon": "check", "title": "Verify", "text": "A certified analyst confirms findings"}, {"icon": "doc", "title": "Report", "text": "Sourced report, ready to file"}, {"icon": "bell", "title": "Monitor", "text": "Alerts when anything changes"}]} />
         </div>
       </section>
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>

@@ -3,69 +3,10 @@
 // (small globe in the sample report, big globe in "Regulatory Map & Watch").
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
 import { REG_STEPS, BASE_RISK } from "./regwatch";
+import { startScene } from "./heroScene";
 
 type Country = { n: string; rings: Float32Array[] };
 const D = Math.PI / 180;
-
-function buildFingerprint(): HTMLCanvasElement {
-  const S = 1320;
-  const b = document.createElement("canvas");
-  b.width = S;
-  b.height = S;
-  const a = b.getContext("2d")!;
-  a.fillStyle = "rgba(27,58,107,0.10)";
-  for (let x = 30; x < S; x += 40) for (let y = 30; y < S; y += 40) a.fillRect(x, y, 2, 2);
-  a.translate(S / 2, S / 2 + 20);
-  a.rotate(-0.22);
-  let sd = 7;
-  const rnd = () => (sd = (sd * 48271) % 2147483647) / 2147483647;
-  for (let k = 0; k < 40; k++) {
-    const r = 18 + k * 10.5;
-    const step = 6.4 / (r + 70);
-    for (let th = -Math.PI; th < Math.PI; th += step) {
-      let x = r * 0.86 * Math.sin(th);
-      let y = -r * Math.cos(th);
-      if (Math.cos(th) < 0) y *= 1 + Math.min(1.6, 260 / (r + 40));
-      x += 30 * Math.sin(y / 130 + k * 0.04) + 12 * Math.cos(y / 61);
-      y += 20 * Math.sin(x / 105 - k * 0.06);
-      if ((x / 380) ** 2 + (y / 500) ** 2 > 1 || rnd() < 0.02) continue;
-      const al = 0.55 + rnd() * 0.45;
-      a.fillStyle = "rgba(27,58,107," + al.toFixed(2) + ")";
-      a.beginPath();
-      a.arc(x, y, 2.8 + rnd() * 1.6, 0, 6.3);
-      a.fill();
-    }
-  }
-  return b;
-}
-
-function drawFingerprint(c: HTMLCanvasElement, base: HTMLCanvasElement, t: number) {
-  const g = c.getContext("2d")!;
-  const S = 1320;
-  g.clearRect(0, 0, S, S);
-  g.drawImage(base, 0, 0);
-  const y = S / 2 + 470 * Math.sin(t);
-  g.save();
-  g.globalCompositeOperation = "source-atop";
-  const band = g.createLinearGradient(0, y - 140, 0, y);
-  band.addColorStop(0, "rgba(14,165,200,0)");
-  band.addColorStop(1, "rgba(14,165,200,0.95)");
-  g.fillStyle = band;
-  g.fillRect(0, y - 140, S, 140);
-  g.restore();
-  const gl = g.createLinearGradient(0, y - 70, 0, y);
-  gl.addColorStop(0, "rgba(14,165,200,0)");
-  gl.addColorStop(1, "rgba(14,165,200,0.18)");
-  g.fillStyle = gl;
-  g.fillRect(250, y - 70, 820, 70);
-  g.fillStyle = "#22B8D6";
-  g.shadowColor = "#22B8D6";
-  g.shadowBlur = 18;
-  g.fillRect(250, y, 820, 2);
-  g.shadowBlur = 0;
-  g.fillRect(246, y - 8, 4, 18);
-  g.fillRect(1070, y - 8, 4, 18);
-}
 
 type GlobeOpt = { hi?: Record<string, string>; pins?: number[][]; col?: string; pulse?: number };
 
@@ -213,8 +154,7 @@ export function useHomeAnimations() {
       setFpPaused(true);
       setRwPaused(true);
     }
-    const base = buildFingerprint();
-    let t = 0;
+    const scene = fp.current ? startScene(fp.current, reduce, () => {}) : null;
     let world: Country[] | null = null;
     const view = { lon: REG_STEPS[0].lon, lat: REG_STEPS[0].lat };
     let smallLon = 20;
@@ -226,14 +166,9 @@ export function useHomeAnimations() {
         world = raw.map(([n, rings]) => ({ n, rings: rings.map((r) => Float32Array.from(r, (x) => x * D)) }));
       })
       .catch(() => {});
-    if (fp.current) drawFingerprint(fp.current, base, t);
     const timer = window.setInterval(() => {
       if (document.hidden) return;
       const s = st.current;
-      if (!s.fpPaused && fp.current) {
-        t += 0.018;
-        drawFingerprint(fp.current, base, t);
-      }
       if (!world) return;
       const now = performance.now();
       if (!s.rwT0) s.rwT0 = now;
@@ -258,6 +193,7 @@ export function useHomeAnimations() {
     }, 33);
     return () => {
       alive = false;
+      scene?.destroy();
       window.clearInterval(timer);
     };
   }, []);
