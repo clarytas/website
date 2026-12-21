@@ -53,3 +53,30 @@ css2 = """
 s = open(g).read()
 if ".lm{" not in s:
     open(g, "a").write(css2)
+
+# About: small group logos in the corner of "Three companies, one standard" cards
+import os
+ab = f"{root}/components/pages/AboutContent.tsx"
+s = open(ab).read()
+s = s.replace("Part of Clarytas Group. One-line description to confirm.", "Part of Clarytas Group.")
+CO = {"Clarytas": "/brand/clarytas-mark.png", "Vector": "/logos/vector.png", "Academia OSINT": "/logos/academia-osint.png"}
+for name, src in CO.items():
+    if not os.path.exists(f"{root}/public{src}"):
+        continue
+    h3 = re.compile(r'(<h3 style=\{\{ margin: "0", fontSize: "19px"[^>]*>\s*' + re.escape(name) + r'\s*</h3>)')
+    s = h3.sub(lambda m: f'<img className="co-logo" src="{src}" alt="" />\n              ' + m.group(1), s, count=1)
+open(ab, "w").write(s)
+s = open(g).read()
+if ".co-logo" not in s:
+    open(g, "a").write(".card:has(> .co-logo){position:relative}\n.co-logo{position:absolute;top:24px;right:24px;height:28px;width:auto;max-width:96px;object-fit:contain;opacity:.9}\n")
+
+# frame loose text: lists with check marks and info-page text blocks become cards
+s = open(g).read()
+if "/* framed2 */" not in s:
+    open(g, "a").write("""/* framed2 */
+ul:has(> li > .mk){background:#FFFFFF;border:1px solid rgba(27,58,107,.12);border-radius:18px;padding:28px 30px!important;box-shadow:0 1px 2px rgba(11,23,54,.04)}
+[style*="border:1px"] ul:has(> li > .mk),.card ul:has(> li > .mk),.navyband ul:has(> li > .mk){background:none;border:0;border-radius:0;padding:0!important;box-shadow:none}
+.ip-text{background:#FFFFFF;border:1px solid rgba(27,58,107,.12);border-radius:18px;padding:28px 30px;box-shadow:0 1px 2px rgba(11,23,54,.04)}
+.ip-texts{gap:20px!important}
+@media (min-width:900px){ul:has(> li:nth-child(6) > .mk):not([style*="border:1px"] ul){display:grid!important;grid-template-columns:1fr 1fr;column-gap:40px}}
+""")

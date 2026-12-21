@@ -110,6 +110,7 @@ export default function AboutContent() {
                 gap: "12px",
               }}
             >
+              <img className="co-logo" src="/brand/clarytas-mark.png" alt="" />
               <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Clarytas
               </h3>
@@ -136,7 +137,7 @@ export default function AboutContent() {
                 Vector
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Part of Clarytas Group. One-line description to confirm.
+                Part of Clarytas Group.
               </p>
               <a
                 href="https://vectorai.ro"
