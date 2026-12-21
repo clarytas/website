@@ -18,6 +18,14 @@ const EDGES: [number, number][] = [
   [0, 9], [9, 4], [9, 5], [0, 10], [10, 7], [10, 6], [1, 10], [2, 0],
 ];
 const FLAG = 9;
+// red-flag nodes in the risk-review stage: node, label, label side (1 = right, -1 = left), dy
+const FLAGS: [number, string, number, number][] = [
+  [9, "Sanctions · OFAC SDN match", 1, -22],
+  [2, "PEP · Tier 2", 1, -20],
+  [7, "Litigation · 3 cases", 1, 24],
+  [4, "Adverse media · 2 articles", -1, -26],
+];
+const FLAGSET = new Set(FLAGS.map((f) => f[0]));
 const S = 1320; // size of the fingerprint picture buffer (covers the 600 x 600 box)
 
 function rng(seed: number) {
@@ -174,7 +182,7 @@ export function startScene(canvas: HTMLCanvasElement, reduce: boolean): Scene {
         g.globalAlpha = Math.min(1, (mm - 0.55) / 0.35) * 0.9;
         g.lineWidth = 1;
         for (const [a, b] of EDGES) {
-          const hot = stage === 2 && (a === FLAG || b === FLAG);
+          const hot = stage === 2 && (FLAGSET.has(a) || FLAGSET.has(b));
           g.strokeStyle = hot ? "rgba(229,72,77,.75)" : "rgba(31,91,255,.5)";
           g.beginPath();
           g.moveTo(NODES[a][0] + m.x * 10, NODES[a][1] + m.y * 8);
@@ -190,7 +198,7 @@ export function startScene(canvas: HTMLCanvasElement, reduce: boolean): Scene {
         const X = fx + (p.tx + m.x * 10 - fx) * e + p.bx * burst + p.z * m.x * 12 * burst;
         const Y = fy + (p.ty + m.y * 8 - fy) * e + p.by * burst;
         let key: string;
-        if (stage === 2 && p.node === FLAG && mm > 0.8) key = "rgba(229,72,77,.9)";
+        if (stage === 2 && FLAGSET.has(p.node) && mm > 0.8) key = "rgba(229,72,77,.9)";
         else if (mm > 0.5) key = "rgba(31,91,255," + (((p.c >= 100 ? p.c - 100 : p.c) / 10) * 0.9).toFixed(1) + ")";
         else if (p.c >= 100) key = "rgba(27,58,107," + ((p.c - 100) / 10).toFixed(1) + ")";
         else key = "rgba(110,165,254," + (p.c / 10).toFixed(1) + ")";
@@ -205,25 +213,32 @@ export function startScene(canvas: HTMLCanvasElement, reduce: boolean): Scene {
         g.fill(path);
       }
       if (stage === 2 && mm > 0.8) {
-        const [nx, ny] = NODES[FLAG];
-        const X = nx + m.x * 10, Y = ny + m.y * 8;
-        const ph = (t * 0.9) % 1;
-        g.strokeStyle = `rgba(229,72,77,${(0.6 * (1 - ph)).toFixed(2)})`;
-        g.lineWidth = 1.5;
-        g.beginPath();
-        g.arc(X, Y, 18 + ph * 26, 0, 6.2832);
-        g.stroke();
         g.font = "600 11px var(--font-inter), system-ui, sans-serif";
-        const label = "Sanctions match · review";
-        const w = g.measureText(label).width + 20;
-        g.fillStyle = "rgba(255,255,255,.95)";
-        g.strokeStyle = "rgba(229,72,77,.5)";
-        g.beginPath();
-        g.roundRect(X + 24, Y - 34, w, 24, 12);
-        g.fill();
-        g.stroke();
-        g.fillStyle = "#B42318";
-        g.fillText(label, X + 34, Y - 18);
+        FLAGS.forEach(([node, label, side, dy], i) => {
+          const a = Math.max(0, Math.min(1, ((performance.now() - stageT) / 1000 - 0.3 - i * 0.45) / 0.4));
+          if (a <= 0) return;
+          const [nx, ny] = NODES[node];
+          const X = nx + m.x * 10, Y = ny + m.y * 8;
+          const ph = (t * 0.9 + i * 0.25) % 1;
+          g.globalAlpha = a;
+          g.strokeStyle = `rgba(229,72,77,${(0.6 * (1 - ph)).toFixed(2)})`;
+          g.lineWidth = 1.5;
+          g.beginPath();
+          g.arc(X, Y, 14 + ph * 22, 0, 6.2832);
+          g.stroke();
+          const w = g.measureText(label).width + 20;
+          const bx = side > 0 ? X + 18 : X - 18 - w;
+          const by = Y + dy - 12;
+          g.fillStyle = "rgba(255,255,255,.96)";
+          g.strokeStyle = "rgba(229,72,77,.5)";
+          g.beginPath();
+          g.roundRect(bx, by, w, 24, 12);
+          g.fill();
+          g.stroke();
+          g.fillStyle = "#B42318";
+          g.fillText(label, bx + 10, by + 16);
+          g.globalAlpha = 1;
+        });
       }
     }
     // scan line (identity scan only)
