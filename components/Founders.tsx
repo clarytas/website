@@ -1,7 +1,7 @@
 // Founders on the About page. Photos live in public/team/.
 const FOUNDERS = [
+  { name: "Bryan Rosenthal", role: "CEO & Co-founder", photo: "/team/bryan-rosenthal.jpg" },
   { name: "Adrian Dorogan", role: "Co-founder", photo: "/team/adrian-dorogan.jpg" },
-  { name: "Bryan Rosenthal", role: "Co-founder", photo: "/team/bryan-rosenthal.jpg" },
 ];
 
 export default function Founders() {

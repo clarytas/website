@@ -6,7 +6,7 @@
 //   $TO   = the inbox that receives the messages
 //   $FROM = an address on the clarytas.com domain (so the email passes SPF/DKIM on this server)
 
-$TO   = 'contact@clarytas.com';
+$TO   = 'office@clarytas.com';
 $FROM = 'website@clarytas.com';
 
 header('Content-Type: application/json; charset=utf-8');
