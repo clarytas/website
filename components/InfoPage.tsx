@@ -149,6 +149,17 @@ export default function InfoPage({ page }: { page: Info }) {
   if (parts.length > 1) crumbs.push({ name: name("/" + parts[0]), path: "/" + parts[0] });
   crumbs.push({ name: page.menu, path: page.path });
   const ld: object[] = [breadcrumbs(crumbs)];
+  if (page.path.startsWith("/solutions/") || page.path.startsWith("/platform/"))
+    ld.push({
+      "@context": "https://schema.org",
+      "@type": "Service",
+      name: page.h1.replace(/\.$/, ""),
+      description: page.description,
+      serviceType: page.menu,
+      provider: { "@type": "Organization", name: "Clarytas", url: "https://clarytas.com" },
+      areaServed: ["Europe", "United States", "Worldwide"],
+      url: `https://clarytas.com${page.path}/`,
+    });
   for (const s of page.sections)
     if (s.type === "faq")
       ld.push({
