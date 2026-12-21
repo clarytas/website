@@ -54,9 +54,7 @@ export default function DocPage({ doc, kind }: { doc: Doc; kind: "article" | "te
       <div className="gridbg" style={{ position: "absolute", inset: 0, height: "520px", zIndex: -1 }} aria-hidden="true" />
       <div className="orb" style={{ width: "520px", height: "520px", right: "-160px", top: "-140px", background: "rgba(31,91,255,.28)", zIndex: -1 }} aria-hidden="true" />
       <div className="wrap" style={{ maxWidth: "860px", paddingTop: "64px", paddingBottom: "96px" }}>
-        <nav aria-label="Breadcrumb" style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#7F93B8", marginBottom: "28px" }}>
-          <Link href="/" style={{ color: "#7F93B8" }}>HOME</Link> / <Link href={`${base}/`} style={{ color: "#7F93B8" }}>{section.toUpperCase()}</Link>
-        </nav>
+        
         <h1 style={{ margin: 0, fontWeight: 300, fontSize: "clamp(34px, 5vw, 52px)", lineHeight: 1.08, letterSpacing: "-0.03em", color: "#FFFFFF" }}>{doc.title}</h1>
         {doc.description && (
           <p style={{ margin: "20px 0 0", fontSize: "19px", lineHeight: 1.6, color: "#A7B5CF", fontWeight: 300 }}>{doc.description}</p>
