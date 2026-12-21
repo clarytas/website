@@ -9,12 +9,12 @@ const bot: React.CSSProperties = {
   alignSelf: "flex-start",
   maxWidth: "88%",
   background: "rgba(255,255,255,.05)",
-  border: "1px solid rgba(160,190,255,.14)",
+  border: "1px solid rgba(27,58,107,.14)",
   borderRadius: "14px 14px 14px 4px",
   padding: "10px 12px",
   fontSize: "14px",
   lineHeight: 1.5,
-  color: "#E8EEFA",
+  color: "#0B1736",
 };
 const you: React.CSSProperties = {
   alignSelf: "flex-end",
@@ -28,9 +28,9 @@ const you: React.CSSProperties = {
 };
 const chip: React.CSSProperties = {
   textAlign: "left",
-  background: "rgba(94,227,245,.06)",
-  border: "1px solid rgba(94,227,245,.28)",
-  color: "#DDF7FB",
+  background: "rgba(14,165,200,.06)",
+  border: "1px solid rgba(14,165,200,.28)",
+  color: "#0E7490",
   borderRadius: "999px",
   padding: "8px 12px",
   font: "13px var(--font-inter), system-ui, sans-serif",
@@ -84,25 +84,25 @@ export default function Assistant() {
             maxHeight: "calc(100vh - 120px)",
             display: "flex",
             flexDirection: "column",
-            background: "rgba(8,14,36,.98)",
-            border: "1px solid rgba(160,190,255,.2)",
+            background: "rgba(255,255,255,.98)",
+            border: "1px solid rgba(27,58,107,.2)",
             borderRadius: "20px",
-            boxShadow: "0 40px 100px rgba(0,0,0,.6), 0 0 0 1px rgba(94,227,245,.06)",
+            boxShadow: "0 40px 100px rgba(0,0,0,.6), 0 0 0 1px rgba(14,165,200,.06)",
             overflow: "hidden",
           }}
         >
-          <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "14px 16px", borderBottom: "1px solid rgba(160,190,255,.12)" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "14px 16px", borderBottom: "1px solid rgba(27,58,107,.12)" }}>
             <span style={{ width: "32px", height: "32px", borderRadius: "50%", background: "rgba(36,87,232,.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
               <img src="/brand/clarytas-mark.png" alt="" width={20} height={20} />
             </span>
             <span style={{ display: "flex", flexDirection: "column", lineHeight: 1.25 }}>
               <b style={{ fontSize: "14.5px", fontWeight: 600 }}>Ask Clarytas</b>
-              <span style={{ fontSize: "12px", color: "#8FA0C2" }}>Instant answers · a person follows up</span>
+              <span style={{ fontSize: "12px", color: "#64748B" }}>Instant answers · a person follows up</span>
             </span>
             <button
               onClick={() => setOpen(false)}
               aria-label="Close assistant"
-              style={{ marginLeft: "auto", width: "40px", height: "40px", borderRadius: "50%", border: "1px solid rgba(160,190,255,.2)", background: "transparent", color: "#C9D4E6", cursor: "pointer", fontSize: "16px" }}
+              style={{ marginLeft: "auto", width: "40px", height: "40px", borderRadius: "50%", border: "1px solid rgba(27,58,107,.2)", background: "transparent", color: "#334155", cursor: "pointer", fontSize: "16px" }}
             >
               ×
             </button>
@@ -112,7 +112,7 @@ export default function Assistant() {
               <div key={i} style={m.you ? you : bot}>
                 <span>{m.text}</span>
                 {m.href && (
-                  <Link href={m.href} onClick={() => setOpen(false)} style={{ display: "block", marginTop: "8px", color: "#5EE3F5", fontWeight: 500 }}>
+                  <Link href={m.href} onClick={() => setOpen(false)} style={{ display: "block", marginTop: "8px", color: "#0891B2", fontWeight: 500 }}>
                     {m.link} →
                   </Link>
                 )}
@@ -132,7 +132,7 @@ export default function Assistant() {
               const q = text.trim();
               if (q) ask(q);
             }}
-            style={{ display: "flex", gap: "8px", padding: "12px", borderTop: "1px solid rgba(160,190,255,.12)" }}
+            style={{ display: "flex", gap: "8px", padding: "12px", borderTop: "1px solid rgba(27,58,107,.12)" }}
           >
             <label htmlFor="a-input" className="sr-only">
               Your question
@@ -160,9 +160,9 @@ export default function Assistant() {
           height: "52px",
           padding: "0 20px 0 8px",
           borderRadius: "999px",
-          border: "1px solid rgba(94,227,245,.35)",
-          background: "rgba(8,14,36,.92)",
-          color: "#FFFFFF",
+          border: "1px solid rgba(14,165,200,.35)",
+          background: "rgba(255,255,255,.92)",
+          color: "#0B1736",
           font: "500 14.5px var(--font-inter), system-ui, sans-serif",
           cursor: "pointer",
           boxShadow: "0 12px 40px rgba(31,91,255,.35)",

@@ -7,7 +7,7 @@ export default function PostCard({ post }: { post: Doc }) {
     <Link
       href={`/resources/${post.slug}/`}
       className="card"
-      style={{ border: "1px solid rgba(160,190,255,.12)", borderRadius: "16px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px", color: "inherit" }}
+      style={{ border: "1px solid rgba(27,58,107,.12)", borderRadius: "16px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px", color: "inherit" }}
     >
       {post.image ? (
         <img src={post.image} alt="" loading="lazy" style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover", borderRadius: "10px", display: "block" }} />
@@ -16,11 +16,11 @@ export default function PostCard({ post }: { post: Doc }) {
           <span>{post.category || "Insights"}</span>
         </div>
       )}
-      <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#7F93B8" }}>
+      <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#64748B" }}>
         {(post.category || "Insights").toUpperCase()} · {formatDate(post.date)}
       </span>
-      <span style={{ color: "#FFFFFF", fontSize: "17px", lineHeight: 1.4 }}>{post.title}</span>
-      {post.description && <span style={{ color: "#A7B5CF", fontSize: "14.5px", lineHeight: 1.55 }}>{post.description}</span>}
+      <span style={{ color: "#0B1736", fontSize: "17px", lineHeight: 1.4 }}>{post.title}</span>
+      {post.description && <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: 1.55 }}>{post.description}</span>}
     </Link>
   );
 }

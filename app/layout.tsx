@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   icons: { icon: "/brand/clarytas-mark.png", apple: "/brand/clarytas-mark.png" },
 };
 
-export const viewport: Viewport = { themeColor: "#03081A", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#F7F9FC", width: "device-width", initialScale: 1 };
 
 const org = {
   "@context": "https://schema.org",
@@ -43,7 +43,7 @@ const org = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${inter.variable} ${mono.variable}`}>
-      <body style={{ margin: 0, background: "#03081A" }}>
+      <body style={{ margin: 0, background: "#F7F9FC" }}>
         <a href="#main" className="skip">Skip to content</a>
         <SiteShell>
           <Header />

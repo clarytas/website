@@ -4,7 +4,7 @@ import { useState } from "react";
 // The form posts to /contact.php (public/contact.php), a small PHP script on the same hosting
 // that emails the message to the Clarytas team. No third-party service is involved.
 
-const label = { fontSize: "14px", color: "#C9D4E6" } as const;
+const label = { fontSize: "14px", color: "#334155" } as const;
 const field = { display: "flex", flexDirection: "column", gap: "8px" } as const;
 const row = { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "16px" } as const;
 
@@ -31,17 +31,17 @@ export default function ContactForm() {
       <div role="status" style={{ display: "flex", flexDirection: "column", gap: "14px", alignItems: "flex-start", padding: "40px 0" }}>
         <span
           aria-hidden="true"
-          style={{ width: "52px", height: "52px", borderRadius: "50%", background: "rgba(94,227,245,.14)", color: "#5EE3F5", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px" }}
+          style={{ width: "52px", height: "52px", borderRadius: "50%", background: "rgba(14,165,200,.14)", color: "#0891B2", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px" }}
         >
           ✓
         </span>
-        <h2 style={{ margin: 0, fontSize: "30px", fontWeight: 300, color: "#FFFFFF" }}>Thank you. We have your message.</h2>
-        <p style={{ margin: 0, color: "#A7B5CF", lineHeight: 1.6 }}>
+        <h2 style={{ margin: 0, fontSize: "30px", fontWeight: 300, color: "#0B1736" }}>Thank you. We have your message.</h2>
+        <p style={{ margin: 0, color: "#475569", lineHeight: 1.6 }}>
           A member of our team will get back to you by email. If it is urgent, ask the assistant in the corner of the page.
         </p>
         <button
           onClick={() => setState("idle")}
-          style={{ marginTop: "8px", border: "1px solid rgba(160,190,255,.25)", background: "transparent", color: "#E8EEFA", padding: "12px 20px", borderRadius: "999px", font: "500 15px var(--font-inter), system-ui, sans-serif", cursor: "pointer" }}
+          style={{ marginTop: "8px", border: "1px solid rgba(27,58,107,.25)", background: "transparent", color: "#0B1736", padding: "12px 20px", borderRadius: "999px", font: "500 15px var(--font-inter), system-ui, sans-serif", cursor: "pointer" }}
         >
           Send another message
         </button>
@@ -89,14 +89,14 @@ export default function ContactForm() {
         <label htmlFor="c-website">Website</label>
         <input id="c-website" name="website" type="text" tabIndex={-1} autoComplete="off" />
       </div>
-      <label htmlFor="c-ok" style={{ display: "flex", gap: "10px", alignItems: "flex-start", fontSize: "14px", color: "#A7B5CF", lineHeight: 1.5 }}>
+      <label htmlFor="c-ok" style={{ display: "flex", gap: "10px", alignItems: "flex-start", fontSize: "14px", color: "#475569", lineHeight: 1.5 }}>
         <input id="c-ok" name="consent" value="yes" type="checkbox" required style={{ width: "20px", height: "20px", margin: "1px 0 0", accentColor: "#1F5BFF" }} />
         <span>
           I agree that Clarytas may use these details to reply to my request. See our <a href="/privacy/">privacy notice</a>.
         </span>
       </label>
       {state === "error" && (
-        <p role="alert" style={{ margin: 0, color: "#FFB4B4", fontSize: "14px", lineHeight: 1.5 }}>
+        <p role="alert" style={{ margin: 0, color: "#DC2626", fontSize: "14px", lineHeight: 1.5 }}>
           We could not send your message just now. Please try again in a minute, or ask the assistant in the corner of the page.
         </p>
       )}

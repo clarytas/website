@@ -15,7 +15,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
     <div
       ref={root}
       onMouseMove={onMove}
-      style={{ color: "#E8EEFA", background: "#03081A", width: "100%", minHeight: "100vh", overflow: "hidden", position: "relative", isolation: "isolate" }}
+      style={{ color: "#0B1736", background: "#F7F9FC", width: "100%", minHeight: "100vh", overflow: "hidden", position: "relative", isolation: "isolate" }}
     >
       <div className="glow" aria-hidden="true" style={{ position: "absolute", inset: 0, zIndex: -1, pointerEvents: "none" }} />
       <div className="gridhi" aria-hidden="true" style={{ position: "absolute", inset: 0, zIndex: -1, pointerEvents: "none" }} />

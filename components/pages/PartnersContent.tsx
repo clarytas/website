@@ -27,7 +27,7 @@ export default function PartnersContent() {
                 fontSize: "54px",
                 lineHeight: "1.06",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
               }}
             >
               Grow with Clarytas
@@ -37,7 +37,7 @@ export default function PartnersContent() {
                 margin: "0",
                 fontSize: "18px",
                 lineHeight: "1.6",
-                color: "#A7B5CF",
+                color: "#475569",
                 maxWidth: "640px",
                 fontWeight: "300",
               }}
@@ -63,8 +63,8 @@ export default function PartnersContent() {
               <a
                 href="#programmes"
                 style={{
-                  border: "1px solid rgba(160,190,255,.25)",
-                  color: "#E8EEFA",
+                  border: "1px solid rgba(27,58,107,.25)",
+                  color: "#0B1736",
                   fontSize: "15px",
                   fontWeight: "500",
                   padding: "14px 26px",
@@ -77,7 +77,7 @@ export default function PartnersContent() {
           </div>
         </div>
       </section>
-      <section id="programmes" style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section id="programmes" style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
@@ -90,7 +90,7 @@ export default function PartnersContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
                 maxWidth: "820px",
               }}
             >
@@ -101,8 +101,8 @@ export default function PartnersContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -110,10 +110,10 @@ export default function PartnersContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Referral partners
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 For consultants, advisers and firms who meet clients with due diligence needs. Introduce a client, we
                 run the sale and delivery, and you earn a share of the revenue.
               </p>
@@ -121,8 +121,8 @@ export default function PartnersContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -130,10 +130,10 @@ export default function PartnersContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Reseller and value-added partners
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 For risk consultancies and compliance service firms. Sell Clarytas under your own brand or bundle it
                 with your services, with partner pricing and analyst support.
               </p>
@@ -141,8 +141,8 @@ export default function PartnersContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -150,10 +150,10 @@ export default function PartnersContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Technology partners
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 For software vendors and data providers. Connect your product to Clarytas through MCP and integrations,
                 and offer screening inside your own workflow.
               </p>
@@ -161,8 +161,8 @@ export default function PartnersContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -170,10 +170,10 @@ export default function PartnersContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Training partners
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 For universities, associations and training providers. Co-deliver investigator and compliance training
                 with Academia OSINT, part of Clarytas Group.
               </p>
@@ -181,7 +181,7 @@ export default function PartnersContent() {
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
@@ -194,7 +194,7 @@ export default function PartnersContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
                 maxWidth: "820px",
               }}
             >
@@ -211,32 +211,32 @@ export default function PartnersContent() {
               gap: "14px",
             }}
           >
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>Partner pricing and revenue share on every client</span>
             </li>
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>Sales enablement: demo access, decks and sample reports</span>
             </li>
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>Analyst support from certified Clarytas investigators</span>
             </li>
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>Co-marketing with Clarytas, Vector and Academia OSINT</span>
             </li>
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>A named partner manager and joint account planning</span>
@@ -244,7 +244,7 @@ export default function PartnersContent() {
           </ul>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
@@ -257,7 +257,7 @@ export default function PartnersContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
                 maxWidth: "820px",
               }}
             >
@@ -268,61 +268,61 @@ export default function PartnersContent() {
             <div
               style={{
                 flex: "1 1 260px",
-                borderTop: "2px solid #5EE3F5",
+                borderTop: "2px solid #22B8D6",
                 paddingTop: "20px",
                 display: "flex",
                 flexDirection: "column",
                 gap: "10px",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#5EE3F5", fontSize: "13px" }}>
+              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#0891B2", fontSize: "13px" }}>
                 Step 1
               </span>
-              <h3 style={{ margin: "0", fontSize: "21px", fontWeight: "400", color: "#FFFFFF" }}>Apply</h3>
-              <p style={{ margin: "0", color: "#A7B5CF", lineHeight: "1.6" }}>
+              <h3 style={{ margin: "0", fontSize: "21px", fontWeight: "400", color: "#0B1736" }}>Apply</h3>
+              <p style={{ margin: "0", color: "#475569", lineHeight: "1.6" }}>
                 Tell us about your firm, your clients and the programme that fits.
               </p>
             </div>
             <div
               style={{
                 flex: "1 1 260px",
-                borderTop: "2px solid rgba(160,190,255,.2)",
+                borderTop: "2px solid rgba(27,58,107,.2)",
                 paddingTop: "20px",
                 display: "flex",
                 flexDirection: "column",
                 gap: "10px",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#5EE3F5", fontSize: "13px" }}>
+              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#0891B2", fontSize: "13px" }}>
                 Step 2
               </span>
-              <h3 style={{ margin: "0", fontSize: "21px", fontWeight: "400", color: "#FFFFFF" }}>Get set up</h3>
-              <p style={{ margin: "0", color: "#A7B5CF", lineHeight: "1.6" }}>
+              <h3 style={{ margin: "0", fontSize: "21px", fontWeight: "400", color: "#0B1736" }}>Get set up</h3>
+              <p style={{ margin: "0", color: "#475569", lineHeight: "1.6" }}>
                 We agree terms, train your team and give you partner access to the platform.
               </p>
             </div>
             <div
               style={{
                 flex: "1 1 260px",
-                borderTop: "2px solid rgba(160,190,255,.2)",
+                borderTop: "2px solid rgba(27,58,107,.2)",
                 paddingTop: "20px",
                 display: "flex",
                 flexDirection: "column",
                 gap: "10px",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#5EE3F5", fontSize: "13px" }}>
+              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#0891B2", fontSize: "13px" }}>
                 Step 3
               </span>
-              <h3 style={{ margin: "0", fontSize: "21px", fontWeight: "400", color: "#FFFFFF" }}>Grow together</h3>
-              <p style={{ margin: "0", color: "#A7B5CF", lineHeight: "1.6" }}>
+              <h3 style={{ margin: "0", fontSize: "21px", fontWeight: "400", color: "#0B1736" }}>Grow together</h3>
+              <p style={{ margin: "0", color: "#475569", lineHeight: "1.6" }}>
                 Joint pitches, co-branded material and a named partner manager.
               </p>
             </div>
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
@@ -335,14 +335,14 @@ export default function PartnersContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
                 maxWidth: "820px",
               }}
             >
               Partner questions
             </h2>
           </div>
-          <div style={{ borderTop: "1px solid rgba(160,190,255,.12)" }}>
+          <div style={{ borderTop: "1px solid rgba(27,58,107,.12)" }}>
             <Faq path="/partners" />
           </div>
         </div>
@@ -350,7 +350,7 @@ export default function PartnersContent() {
       <section
         style={{
           position: "relative",
-          borderTop: "1px solid rgba(160,190,255,.08)",
+          borderTop: "1px solid rgba(27,58,107,.08)",
           paddingTop: "110px",
           paddingBottom: "110px",
         }}
@@ -379,7 +379,7 @@ export default function PartnersContent() {
               lineHeight: "1.08",
               fontWeight: "300",
               letterSpacing: "-0.03em",
-              color: "#FFFFFF",
+              color: "#0B1736",
               maxWidth: "760px",
             }}
           >
@@ -389,7 +389,7 @@ export default function PartnersContent() {
             style={{
               margin: "0",
               fontSize: "18px",
-              color: "#A7B5CF",
+              color: "#475569",
               maxWidth: "600px",
               lineHeight: "1.6",
               fontWeight: "300",
@@ -415,8 +415,8 @@ export default function PartnersContent() {
             <a
               href="/contact"
               style={{
-                border: "1px solid rgba(160,190,255,.25)",
-                color: "#E8EEFA",
+                border: "1px solid rgba(27,58,107,.25)",
+                color: "#0B1736",
                 fontSize: "15px",
                 fontWeight: "500",
                 padding: "14px 26px",

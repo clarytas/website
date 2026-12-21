@@ -17,8 +17,8 @@ export default function Page() {
       <div className="gridbg" style={{ position: "absolute", inset: 0, height: "520px", zIndex: -1 }} aria-hidden="true" />
       <div className="wrap" style={{ display: "flex", flexDirection: "column", gap: "40px" }}>
         <div style={{ display: "flex", flexDirection: "column", gap: "20px", maxWidth: "760px" }}>
-          <h1 style={{ margin: 0, fontWeight: 300, fontSize: "54px", lineHeight: 1.06, letterSpacing: "-0.03em", color: "#FFFFFF" }}>Due diligence glossary</h1>
-          <p style={{ margin: 0, fontSize: "18px", lineHeight: 1.6, color: "#A7B5CF", fontWeight: 300 }}>
+          <h1 style={{ margin: 0, fontWeight: 300, fontSize: "54px", lineHeight: 1.06, letterSpacing: "-0.03em", color: "#0B1736" }}>Due diligence glossary</h1>
+          <p style={{ margin: 0, fontSize: "18px", lineHeight: 1.6, color: "#475569", fontWeight: 300 }}>
             Short, sourced definitions of the terms compliance teams and investigators use every day.
           </p>
         </div>
@@ -28,10 +28,10 @@ export default function Page() {
               key={t.slug}
               href={`/glossary/${t.slug}/`}
               className="card"
-              style={{ border: "1px solid rgba(160,190,255,.12)", background: "rgba(255,255,255,.02)", borderRadius: "18px", padding: "24px", display: "flex", flexDirection: "column", gap: "10px", color: "inherit" }}
+              style={{ border: "1px solid rgba(27,58,107,.12)", background: "#FFFFFF", borderRadius: "18px", padding: "24px", display: "flex", flexDirection: "column", gap: "10px", color: "inherit" }}
             >
-              <span style={{ color: "#FFFFFF", fontSize: "19px", fontWeight: 500 }}>{t.title}</span>
-              <span style={{ color: "#A7B5CF", fontSize: "15px", lineHeight: 1.55 }}>{t.description}</span>
+              <span style={{ color: "#0B1736", fontSize: "19px", fontWeight: 500 }}>{t.title}</span>
+              <span style={{ color: "#475569", fontSize: "15px", lineHeight: 1.55 }}>{t.description}</span>
             </Link>
           ))}
         </div>

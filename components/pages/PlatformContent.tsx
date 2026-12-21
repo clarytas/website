@@ -26,7 +26,7 @@ export default function PlatformContent() {
                 fontSize: "54px",
                 lineHeight: "1.06",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
               }}
             >
               One workspace, from first search to final report
@@ -36,7 +36,7 @@ export default function PlatformContent() {
                 margin: "0",
                 fontSize: "18px",
                 lineHeight: "1.6",
-                color: "#A7B5CF",
+                color: "#475569",
                 maxWidth: "640px",
                 fontWeight: "300",
               }}
@@ -62,8 +62,8 @@ export default function PlatformContent() {
               <a
                 href="/#report"
                 style={{
-                  border: "1px solid rgba(160,190,255,.25)",
-                  color: "#E8EEFA",
+                  border: "1px solid rgba(27,58,107,.25)",
+                  color: "#0B1736",
                   fontSize: "15px",
                   fontWeight: "500",
                   padding: "14px 26px",
@@ -80,11 +80,11 @@ export default function PlatformContent() {
           >
             <div
               style={{
-                background: "linear-gradient(180deg, #0B1430, #070D22)",
-                border: "1px solid rgba(160,190,255,.16)",
+                background: "linear-gradient(180deg, #EEF3FB, #FFFFFF)",
+                border: "1px solid rgba(27,58,107,.16)",
                 borderRadius: "22px",
                 padding: "26px",
-                boxShadow: "0 40px 120px rgba(0,0,0,.45), 0 0 0 1px rgba(94,227,245,.05)",
+                boxShadow: "0 40px 120px rgba(15,30,70,.12), 0 0 0 1px rgba(14,165,200,.05)",
                 position: "relative",
                 overflow: "hidden",
               }}
@@ -93,8 +93,8 @@ export default function PlatformContent() {
               <div style={{ display: "flex", alignItems: "center", gap: "12px", paddingBottom: "14px" }}>
                 <img src="/brand/clarytas-mark.png" alt="" style={{ width: "30px", height: "30px" }} />
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#FFFFFF" }}>Clarytas platform</b>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Six modules, one subject file</span>
+                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#0B1736" }}>Clarytas platform</b>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Six modules, one subject file</span>
                 </span>
               </div>
               <div
@@ -103,7 +103,7 @@ export default function PlatformContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -111,8 +111,8 @@ export default function PlatformContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#0891B2",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -123,8 +123,8 @@ export default function PlatformContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Sanctions</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>OFAC · EU · UK · UN</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Sanctions</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>OFAC · EU · UK · UN</span>
                 </span>
                 <span
                   className="dot"
@@ -133,7 +133,7 @@ export default function PlatformContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "0.0s",
                   }}
                   aria-hidden="true"
@@ -145,7 +145,7 @@ export default function PlatformContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -153,8 +153,8 @@ export default function PlatformContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#0891B2",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -165,8 +165,8 @@ export default function PlatformContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>PEP</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Officials and relatives</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>PEP</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Officials and relatives</span>
                 </span>
                 <span
                   className="dot"
@@ -175,7 +175,7 @@ export default function PlatformContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "0.3s",
                   }}
                   aria-hidden="true"
@@ -187,7 +187,7 @@ export default function PlatformContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -195,8 +195,8 @@ export default function PlatformContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#0891B2",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -207,8 +207,8 @@ export default function PlatformContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Adverse media</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Global news sources</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Adverse media</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Global news sources</span>
                 </span>
                 <span
                   className="dot"
@@ -217,7 +217,7 @@ export default function PlatformContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "0.6s",
                   }}
                   aria-hidden="true"
@@ -229,7 +229,7 @@ export default function PlatformContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -237,8 +237,8 @@ export default function PlatformContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#0891B2",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -249,8 +249,8 @@ export default function PlatformContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Litigation</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Court records</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Litigation</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Court records</span>
                 </span>
                 <span
                   className="dot"
@@ -259,7 +259,7 @@ export default function PlatformContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "0.9s",
                   }}
                   aria-hidden="true"
@@ -271,7 +271,7 @@ export default function PlatformContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -279,8 +279,8 @@ export default function PlatformContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#0891B2",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -291,8 +291,8 @@ export default function PlatformContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Registry &amp; UBO</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Ownership chain</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Registry &amp; UBO</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Ownership chain</span>
                 </span>
                 <span
                   className="dot"
@@ -301,7 +301,7 @@ export default function PlatformContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "1.2s",
                   }}
                   aria-hidden="true"
@@ -313,7 +313,7 @@ export default function PlatformContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -321,8 +321,8 @@ export default function PlatformContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#0891B2",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -333,8 +333,8 @@ export default function PlatformContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Regulatory</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Enforcement and licences</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Regulatory</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licences</span>
                 </span>
                 <span
                   className="dot"
@@ -343,7 +343,7 @@ export default function PlatformContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "1.5s",
                   }}
                   aria-hidden="true"
@@ -356,17 +356,17 @@ export default function PlatformContent() {
                   justifyContent: "space-between",
                   alignItems: "center",
                   fontSize: "13px",
-                  color: "#A7B5CF",
+                  color: "#475569",
                 }}
               >
                 <span>Verified by a certified analyst</span>
-                <span style={{ color: "#5EE3F5" }}>L2</span>
+                <span style={{ color: "#0891B2" }}>L2</span>
               </div>
             </div>
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
@@ -379,7 +379,7 @@ export default function PlatformContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
                 maxWidth: "820px",
               }}
             >
@@ -390,95 +390,95 @@ export default function PlatformContent() {
             <div
               style={{
                 flex: "1 1 180px",
-                border: "1px solid rgba(160,190,255,.14)",
+                border: "1px solid rgba(27,58,107,.14)",
                 borderRadius: "16px",
                 padding: "20px",
                 display: "flex",
                 flexDirection: "column",
                 gap: "6px",
-                background: "rgba(255,255,255,.02)",
+                background: "#FFFFFF",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#5EE3F5" }}>1</span>
-              <b style={{ fontWeight: "500", color: "#FFFFFF", fontSize: "17px" }}>Search</b>
-              <span style={{ color: "#A7B5CF", fontSize: "14.5px", lineHeight: "1.5" }}>Enter a company or person</span>
+              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>1</span>
+              <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Search</b>
+              <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>Enter a company or person</span>
             </div>
             <div
               style={{
                 flex: "1 1 180px",
-                border: "1px solid rgba(160,190,255,.14)",
+                border: "1px solid rgba(27,58,107,.14)",
                 borderRadius: "16px",
                 padding: "20px",
                 display: "flex",
                 flexDirection: "column",
                 gap: "6px",
-                background: "rgba(255,255,255,.02)",
+                background: "#FFFFFF",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#5EE3F5" }}>2</span>
-              <b style={{ fontWeight: "500", color: "#FFFFFF", fontSize: "17px" }}>Cross-check</b>
-              <span style={{ color: "#A7B5CF", fontSize: "14.5px", lineHeight: "1.5" }}>
+              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>2</span>
+              <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Cross-check</b>
+              <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>
                 AI queries every source in parallel
               </span>
             </div>
             <div
               style={{
                 flex: "1 1 180px",
-                border: "1px solid rgba(160,190,255,.14)",
+                border: "1px solid rgba(27,58,107,.14)",
                 borderRadius: "16px",
                 padding: "20px",
                 display: "flex",
                 flexDirection: "column",
                 gap: "6px",
-                background: "rgba(255,255,255,.02)",
+                background: "#FFFFFF",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#5EE3F5" }}>3</span>
-              <b style={{ fontWeight: "500", color: "#FFFFFF", fontSize: "17px" }}>Verify</b>
-              <span style={{ color: "#A7B5CF", fontSize: "14.5px", lineHeight: "1.5" }}>
+              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>3</span>
+              <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Verify</b>
+              <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>
                 A certified analyst confirms findings
               </span>
             </div>
             <div
               style={{
                 flex: "1 1 180px",
-                border: "1px solid rgba(160,190,255,.14)",
+                border: "1px solid rgba(27,58,107,.14)",
                 borderRadius: "16px",
                 padding: "20px",
                 display: "flex",
                 flexDirection: "column",
                 gap: "6px",
-                background: "rgba(255,255,255,.02)",
+                background: "#FFFFFF",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#5EE3F5" }}>4</span>
-              <b style={{ fontWeight: "500", color: "#FFFFFF", fontSize: "17px" }}>Report</b>
-              <span style={{ color: "#A7B5CF", fontSize: "14.5px", lineHeight: "1.5" }}>
+              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>4</span>
+              <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Report</b>
+              <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>
                 Sourced report, ready to file
               </span>
             </div>
             <div
               style={{
                 flex: "1 1 180px",
-                border: "1px solid rgba(160,190,255,.14)",
+                border: "1px solid rgba(27,58,107,.14)",
                 borderRadius: "16px",
                 padding: "20px",
                 display: "flex",
                 flexDirection: "column",
                 gap: "6px",
-                background: "rgba(255,255,255,.02)",
+                background: "#FFFFFF",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#5EE3F5" }}>5</span>
-              <b style={{ fontWeight: "500", color: "#FFFFFF", fontSize: "17px" }}>Monitor</b>
-              <span style={{ color: "#A7B5CF", fontSize: "14.5px", lineHeight: "1.5" }}>
+              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>5</span>
+              <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Monitor</b>
+              <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>
                 Alerts when anything changes
               </span>
             </div>
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
@@ -491,7 +491,7 @@ export default function PlatformContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
                 maxWidth: "820px",
               }}
             >
@@ -502,8 +502,8 @@ export default function PlatformContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -511,10 +511,10 @@ export default function PlatformContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 AI Screening
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Adverse media, sanctions, PEP, litigation and corporate records in one run. Every finding is numbered
                 and linked to its source.
               </p>
@@ -522,8 +522,8 @@ export default function PlatformContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -531,18 +531,18 @@ export default function PlatformContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Monitoring
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Ongoing re-screening of counterparties, with alerts when lists, courts or news change.
               </p>
             </div>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -550,18 +550,18 @@ export default function PlatformContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Bulk Screening
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Upload a list and screen a whole portfolio or supplier base at once, ranked by risk.
               </p>
             </div>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -569,18 +569,18 @@ export default function PlatformContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Case Management
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Assign checks, review and record decisions, with a full audit trail.
               </p>
             </div>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -588,18 +588,18 @@ export default function PlatformContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Regulatory Map &amp; Watch
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 AML laws, FATF and EU high-risk lists for 209 jurisdictions, with changes tracked as they land.
               </p>
             </div>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -607,17 +607,17 @@ export default function PlatformContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Claire AI
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Your research assistant: ask about a subject in plain English and get answers with sources.
               </p>
             </div>
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
@@ -630,7 +630,7 @@ export default function PlatformContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
                 maxWidth: "820px",
               }}
             >
@@ -647,38 +647,38 @@ export default function PlatformContent() {
               gap: "14px",
             }}
           >
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>International sanctions lists: OFAC, EU, UK, UN and others</span>
             </li>
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>Politically exposed persons and their relatives and associates</span>
             </li>
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>Global adverse media, researched in the source language</span>
             </li>
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>Court, litigation and insolvency records</span>
             </li>
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>Corporate registries, shareholders and beneficial owners</span>
             </li>
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>Regulators’ enforcement actions and licences</span>
@@ -689,7 +689,7 @@ export default function PlatformContent() {
       <section
         style={{
           position: "relative",
-          borderTop: "1px solid rgba(160,190,255,.08)",
+          borderTop: "1px solid rgba(27,58,107,.08)",
           paddingTop: "110px",
           paddingBottom: "110px",
         }}
@@ -718,7 +718,7 @@ export default function PlatformContent() {
               lineHeight: "1.08",
               fontWeight: "300",
               letterSpacing: "-0.03em",
-              color: "#FFFFFF",
+              color: "#0B1736",
               maxWidth: "760px",
             }}
           >
@@ -728,7 +728,7 @@ export default function PlatformContent() {
             style={{
               margin: "0",
               fontSize: "18px",
-              color: "#A7B5CF",
+              color: "#475569",
               maxWidth: "600px",
               lineHeight: "1.6",
               fontWeight: "300",
@@ -754,8 +754,8 @@ export default function PlatformContent() {
             <a
               href="/contact"
               style={{
-                border: "1px solid rgba(160,190,255,.25)",
-                color: "#E8EEFA",
+                border: "1px solid rgba(27,58,107,.25)",
+                color: "#0B1736",
                 fontSize: "15px",
                 fontWeight: "500",
                 padding: "14px 26px",

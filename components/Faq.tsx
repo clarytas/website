@@ -9,14 +9,14 @@ export default function Faq({ path }: { path: string }) {
   return (
     <div>
       {items.map((it) => (
-        <details key={it.q} className="faq" style={{ borderBottom: "1px solid rgba(160,190,255,.12)", padding: "20px 0" }}>
-          <summary style={{ display: "flex", justifyContent: "space-between", gap: "20px", fontSize: "18px", color: "#FFFFFF", fontWeight: 400, minHeight: "32px", alignItems: "center" }}>
+        <details key={it.q} className="faq" style={{ borderBottom: "1px solid rgba(27,58,107,.12)", padding: "20px 0" }}>
+          <summary style={{ display: "flex", justifyContent: "space-between", gap: "20px", fontSize: "18px", color: "#0B1736", fontWeight: 400, minHeight: "32px", alignItems: "center" }}>
             <h3 style={{ margin: 0, fontSize: "18px", fontWeight: 400 }}>{it.q}</h3>
-            <span className="pl" aria-hidden="true" style={{ fontSize: "22px", color: "#5EE3F5" }}>
+            <span className="pl" aria-hidden="true" style={{ fontSize: "22px", color: "#0891B2" }}>
               +
             </span>
           </summary>
-          <p style={{ margin: "14px 0 0", fontSize: "16px", lineHeight: 1.65, color: "#A7B5CF", maxWidth: "860px" }}>{it.a}</p>
+          <p style={{ margin: "14px 0 0", fontSize: "16px", lineHeight: 1.65, color: "#475569", maxWidth: "860px" }}>{it.a}</p>
         </details>
       ))}
       <JsonLd

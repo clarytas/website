@@ -13,7 +13,7 @@ function buildFingerprint(): HTMLCanvasElement {
   b.width = S;
   b.height = S;
   const a = b.getContext("2d")!;
-  a.fillStyle = "rgba(130,165,255,0.10)";
+  a.fillStyle = "rgba(27,58,107,0.10)";
   for (let x = 30; x < S; x += 40) for (let y = 30; y < S; y += 40) a.fillRect(x, y, 2, 2);
   a.translate(S / 2, S / 2 + 20);
   a.rotate(-0.22);
@@ -30,7 +30,7 @@ function buildFingerprint(): HTMLCanvasElement {
       y += 20 * Math.sin(x / 105 - k * 0.06);
       if ((x / 380) ** 2 + (y / 500) ** 2 > 1 || rnd() < 0.02) continue;
       const al = 0.55 + rnd() * 0.45;
-      a.fillStyle = "rgba(110,165,255," + al.toFixed(2) + ")";
+      a.fillStyle = "rgba(27,58,107," + al.toFixed(2) + ")";
       a.beginPath();
       a.arc(x, y, 2.8 + rnd() * 1.6, 0, 6.3);
       a.fill();
@@ -48,18 +48,18 @@ function drawFingerprint(c: HTMLCanvasElement, base: HTMLCanvasElement, t: numbe
   g.save();
   g.globalCompositeOperation = "source-atop";
   const band = g.createLinearGradient(0, y - 140, 0, y);
-  band.addColorStop(0, "rgba(94,227,245,0)");
-  band.addColorStop(1, "rgba(94,227,245,0.95)");
+  band.addColorStop(0, "rgba(14,165,200,0)");
+  band.addColorStop(1, "rgba(14,165,200,0.95)");
   g.fillStyle = band;
   g.fillRect(0, y - 140, S, 140);
   g.restore();
   const gl = g.createLinearGradient(0, y - 70, 0, y);
-  gl.addColorStop(0, "rgba(94,227,245,0)");
-  gl.addColorStop(1, "rgba(94,227,245,0.18)");
+  gl.addColorStop(0, "rgba(14,165,200,0)");
+  gl.addColorStop(1, "rgba(14,165,200,0.18)");
   g.fillStyle = gl;
   g.fillRect(250, y - 70, 820, 70);
-  g.fillStyle = "#5EE3F5";
-  g.shadowColor = "#5EE3F5";
+  g.fillStyle = "#22B8D6";
+  g.shadowColor = "#22B8D6";
   g.shadowBlur = 18;
   g.fillRect(250, y, 820, 2);
   g.shadowBlur = 0;
@@ -97,7 +97,7 @@ function drawGlobe(c: HTMLCanvasElement, world: Country[], lon0: number, lat0: n
     }
     return [cx + R * x, cy - R * y, v];
   };
-  g.strokeStyle = "rgba(160,190,255,0.08)";
+  g.strokeStyle = "rgba(27,58,107,0.08)";
   g.lineWidth = W / 900;
   for (let la = -60; la <= 60; la += 30) {
     g.beginPath();
@@ -125,7 +125,7 @@ function drawGlobe(c: HTMLCanvasElement, world: Country[], lon0: number, lat0: n
   g.lineWidth = W / 1400;
   g.strokeStyle = "rgba(12,24,56,0.9)";
   for (const ct of world) {
-    let fill = BASE_RISK[ct.n] || "#6F86C4";
+    let fill = BASE_RISK[ct.n] || "#475569";
     if (hi[ct.n]) fill = hi[ct.n];
     g.beginPath();
     let any = false;
@@ -162,7 +162,7 @@ function drawGlobe(c: HTMLCanvasElement, world: Country[], lon0: number, lat0: n
     const q = P(lo * D, la * D);
     if (q[2] < 0.05) continue;
     const k = W / 520;
-    g.strokeStyle = opt.col || "#5EE3F5";
+    g.strokeStyle = opt.col || "#22B8D6";
     g.globalAlpha = 1 - pulse;
     g.lineWidth = 2 * k;
     g.beginPath();
@@ -170,7 +170,7 @@ function drawGlobe(c: HTMLCanvasElement, world: Country[], lon0: number, lat0: n
     g.stroke();
     g.globalAlpha = 1;
     g.fillStyle = "#FFFFFF";
-    g.shadowColor = opt.col || "#5EE3F5";
+    g.shadowColor = opt.col || "#22B8D6";
     g.shadowBlur = 14 * k;
     g.beginPath();
     g.arc(q[0], q[1], 4.5 * k, 0, 6.2832);
@@ -191,8 +191,8 @@ const stepBase: CSSProperties = {
   fontFamily: "inherit",
   transition: "background .4s, border-color .4s, opacity .4s",
 };
-const stepOn: CSSProperties = { ...stepBase, background: "rgba(94,227,245,.07)", border: "1px solid rgba(94,227,245,.55)", boxShadow: "0 0 0 3px rgba(94,227,245,.08)", opacity: 1 };
-const stepOff: CSSProperties = { ...stepBase, background: "rgba(255,255,255,.02)", border: "1px solid rgba(160,190,255,.12)", opacity: 0.62 };
+const stepOn: CSSProperties = { ...stepBase, background: "rgba(14,165,200,.07)", border: "1px solid rgba(14,165,200,.55)", boxShadow: "0 0 0 3px rgba(14,165,200,.08)", opacity: 1 };
+const stepOff: CSSProperties = { ...stepBase, background: "#FFFFFF", border: "1px solid rgba(27,58,107,.12)", opacity: 0.62 };
 
 export function useHomeAnimations() {
   const [fpPaused, setFpPaused] = useState(false);

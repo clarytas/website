@@ -27,7 +27,7 @@ export default function IndustriesContent() {
                 fontSize: "54px",
                 lineHeight: "1.06",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
               }}
             >
               Due diligence for every regulated industry
@@ -37,7 +37,7 @@ export default function IndustriesContent() {
                 margin: "0",
                 fontSize: "18px",
                 lineHeight: "1.6",
-                color: "#A7B5CF",
+                color: "#475569",
                 maxWidth: "640px",
                 fontWeight: "300",
               }}
@@ -63,8 +63,8 @@ export default function IndustriesContent() {
               <a
                 href="/platform"
                 style={{
-                  border: "1px solid rgba(160,190,255,.25)",
-                  color: "#E8EEFA",
+                  border: "1px solid rgba(27,58,107,.25)",
+                  color: "#0B1736",
                   fontSize: "15px",
                   fontWeight: "500",
                   padding: "14px 26px",
@@ -81,11 +81,11 @@ export default function IndustriesContent() {
           >
             <div
               style={{
-                background: "linear-gradient(180deg, #0B1430, #070D22)",
-                border: "1px solid rgba(160,190,255,.16)",
+                background: "linear-gradient(180deg, #EEF3FB, #FFFFFF)",
+                border: "1px solid rgba(27,58,107,.16)",
                 borderRadius: "22px",
                 padding: "26px",
-                boxShadow: "0 40px 120px rgba(0,0,0,.45), 0 0 0 1px rgba(94,227,245,.05)",
+                boxShadow: "0 40px 120px rgba(15,30,70,.12), 0 0 0 1px rgba(14,165,200,.05)",
                 position: "relative",
                 overflow: "hidden",
               }}
@@ -94,8 +94,8 @@ export default function IndustriesContent() {
               <div style={{ display: "flex", alignItems: "center", gap: "12px", paddingBottom: "14px" }}>
                 <img src="/brand/clarytas-mark.png" alt="" style={{ width: "30px", height: "30px" }} />
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#FFFFFF" }}>Same engine, your rules</b>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Configured per industry</span>
+                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#0B1736" }}>Same engine, your rules</b>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Configured per industry</span>
                 </span>
               </div>
               <div
@@ -104,7 +104,7 @@ export default function IndustriesContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -112,8 +112,8 @@ export default function IndustriesContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#0891B2",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -124,8 +124,8 @@ export default function IndustriesContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Sanctions</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>OFAC · EU · UK · UN</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Sanctions</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>OFAC · EU · UK · UN</span>
                 </span>
                 <span
                   className="dot"
@@ -134,7 +134,7 @@ export default function IndustriesContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "0.0s",
                   }}
                   aria-hidden="true"
@@ -146,7 +146,7 @@ export default function IndustriesContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -154,8 +154,8 @@ export default function IndustriesContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#0891B2",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -166,8 +166,8 @@ export default function IndustriesContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>PEP</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Officials and relatives</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>PEP</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Officials and relatives</span>
                 </span>
                 <span
                   className="dot"
@@ -176,7 +176,7 @@ export default function IndustriesContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "0.3s",
                   }}
                   aria-hidden="true"
@@ -188,7 +188,7 @@ export default function IndustriesContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -196,8 +196,8 @@ export default function IndustriesContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#0891B2",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -208,8 +208,8 @@ export default function IndustriesContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Adverse media</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Global news sources</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Adverse media</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Global news sources</span>
                 </span>
                 <span
                   className="dot"
@@ -218,7 +218,7 @@ export default function IndustriesContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "0.6s",
                   }}
                   aria-hidden="true"
@@ -230,7 +230,7 @@ export default function IndustriesContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -238,8 +238,8 @@ export default function IndustriesContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#0891B2",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -250,8 +250,8 @@ export default function IndustriesContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Litigation</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Court records</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Litigation</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Court records</span>
                 </span>
                 <span
                   className="dot"
@@ -260,7 +260,7 @@ export default function IndustriesContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "0.9s",
                   }}
                   aria-hidden="true"
@@ -272,7 +272,7 @@ export default function IndustriesContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -280,8 +280,8 @@ export default function IndustriesContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#0891B2",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -292,8 +292,8 @@ export default function IndustriesContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Registry &amp; UBO</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Ownership chain</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Registry &amp; UBO</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Ownership chain</span>
                 </span>
                 <span
                   className="dot"
@@ -302,7 +302,7 @@ export default function IndustriesContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "1.2s",
                   }}
                   aria-hidden="true"
@@ -314,7 +314,7 @@ export default function IndustriesContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -322,8 +322,8 @@ export default function IndustriesContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#0891B2",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -334,8 +334,8 @@ export default function IndustriesContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Regulatory</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Enforcement and licences</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Regulatory</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licences</span>
                 </span>
                 <span
                   className="dot"
@@ -344,7 +344,7 @@ export default function IndustriesContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "1.5s",
                   }}
                   aria-hidden="true"
@@ -357,17 +357,17 @@ export default function IndustriesContent() {
                   justifyContent: "space-between",
                   alignItems: "center",
                   fontSize: "13px",
-                  color: "#A7B5CF",
+                  color: "#475569",
                 }}
               >
                 <span>Verified by a certified analyst</span>
-                <span style={{ color: "#5EE3F5" }}>L2</span>
+                <span style={{ color: "#0891B2" }}>L2</span>
               </div>
             </div>
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
@@ -380,7 +380,7 @@ export default function IndustriesContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
                 maxWidth: "820px",
               }}
             >
@@ -391,8 +391,8 @@ export default function IndustriesContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -400,16 +400,16 @@ export default function IndustriesContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Banks &amp; financial institutions
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Clarytas helps banks, lenders and other obliged entities run KYC, KYB and enhanced due diligence on
                 customers, owners and counterparties.
               </p>
               <a
                 href="/industries/banks"
-                style={{ marginTop: "auto", color: "#5EE3F5", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -417,8 +417,8 @@ export default function IndustriesContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -426,15 +426,15 @@ export default function IndustriesContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Private equity &amp; venture capital
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Clarytas gives deal teams a fast, sourced view of the people and companies behind every deal.
               </p>
               <a
                 href="/industries/private-equity"
-                style={{ marginTop: "auto", color: "#5EE3F5", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -442,8 +442,8 @@ export default function IndustriesContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -451,16 +451,16 @@ export default function IndustriesContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Law firms &amp; professional services
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Clarytas helps law firms and professional services firms meet their AML obligations without slowing
                 client intake.
               </p>
               <a
                 href="/industries/law-firms"
-                style={{ marginTop: "auto", color: "#5EE3F5", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -468,8 +468,8 @@ export default function IndustriesContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -477,16 +477,16 @@ export default function IndustriesContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Corporates &amp; procurement
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Clarytas helps corporate compliance and procurement teams vet suppliers, distributors, agents and
                 acquisition targets.
               </p>
               <a
                 href="/industries/corporates"
-                style={{ marginTop: "auto", color: "#5EE3F5", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -494,8 +494,8 @@ export default function IndustriesContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -503,16 +503,16 @@ export default function IndustriesContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Risk &amp; advisory consultancies
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Clarytas gives risk consultancies, investigators and advisory firms an AI research engine and an analyst
                 bench they can draw on.
               </p>
               <a
                 href="/industries/risk-consultancies"
-                style={{ marginTop: "auto", color: "#5EE3F5", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -520,8 +520,8 @@ export default function IndustriesContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -529,16 +529,16 @@ export default function IndustriesContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Fintech &amp; payments
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Clarytas helps fintechs, payment institutions and EMIs onboard customers and merchants quickly without
                 taking on hidden risk.
               </p>
               <a
                 href="/industries/fintech"
-                style={{ marginTop: "auto", color: "#5EE3F5", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -546,8 +546,8 @@ export default function IndustriesContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -555,16 +555,16 @@ export default function IndustriesContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Crypto &amp; digital assets
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Clarytas helps crypto-asset service providers check customers, counterparties and other VASPs against
                 sanctions, enforcement and adverse media.
               </p>
               <a
                 href="/industries/crypto"
-                style={{ marginTop: "auto", color: "#5EE3F5", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -572,8 +572,8 @@ export default function IndustriesContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -581,16 +581,16 @@ export default function IndustriesContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Family offices &amp; wealth management
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Clarytas gives family offices, private banks and wealth managers discreet, well-sourced research on
                 clients, co-investors and opportunities.
               </p>
               <a
                 href="/industries/family-offices"
-                style={{ marginTop: "auto", color: "#5EE3F5", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -598,7 +598,7 @@ export default function IndustriesContent() {
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
@@ -611,7 +611,7 @@ export default function IndustriesContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
                 maxWidth: "820px",
               }}
             >
@@ -628,26 +628,26 @@ export default function IndustriesContent() {
               gap: "14px",
             }}
           >
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>Every finding links to its source, so reports stand up to audit</span>
             </li>
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>Certified analysts verify results at L2 and investigate at L3</span>
             </li>
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>Regulatory Map tracks AML laws and high-risk lists in 209 jurisdictions</span>
             </li>
-            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-              <span style={{ color: "#5EE3F5" }} aria-hidden="true">
+            <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+              <span style={{ color: "#0891B2" }} aria-hidden="true">
                 —
               </span>
               <span>Works from your own AI assistant through Clarytas MCP</span>
@@ -655,7 +655,7 @@ export default function IndustriesContent() {
           </ul>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
@@ -668,14 +668,14 @@ export default function IndustriesContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
                 maxWidth: "820px",
               }}
             >
               Questions we hear most
             </h2>
           </div>
-          <div style={{ borderTop: "1px solid rgba(160,190,255,.12)" }}>
+          <div style={{ borderTop: "1px solid rgba(27,58,107,.12)" }}>
             <Faq path="/industries" />
           </div>
         </div>
@@ -683,7 +683,7 @@ export default function IndustriesContent() {
       <section
         style={{
           position: "relative",
-          borderTop: "1px solid rgba(160,190,255,.08)",
+          borderTop: "1px solid rgba(27,58,107,.08)",
           paddingTop: "110px",
           paddingBottom: "110px",
         }}
@@ -712,7 +712,7 @@ export default function IndustriesContent() {
               lineHeight: "1.08",
               fontWeight: "300",
               letterSpacing: "-0.03em",
-              color: "#FFFFFF",
+              color: "#0B1736",
               maxWidth: "760px",
             }}
           >
@@ -722,7 +722,7 @@ export default function IndustriesContent() {
             style={{
               margin: "0",
               fontSize: "18px",
-              color: "#A7B5CF",
+              color: "#475569",
               maxWidth: "600px",
               lineHeight: "1.6",
               fontWeight: "300",
@@ -748,8 +748,8 @@ export default function IndustriesContent() {
             <a
               href="/contact"
               style={{
-                border: "1px solid rgba(160,190,255,.25)",
-                color: "#E8EEFA",
+                border: "1px solid rgba(27,58,107,.25)",
+                color: "#0B1736",
                 fontSize: "15px",
                 fontWeight: "500",
                 padding: "14px 26px",

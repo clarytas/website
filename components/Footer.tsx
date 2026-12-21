@@ -2,12 +2,12 @@ import Link from "next/link";
 import { INDUSTRIES, SITE } from "@/lib/site";
 
 const col = { display: "flex", flexDirection: "column" } as const;
-const head = { color: "#FFFFFF", fontWeight: 500 } as const;
-const link = { color: "#8D9DBB" } as const;
+const head = { color: "#0B1736", fontWeight: 500 } as const;
+const link = { color: "#64748B" } as const;
 
 export default function Footer() {
   return (
-    <footer style={{ borderTop: "1px solid rgba(160,190,255,.1)", color: "#8D9DBB", position: "relative" }}>
+    <footer style={{ borderTop: "1px solid rgba(27,58,107,.1)", color: "#64748B", position: "relative" }}>
       <div
         className="wrap"
         style={{
@@ -21,7 +21,7 @@ export default function Footer() {
         }}
       >
         <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-          <img src="/brand/clarytas-logo.png" alt="Clarytas" width={198} height={44} style={{ height: "26px", width: "auto", alignSelf: "flex-start" }} />
+          <img src="/brand/clarytas-logo-dark.png" alt="Clarytas" width={198} height={44} style={{ height: "26px", width: "auto", alignSelf: "flex-start" }} />
           <span style={{ lineHeight: 1.6 }}>{SITE.tagline}</span>
         </div>
         <div style={col}>
@@ -57,12 +57,12 @@ export default function Footer() {
       <div
         className="wrap"
         style={{
-          borderTop: "1px solid rgba(160,190,255,.08)",
+          borderTop: "1px solid rgba(27,58,107,.08)",
           paddingTop: "20px",
           paddingBottom: "28px",
           fontFamily: "var(--font-mono), monospace",
           fontSize: "12px",
-          color: "#6F82A6",
+          color: "#64748B",
           display: "flex",
           justifyContent: "space-between",
           flexWrap: "wrap",
@@ -73,7 +73,7 @@ export default function Footer() {
           © {new Date().getFullYear()} {SITE.legalName} · {SITE.city}, {SITE.country}
         </span>
         <span>
-          <Link href="/privacy" style={{ color: "#6F82A6" }}>Privacy</Link>
+          <Link href="/privacy" style={{ color: "#64748B" }}>Privacy</Link>
         </span>
       </div>
     </footer>

@@ -10,8 +10,8 @@ export default function Page() {
   if (!doc) notFound();
   return (
     <section className="wrap" style={{ maxWidth: "820px", paddingTop: "72px", paddingBottom: "110px" }}>
-      <h1 style={{ margin: 0, fontWeight: 300, fontSize: "48px", color: "#FFFFFF", letterSpacing: "-0.03em" }}>{doc.title}</h1>
-      <p style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12.5px", color: "#7F93B8" }}>LAST UPDATED {formatDate(doc.updated || doc.date)}</p>
+      <h1 style={{ margin: 0, fontWeight: 300, fontSize: "48px", color: "#0B1736", letterSpacing: "-0.03em" }}>{doc.title}</h1>
+      <p style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12.5px", color: "#64748B" }}>LAST UPDATED {formatDate(doc.updated || doc.date)}</p>
       <div className="prose" style={{ marginTop: "32px" }} dangerouslySetInnerHTML={{ __html: doc.html }} />
     </section>
   );

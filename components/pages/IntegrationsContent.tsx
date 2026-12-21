@@ -27,7 +27,7 @@ export default function IntegrationsContent() {
                 fontSize: "54px",
                 lineHeight: "1.06",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
               }}
             >
               Works where your team already works
@@ -37,7 +37,7 @@ export default function IntegrationsContent() {
                 margin: "0",
                 fontSize: "18px",
                 lineHeight: "1.6",
-                color: "#A7B5CF",
+                color: "#475569",
                 maxWidth: "640px",
                 fontWeight: "300",
               }}
@@ -62,8 +62,8 @@ export default function IntegrationsContent() {
               <a
                 href="/partners"
                 style={{
-                  border: "1px solid rgba(160,190,255,.25)",
-                  color: "#E8EEFA",
+                  border: "1px solid rgba(27,58,107,.25)",
+                  color: "#0B1736",
                   fontSize: "15px",
                   fontWeight: "500",
                   padding: "14px 26px",
@@ -76,7 +76,7 @@ export default function IntegrationsContent() {
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
@@ -89,7 +89,7 @@ export default function IntegrationsContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
                 maxWidth: "820px",
               }}
             >
@@ -100,8 +100,8 @@ export default function IntegrationsContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -109,10 +109,10 @@ export default function IntegrationsContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Clarytas MCP
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Connect Clarytas to any MCP-compatible AI assistant, so your team can run screenings and read results
                 from the tools they already use.
               </p>
@@ -120,8 +120,8 @@ export default function IntegrationsContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -129,18 +129,18 @@ export default function IntegrationsContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 SEC &amp; IAPD
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Company filings and investment adviser records pulled directly into your reports.
               </p>
             </div>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -148,18 +148,18 @@ export default function IntegrationsContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Bulk upload
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Upload spreadsheets of companies or people and screen them in one batch.
               </p>
             </div>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -167,17 +167,17 @@ export default function IntegrationsContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Your systems
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Need Clarytas inside your onboarding or case tools? Talk to us about connecting it.
               </p>
             </div>
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
@@ -190,14 +190,14 @@ export default function IntegrationsContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
                 maxWidth: "820px",
               }}
             >
               Integration questions
             </h2>
           </div>
-          <div style={{ borderTop: "1px solid rgba(160,190,255,.12)" }}>
+          <div style={{ borderTop: "1px solid rgba(27,58,107,.12)" }}>
             <Faq path="/integrations" />
           </div>
         </div>
@@ -205,7 +205,7 @@ export default function IntegrationsContent() {
       <section
         style={{
           position: "relative",
-          borderTop: "1px solid rgba(160,190,255,.08)",
+          borderTop: "1px solid rgba(27,58,107,.08)",
           paddingTop: "110px",
           paddingBottom: "110px",
         }}
@@ -234,7 +234,7 @@ export default function IntegrationsContent() {
               lineHeight: "1.08",
               fontWeight: "300",
               letterSpacing: "-0.03em",
-              color: "#FFFFFF",
+              color: "#0B1736",
               maxWidth: "760px",
             }}
           >
@@ -244,7 +244,7 @@ export default function IntegrationsContent() {
             style={{
               margin: "0",
               fontSize: "18px",
-              color: "#A7B5CF",
+              color: "#475569",
               maxWidth: "600px",
               lineHeight: "1.6",
               fontWeight: "300",
@@ -270,8 +270,8 @@ export default function IntegrationsContent() {
             <a
               href="/contact"
               style={{
-                border: "1px solid rgba(160,190,255,.25)",
-                color: "#E8EEFA",
+                border: "1px solid rgba(27,58,107,.25)",
+                color: "#0B1736",
                 fontSize: "15px",
                 fontWeight: "500",
                 padding: "14px 26px",

@@ -27,7 +27,7 @@ export default function AboutContent() {
                 fontSize: "54px",
                 lineHeight: "1.06",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
               }}
             >
               Due diligence you can stand behind
@@ -37,7 +37,7 @@ export default function AboutContent() {
                 margin: "0",
                 fontSize: "18px",
                 lineHeight: "1.6",
-                color: "#A7B5CF",
+                color: "#475569",
                 maxWidth: "640px",
                 fontWeight: "300",
               }}
@@ -63,8 +63,8 @@ export default function AboutContent() {
               <a
                 href="/partners"
                 style={{
-                  border: "1px solid rgba(160,190,255,.25)",
-                  color: "#E8EEFA",
+                  border: "1px solid rgba(27,58,107,.25)",
+                  color: "#0B1736",
                   fontSize: "15px",
                   fontWeight: "500",
                   padding: "14px 26px",
@@ -77,7 +77,7 @@ export default function AboutContent() {
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
@@ -90,7 +90,7 @@ export default function AboutContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
                 maxWidth: "820px",
               }}
             >
@@ -101,8 +101,8 @@ export default function AboutContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -110,21 +110,21 @@ export default function AboutContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Clarytas
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 AI-powered due diligence and compliance screening, backed by certified analysts.
               </p>
-              <a href="/" style={{ marginTop: "auto", color: "#5EE3F5", fontSize: "14.5px", fontWeight: "500" }}>
+              <a href="/" style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}>
                 Learn more →
               </a>
             </div>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -132,15 +132,15 @@ export default function AboutContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Vector
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Part of Clarytas Group. One-line description to confirm.
               </p>
               <a
                 href="https://vectorai.ro"
-                style={{ marginTop: "auto", color: "#5EE3F5", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -148,8 +148,8 @@ export default function AboutContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -157,15 +157,15 @@ export default function AboutContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Academia OSINT
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Investigator and OSINT training, built on the same process behind our reports.
               </p>
               <a
                 href="https://academiaosint.ro"
-                style={{ marginTop: "auto", color: "#5EE3F5", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -173,7 +173,7 @@ export default function AboutContent() {
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
@@ -186,7 +186,7 @@ export default function AboutContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#FFFFFF",
+                color: "#0B1736",
                 maxWidth: "820px",
               }}
             >
@@ -199,7 +199,7 @@ export default function AboutContent() {
       <section
         style={{
           position: "relative",
-          borderTop: "1px solid rgba(160,190,255,.08)",
+          borderTop: "1px solid rgba(27,58,107,.08)",
           paddingTop: "110px",
           paddingBottom: "110px",
         }}
@@ -228,7 +228,7 @@ export default function AboutContent() {
               lineHeight: "1.08",
               fontWeight: "300",
               letterSpacing: "-0.03em",
-              color: "#FFFFFF",
+              color: "#0B1736",
               maxWidth: "760px",
             }}
           >
@@ -238,7 +238,7 @@ export default function AboutContent() {
             style={{
               margin: "0",
               fontSize: "18px",
-              color: "#A7B5CF",
+              color: "#475569",
               maxWidth: "600px",
               lineHeight: "1.6",
               fontWeight: "300",
@@ -264,8 +264,8 @@ export default function AboutContent() {
             <a
               href="/contact"
               style={{
-                border: "1px solid rgba(160,190,255,.25)",
-                color: "#E8EEFA",
+                border: "1px solid rgba(27,58,107,.25)",
+                color: "#0B1736",
                 fontSize: "15px",
                 fontWeight: "500",
                 padding: "14px 26px",

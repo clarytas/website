@@ -15,11 +15,11 @@ export default function Founders() {
             width={800}
             height={800}
             loading="lazy"
-            style={{ width: "100%", height: "auto", aspectRatio: "1 / 1", objectFit: "cover", borderRadius: "18px", border: "1px solid rgba(160,190,255,.14)", display: "block" }}
+            style={{ width: "100%", height: "auto", aspectRatio: "1 / 1", objectFit: "cover", borderRadius: "18px", border: "1px solid rgba(27,58,107,.14)", display: "block" }}
           />
           <figcaption style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
-            <span style={{ color: "#FFFFFF", fontSize: "17px" }}>{f.name}</span>
-            <span style={{ color: "#8FA0C2", fontSize: "14px" }}>{f.role}</span>
+            <span style={{ color: "#0B1736", fontSize: "17px" }}>{f.name}</span>
+            <span style={{ color: "#64748B", fontSize: "14px" }}>{f.role}</span>
           </figcaption>
         </figure>
       ))}

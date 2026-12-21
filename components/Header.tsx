@@ -20,8 +20,8 @@ export default function Header() {
       style={{
         position: "relative",
         zIndex: 10,
-        borderBottom: "1px solid rgba(160,190,255,.10)",
-        background: "rgba(3,8,26,.6)",
+        borderBottom: "1px solid rgba(27,58,107,.10)",
+        background: "rgba(247,249,252,.6)",
       }}
     >
       <div
@@ -37,7 +37,7 @@ export default function Header() {
         }}
       >
         <Link href="/" aria-label="Clarytas home" style={{ display: "flex", flexShrink: 0 }}>
-          <img src="/brand/clarytas-logo.png" alt="Clarytas" width={198} height={44} style={{ height: "32px", width: "auto", display: "block" }} />
+          <img src="/brand/clarytas-logo-dark.png" alt="Clarytas" width={198} height={44} style={{ height: "32px", width: "auto", display: "block" }} />
         </Link>
         <nav
           className="nav"
@@ -46,7 +46,7 @@ export default function Header() {
         >
           {NAV.map((item) => {
             const active = isActive(path, item.href);
-            const linkStyle = { color: active ? "#FFFFFF" : "#B7C4DD", padding: "10px 0" };
+            const linkStyle = { color: active ? "#0B1736" : "#475569", padding: "10px 0" };
             if (!item.dropdown)
               return (
                 <Link key={item.href} href={item.href} aria-current={active ? "page" : undefined} style={linkStyle}>
@@ -73,10 +73,10 @@ export default function Header() {
                     top: "100%",
                     width: "560px",
                     padding: "10px",
-                    background: "rgba(8,14,36,.97)",
-                    border: "1px solid rgba(160,190,255,.16)",
+                    background: "rgba(255,255,255,.97)",
+                    border: "1px solid rgba(27,58,107,.16)",
                     borderRadius: "16px",
-                    boxShadow: "0 30px 80px rgba(0,0,0,.5)",
+                    boxShadow: "0 30px 80px rgba(15,30,70,.12)",
                     flexWrap: "wrap",
                     gap: "2px",
                     zIndex: 20,
@@ -87,16 +87,16 @@ export default function Header() {
                       <Link
                         key={ind.slug}
                         href={`/industries/${ind.slug}`}
-                        style={{ display: "flex", flexDirection: "column", gap: "2px", padding: "10px 12px", borderRadius: "10px", color: "#E8EEFA", whiteSpace: "normal" }}
+                        style={{ display: "flex", flexDirection: "column", gap: "2px", padding: "10px 12px", borderRadius: "10px", color: "#0B1736", whiteSpace: "normal" }}
                       >
                         <span style={{ fontSize: "14px", fontWeight: 500 }}>{ind.name}</span>
-                        <span style={{ fontSize: "12.5px", color: "#8FA0C2" }}>{ind.short}</span>
+                        <span style={{ fontSize: "12.5px", color: "#64748B" }}>{ind.short}</span>
                       </Link>
                     ))}
                   </div>
                   <Link
                     href="/industries"
-                    style={{ width: "100%", padding: "10px 12px", fontSize: "13px", color: "#5EE3F5", borderTop: "1px solid rgba(160,190,255,.1)", marginTop: "4px" }}
+                    style={{ width: "100%", padding: "10px 12px", fontSize: "13px", color: "#0891B2", borderTop: "1px solid rgba(27,58,107,.1)", marginTop: "4px" }}
                   >
                     All industries →
                   </Link>
@@ -106,12 +106,12 @@ export default function Header() {
           })}
         </nav>
         <div style={{ display: "flex", alignItems: "center", gap: "6px", flexShrink: 0, whiteSpace: "nowrap" }}>
-          <a href={SITE.appUrl} className="signin" style={{ fontSize: "14px", color: "#E8EEFA", padding: "12px 14px" }}>
+          <a href={SITE.appUrl} className="signin" style={{ fontSize: "14px", color: "#0B1736", padding: "12px 14px" }}>
             Sign in
           </a>
           <Link
             href="/contact"
-            style={{ background: "#FFFFFF", color: "#03081A", fontSize: "14px", fontWeight: 600, padding: "11px 18px", borderRadius: "999px" }}
+            style={{ background: "#0B1736", color: "#FFFFFF", fontSize: "14px", fontWeight: 600, padding: "11px 18px", borderRadius: "999px" }}
           >
             Request a demo
           </Link>
@@ -123,11 +123,11 @@ export default function Header() {
                 height: "44px",
                 marginLeft: "6px",
                 borderRadius: "50%",
-                border: "1px solid rgba(160,190,255,.25)",
+                border: "1px solid rgba(27,58,107,.25)",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                color: "#E8EEFA",
+                color: "#0B1736",
               }}
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
@@ -144,10 +144,10 @@ export default function Header() {
                 padding: "8px",
                 display: "flex",
                 flexDirection: "column",
-                background: "rgba(8,14,36,.98)",
-                border: "1px solid rgba(160,190,255,.16)",
+                background: "rgba(255,255,255,.98)",
+                border: "1px solid rgba(27,58,107,.16)",
                 borderRadius: "16px",
-                boxShadow: "0 30px 80px rgba(0,0,0,.5)",
+                boxShadow: "0 30px 80px rgba(15,30,70,.12)",
                 zIndex: 30,
               }}
             >

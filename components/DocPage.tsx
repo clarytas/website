@@ -55,42 +55,42 @@ export default function DocPage({ doc, kind }: { doc: Doc; kind: "article" | "te
       <div className="orb" style={{ width: "520px", height: "520px", right: "-160px", top: "-140px", background: "rgba(31,91,255,.28)", zIndex: -1 }} aria-hidden="true" />
       <div className="wrap" style={{ maxWidth: "860px", paddingTop: "64px", paddingBottom: "96px" }}>
         
-        <h1 style={{ margin: 0, fontWeight: 300, fontSize: "clamp(34px, 5vw, 52px)", lineHeight: 1.08, letterSpacing: "-0.03em", color: "#FFFFFF" }}>{doc.title}</h1>
+        <h1 style={{ margin: 0, fontWeight: 300, fontSize: "clamp(34px, 5vw, 52px)", lineHeight: 1.08, letterSpacing: "-0.03em", color: "#0B1736" }}>{doc.title}</h1>
         {doc.description && (
-          <p style={{ margin: "20px 0 0", fontSize: "19px", lineHeight: 1.6, color: "#A7B5CF", fontWeight: 300 }}>{doc.description}</p>
+          <p style={{ margin: "20px 0 0", fontSize: "19px", lineHeight: 1.6, color: "#475569", fontWeight: 300 }}>{doc.description}</p>
         )}
         {kind === "article" && (
-          <p style={{ margin: "22px 0 0", fontFamily: "var(--font-mono), monospace", fontSize: "12.5px", color: "#7F93B8" }}>
+          <p style={{ margin: "22px 0 0", fontFamily: "var(--font-mono), monospace", fontSize: "12.5px", color: "#64748B" }}>
             {doc.author ? `${doc.author.toUpperCase()} · ` : ""}
             {formatDate(doc.date)}
             {doc.updated && doc.updated !== doc.date ? ` · UPDATED ${formatDate(doc.updated)}` : ""} · {doc.readingMinutes} MIN READ
           </p>
         )}
         {kind === "term" && doc.updated && (
-          <p style={{ margin: "22px 0 0", fontFamily: "var(--font-mono), monospace", fontSize: "12.5px", color: "#7F93B8" }}>LAST REVIEWED {formatDate(doc.updated)}</p>
+          <p style={{ margin: "22px 0 0", fontFamily: "var(--font-mono), monospace", fontSize: "12.5px", color: "#64748B" }}>LAST REVIEWED {formatDate(doc.updated)}</p>
         )}
         {doc.image && <img src={doc.image} alt="" style={{ width: "100%", borderRadius: "18px", marginTop: "36px", display: "block" }} />}
         <div className="prose" style={{ marginTop: "40px" }} dangerouslySetInnerHTML={{ __html: doc.html }} />
         {doc.faq?.length ? (
           <section style={{ marginTop: "48px" }}>
-            <h2 style={{ fontSize: "30px", fontWeight: 300, color: "#FFFFFF", margin: "0 0 8px" }}>Frequently asked questions</h2>
+            <h2 style={{ fontSize: "30px", fontWeight: 300, color: "#0B1736", margin: "0 0 8px" }}>Frequently asked questions</h2>
             {doc.faq.map((f) => (
-              <details key={f.q} className="faq" style={{ borderBottom: "1px solid rgba(160,190,255,.12)", padding: "20px 0" }}>
-                <summary style={{ display: "flex", justifyContent: "space-between", gap: "20px", fontSize: "18px", color: "#FFFFFF", alignItems: "center" }}>
+              <details key={f.q} className="faq" style={{ borderBottom: "1px solid rgba(27,58,107,.12)", padding: "20px 0" }}>
+                <summary style={{ display: "flex", justifyContent: "space-between", gap: "20px", fontSize: "18px", color: "#0B1736", alignItems: "center" }}>
                   <h3 style={{ margin: 0, fontSize: "18px", fontWeight: 400 }}>{f.q}</h3>
-                  <span className="pl" aria-hidden="true" style={{ fontSize: "22px", color: "#5EE3F5" }}>+</span>
+                  <span className="pl" aria-hidden="true" style={{ fontSize: "22px", color: "#0891B2" }}>+</span>
                 </summary>
-                <p style={{ margin: "14px 0 0", fontSize: "16px", lineHeight: 1.65, color: "#A7B5CF" }}>{f.a}</p>
+                <p style={{ margin: "14px 0 0", fontSize: "16px", lineHeight: 1.65, color: "#475569" }}>{f.a}</p>
               </details>
             ))}
           </section>
         ) : null}
         <aside
-          style={{ marginTop: "56px", border: "1px solid rgba(160,190,255,.14)", borderRadius: "20px", padding: "28px", background: "rgba(255,255,255,.02)", display: "flex", flexDirection: "column", gap: "14px" }}
+          style={{ marginTop: "56px", border: "1px solid rgba(27,58,107,.14)", borderRadius: "20px", padding: "28px", background: "#FFFFFF", display: "flex", flexDirection: "column", gap: "14px" }}
         >
-          <span style={{ color: "#FFFFFF", fontSize: "20px", fontWeight: 300 }}>See how Clarytas runs this check on your own subjects.</span>
+          <span style={{ color: "#0B1736", fontSize: "20px", fontWeight: 300 }}>See how Clarytas runs this check on your own subjects.</span>
           {related.length > 0 && (
-            <span style={{ color: "#A7B5CF", fontSize: "15px" }}>
+            <span style={{ color: "#475569", fontSize: "15px" }}>
               Related:{" "}
               {related.map((r, i) => (
                 <span key={r.href}>
@@ -104,7 +104,7 @@ export default function DocPage({ doc, kind }: { doc: Doc; kind: "article" | "te
             <Link href="/contact/" style={{ background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)", color: "#FFFFFF", fontSize: "15px", fontWeight: 600, padding: "13px 24px", borderRadius: "999px" }}>
               Request a demo
             </Link>
-            <Link href={`${base}/`} style={{ border: "1px solid rgba(160,190,255,.25)", color: "#E8EEFA", fontSize: "15px", fontWeight: 500, padding: "12px 24px", borderRadius: "999px" }}>
+            <Link href={`${base}/`} style={{ border: "1px solid rgba(27,58,107,.25)", color: "#0B1736", fontSize: "15px", fontWeight: 500, padding: "12px 24px", borderRadius: "999px" }}>
               {kind === "article" ? "More articles" : "All terms"}
             </Link>
           </div>
