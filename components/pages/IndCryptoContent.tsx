@@ -114,7 +114,7 @@ export default function IndCryptoContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -156,7 +156,7 @@ export default function IndCryptoContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -198,7 +198,7 @@ export default function IndCryptoContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -240,7 +240,7 @@ export default function IndCryptoContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -282,7 +282,7 @@ export default function IndCryptoContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -324,7 +324,7 @@ export default function IndCryptoContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -362,7 +362,7 @@ export default function IndCryptoContent() {
                 }}
               >
                 <span>Verified by a certified analyst</span>
-                <span style={{ color: "#0891B2" }}>L2</span>
+                <span style={{ color: "#2457E8" }}>L2</span>
               </div>
             </div>
           </div>
@@ -582,25 +582,25 @@ export default function IndCryptoContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Counterparty VASP due diligence for the travel rule</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Customer KYC and EDD for high-value clients</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Token issuer and project team background checks</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Monitoring partners for new sanctions and enforcement</span>
@@ -633,25 +633,25 @@ export default function IndCryptoContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>EU Markets in Crypto-Assets Regulation (EU) 2023/1114</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>EU Transfer of Funds Regulation (EU) 2023/1113 (travel rule)</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>FATF Recommendations 15 and 16</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>OFAC, EU and UK sanctions</span>
@@ -722,7 +722,7 @@ export default function IndCryptoContent() {
               }}
             >
               <span>Banks &amp; financial institutions</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/private-equity"
@@ -739,7 +739,7 @@ export default function IndCryptoContent() {
               }}
             >
               <span>Private equity &amp; venture capital</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/law-firms"
@@ -756,7 +756,7 @@ export default function IndCryptoContent() {
               }}
             >
               <span>Law firms &amp; professional services</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/corporates"
@@ -773,7 +773,7 @@ export default function IndCryptoContent() {
               }}
             >
               <span>Corporates &amp; procurement</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
           </div>
         </div>

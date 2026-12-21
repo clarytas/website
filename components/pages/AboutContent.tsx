@@ -116,7 +116,7 @@ export default function AboutContent() {
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 AI-powered due diligence and compliance screening, backed by certified analysts.
               </p>
-              <a href="/" style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}>
+              <a href="/" style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}>
                 Learn more →
               </a>
             </div>
@@ -140,7 +140,7 @@ export default function AboutContent() {
               </p>
               <a
                 href="https://vectorai.ro"
-                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -165,7 +165,7 @@ export default function AboutContent() {
               </p>
               <a
                 href="https://academiaosint.ro"
-                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>

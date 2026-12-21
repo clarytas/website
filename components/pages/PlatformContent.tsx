@@ -112,7 +112,7 @@ export default function PlatformContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -154,7 +154,7 @@ export default function PlatformContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -196,7 +196,7 @@ export default function PlatformContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -238,7 +238,7 @@ export default function PlatformContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -280,7 +280,7 @@ export default function PlatformContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -322,7 +322,7 @@ export default function PlatformContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -360,7 +360,7 @@ export default function PlatformContent() {
                 }}
               >
                 <span>Verified by a certified analyst</span>
-                <span style={{ color: "#0891B2" }}>L2</span>
+                <span style={{ color: "#2457E8" }}>L2</span>
               </div>
             </div>
           </div>
@@ -399,7 +399,7 @@ export default function PlatformContent() {
                 background: "#FFFFFF",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>1</span>
+              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>1</span>
               <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Search</b>
               <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>Enter a company or person</span>
             </div>
@@ -415,7 +415,7 @@ export default function PlatformContent() {
                 background: "#FFFFFF",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>2</span>
+              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>2</span>
               <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Cross-check</b>
               <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>
                 AI queries every source in parallel
@@ -433,7 +433,7 @@ export default function PlatformContent() {
                 background: "#FFFFFF",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>3</span>
+              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>3</span>
               <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Verify</b>
               <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>
                 A certified analyst confirms findings
@@ -451,7 +451,7 @@ export default function PlatformContent() {
                 background: "#FFFFFF",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>4</span>
+              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>4</span>
               <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Report</b>
               <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>
                 Sourced report, ready to file
@@ -469,7 +469,7 @@ export default function PlatformContent() {
                 background: "#FFFFFF",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>5</span>
+              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>5</span>
               <b style={{ fontWeight: "500", color: "#0B1736", fontSize: "17px" }}>Monitor</b>
               <span style={{ color: "#475569", fontSize: "14.5px", lineHeight: "1.5" }}>
                 Alerts when anything changes
@@ -648,37 +648,37 @@ export default function PlatformContent() {
             }}
           >
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>International sanctions lists: OFAC, EU, UK, UN and others</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>Politically exposed persons and their relatives and associates</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>Global adverse media, researched in the source language</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>Court, litigation and insolvency records</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>Corporate registries, shareholders and beneficial owners</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>Regulators’ enforcement actions and licences</span>

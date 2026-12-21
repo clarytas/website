@@ -112,7 +112,7 @@ export default function Assistant() {
               <div key={i} style={m.you ? you : bot}>
                 <span>{m.text}</span>
                 {m.href && (
-                  <Link href={m.href} onClick={() => setOpen(false)} style={{ display: "block", marginTop: "8px", color: "#0891B2", fontWeight: 500 }}>
+                  <Link href={m.href} onClick={() => setOpen(false)} style={{ display: "block", marginTop: "8px", color: "#2457E8", fontWeight: 500 }}>
                     {m.link} →
                   </Link>
                 )}

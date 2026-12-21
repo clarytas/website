@@ -212,31 +212,31 @@ export default function PartnersContent() {
             }}
           >
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>Partner pricing and revenue share on every client</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>Sales enablement: demo access, decks and sample reports</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>Analyst support from certified Clarytas investigators</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>Co-marketing with Clarytas, Vector and Academia OSINT</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>A named partner manager and joint account planning</span>
@@ -275,7 +275,7 @@ export default function PartnersContent() {
                 gap: "10px",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#0891B2", fontSize: "13px" }}>
+              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#2457E8", fontSize: "13px" }}>
                 Step 1
               </span>
               <h3 style={{ margin: "0", fontSize: "21px", fontWeight: "400", color: "#0B1736" }}>Apply</h3>
@@ -293,7 +293,7 @@ export default function PartnersContent() {
                 gap: "10px",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#0891B2", fontSize: "13px" }}>
+              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#2457E8", fontSize: "13px" }}>
                 Step 2
               </span>
               <h3 style={{ margin: "0", fontSize: "21px", fontWeight: "400", color: "#0B1736" }}>Get set up</h3>
@@ -311,7 +311,7 @@ export default function PartnersContent() {
                 gap: "10px",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#0891B2", fontSize: "13px" }}>
+              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#2457E8", fontSize: "13px" }}>
                 Step 3
               </span>
               <h3 style={{ margin: "0", fontSize: "21px", fontWeight: "400", color: "#0B1736" }}>Grow together</h3>

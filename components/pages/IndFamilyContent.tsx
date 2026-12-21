@@ -114,7 +114,7 @@ export default function IndFamilyContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -156,7 +156,7 @@ export default function IndFamilyContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -198,7 +198,7 @@ export default function IndFamilyContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -240,7 +240,7 @@ export default function IndFamilyContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -282,7 +282,7 @@ export default function IndFamilyContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -324,7 +324,7 @@ export default function IndFamilyContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -362,7 +362,7 @@ export default function IndFamilyContent() {
                 }}
               >
                 <span>Verified by a certified analyst</span>
-                <span style={{ color: "#0891B2" }}>L2</span>
+                <span style={{ color: "#2457E8" }}>L2</span>
               </div>
             </div>
           </div>
@@ -582,25 +582,25 @@ export default function IndFamilyContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Source of wealth checks on new clients</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Co-investor and seller background checks</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Pre-investment research on direct deals</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Vetting of advisers, staff and household employees</span>
@@ -633,19 +633,19 @@ export default function IndFamilyContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>EU AML rules for wealth managers and trust and company service providers</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>FATF Recommendations on PEPs and beneficial ownership</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Sanctions regimes of the EU, UK, US and UN</span>
@@ -716,7 +716,7 @@ export default function IndFamilyContent() {
               }}
             >
               <span>Banks &amp; financial institutions</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/private-equity"
@@ -733,7 +733,7 @@ export default function IndFamilyContent() {
               }}
             >
               <span>Private equity &amp; venture capital</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/law-firms"
@@ -750,7 +750,7 @@ export default function IndFamilyContent() {
               }}
             >
               <span>Law firms &amp; professional services</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/corporates"
@@ -767,7 +767,7 @@ export default function IndFamilyContent() {
               }}
             >
               <span>Corporates &amp; procurement</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
           </div>
         </div>

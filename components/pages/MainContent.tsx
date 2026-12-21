@@ -1525,6 +1525,19 @@ export default function MainContent() {
           </div>
         </div>
       </section>
+      <section className="sources" aria-label="Selected integrated sources">
+        <div className="wrap sources-in">
+          <span className="sources-l">Selected integrated sources</span>
+          <ul>
+            <li>OpenCorporates</li>
+            <li>PACER</li>
+            <li>SEC EDGAR</li>
+            <li>CourtListener</li>
+            <li>ASIC</li>
+          </ul>
+          <a href="/integrations/">Data coverage →</a>
+        </div>
+      </section>
       <section
         style={{ borderTop: "1px solid rgba(27,58,107,.08)", borderBottom: "1px solid rgba(27,58,107,.08)" }}
       >
@@ -1539,28 +1552,28 @@ export default function MainContent() {
           }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>01</span>
+            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>01</span>
             <span style={{ fontSize: "16px", fontWeight: "500", color: "#0B1736" }}>Direct database access</span>
             <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
               Litigation, sanctions, PEP and corporate registries, not just web mentions.
             </span>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>02</span>
+            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>02</span>
             <span style={{ fontSize: "16px", fontWeight: "500", color: "#0B1736" }}>Human-verified</span>
             <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
               Compliance professionals review findings before they reach you.
             </span>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>03</span>
+            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>03</span>
             <span style={{ fontSize: "16px", fontWeight: "500", color: "#0B1736" }}>Sourced findings</span>
             <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
               Numbered footnotes link every claim to its source.
             </span>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>04</span>
+            <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#2457E8" }}>04</span>
             <span style={{ fontSize: "16px", fontWeight: "500", color: "#0B1736" }}>Built for deal teams</span>
             <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
               For private equity, venture, compliance teams and boutique consultancies.
@@ -2689,18 +2702,18 @@ export default function MainContent() {
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "12px", fontSize: "15px", color: "#475569" }}>
               <span style={{ display: "flex", gap: "12px" }}>
-                <span style={{ color: "#0891B2" }}>—</span>Search any company or person in one field
+                <span style={{ color: "#2457E8" }}>—</span>Search any company or person in one field
               </span>
               <span style={{ display: "flex", gap: "12px" }}>
-                <span style={{ color: "#0891B2" }}>—</span>Monitor subjects for sanctions, adverse media and litigation,
+                <span style={{ color: "#2457E8" }}>—</span>Monitor subjects for sanctions, adverse media and litigation,
                 with alerts
               </span>
               <span style={{ display: "flex", gap: "12px" }}>
-                <span style={{ color: "#0891B2" }}>—</span>Regulatory Map: AML laws, FATF and EU high-risk lists in one
+                <span style={{ color: "#2457E8" }}>—</span>Regulatory Map: AML laws, FATF and EU high-risk lists in one
                 view
               </span>
               <span style={{ display: "flex", gap: "12px" }}>
-                <span style={{ color: "#0891B2" }}>—</span>Claire AI answers with the sources behind every finding
+                <span style={{ color: "#2457E8" }}>—</span>Claire AI answers with the sources behind every finding
               </span>
             </div>
           </div>
@@ -2827,7 +2840,7 @@ export default function MainContent() {
                     fontFamily: "var(--font-mono), monospace",
                     fontSize: "11px",
                     letterSpacing: ".14em",
-                    color: "#0891B2",
+                    color: "#2457E8",
                   }}
                 >
                   {v.rwTag}
@@ -2887,7 +2900,7 @@ export default function MainContent() {
                     gap: "6px",
                     fontFamily: "var(--font-mono), monospace",
                     fontSize: "11px",
-                    color: "#0891B2",
+                    color: "#2457E8",
                   }}
                 >
                   <span
@@ -3217,7 +3230,7 @@ export default function MainContent() {
           </div>
         </div>
       </section>
-      <section id="levels" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
+      <section id="levels" className="navyband" style={{ background: "#0B1736" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "48px", paddingTop: "110px", paddingBottom: "110px" }}
@@ -3230,7 +3243,7 @@ export default function MainContent() {
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
-                color: "#0B1736",
+                color: "#FFFFFF",
               }}
             >
               Match the depth to the risk.
@@ -3240,7 +3253,7 @@ export default function MainContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(27,58,107,.12)",
+                border: "1px solid rgba(160,190,255,.12)",
                 borderRadius: "16px",
                 padding: "28px",
                 display: "flex",
@@ -3248,25 +3261,25 @@ export default function MainContent() {
                 gap: "14px",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>L1</span>
-              <span style={{ fontSize: "22px", fontWeight: "500", color: "#0B1736" }}>AI Screening</span>
+              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#5EE3F5" }}>L1</span>
+              <span style={{ fontSize: "22px", fontWeight: "500", color: "#FFFFFF" }}>AI Screening</span>
               <div style={{ display: "flex", gap: "4px" }}>
                 <div className="meter" style={{ flex: "1", height: "3px", borderRadius: "3px" }}></div>
                 <div
-                  style={{ flex: "1", height: "3px", borderRadius: "3px", background: "rgba(27,58,107,.15)" }}
+                  style={{ flex: "1", height: "3px", borderRadius: "3px", background: "rgba(160,190,255,.15)" }}
                 ></div>
                 <div
-                  style={{ flex: "1", height: "3px", borderRadius: "3px", background: "rgba(27,58,107,.15)" }}
+                  style={{ flex: "1", height: "3px", borderRadius: "3px", background: "rgba(160,190,255,.15)" }}
                 ></div>
               </div>
-              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
+              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#8D9DBB" }}>
                 Fully automated. For routine, lower-risk, high-volume checks.
               </span>
             </div>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(14,165,200,.35)",
+                border: "1px solid rgba(94,227,245,.35)",
                 background: "rgba(31,91,255,.08)",
                 borderRadius: "16px",
                 padding: "28px",
@@ -3275,22 +3288,22 @@ export default function MainContent() {
                 gap: "14px",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>L2</span>
-              <span style={{ fontSize: "22px", fontWeight: "500", color: "#0B1736" }}>Analyst Review</span>
+              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#5EE3F5" }}>L2</span>
+              <span style={{ fontSize: "22px", fontWeight: "500", color: "#FFFFFF" }}>Analyst Review</span>
               <div style={{ display: "flex", gap: "4px" }}>
                 <div className="meter" style={{ flex: "2", height: "3px", borderRadius: "3px" }}></div>
                 <div
-                  style={{ flex: "1", height: "3px", borderRadius: "3px", background: "rgba(27,58,107,.15)" }}
+                  style={{ flex: "1", height: "3px", borderRadius: "3px", background: "rgba(160,190,255,.15)" }}
                 ></div>
               </div>
-              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
+              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#8D9DBB" }}>
                 AI research checked line by line by a certified analyst. Borderline items resolved by a human.
               </span>
             </div>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(27,58,107,.12)",
+                border: "1px solid rgba(160,190,255,.12)",
                 borderRadius: "16px",
                 padding: "28px",
                 display: "flex",
@@ -3298,10 +3311,10 @@ export default function MainContent() {
                 gap: "14px",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#0891B2" }}>L3</span>
-              <span style={{ fontSize: "22px", fontWeight: "500", color: "#0B1736" }}>Full Investigation</span>
+              <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#5EE3F5" }}>L3</span>
+              <span style={{ fontSize: "22px", fontWeight: "500", color: "#FFFFFF" }}>Full Investigation</span>
               <div className="meter" style={{ height: "3px", borderRadius: "3px" }}></div>
-              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
+              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#8D9DBB" }}>
                 Led by a senior investigator, with manual registry, court and source-language research.
               </span>
             </div>
@@ -3418,7 +3431,7 @@ export default function MainContent() {
                 Built for regulated industries.
               </h2>
             </div>
-            <a href="/industries" style={{ color: "#0891B2", fontSize: "15px" }}>
+            <a href="/industries" style={{ color: "#2457E8", fontSize: "15px" }}>
               All industries →
             </a>
           </div>
@@ -3551,6 +3564,38 @@ export default function MainContent() {
               <span style={{ color: "#0B1736", fontSize: "16.5px" }}>Family offices &amp; wealth management</span>
               <span style={{ color: "#64748B", fontSize: "14px" }}>Discreet background research →</span>
             </a>
+          </div>
+        </div>
+      </section>
+      <section id="cee" className="alt" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
+        <div className="wrap split2" style={{ paddingTop: "96px", paddingBottom: "96px" }}>
+          <div style={{ display: "flex", flexDirection: "column", gap: "18px", alignItems: "flex-start" }}>
+            <span className="eyebrow">Central &amp; Eastern Europe</span>
+            <h2 style={{ margin: "0", fontSize: "44px", lineHeight: "1.08", fontWeight: "400", letterSpacing: "-0.035em", color: "#0B1736" }}>
+              Global research.
+              <br />
+              <span style={{ color: "#2457E8" }}>Regional expertise.</span>
+            </h2>
+            <p style={{ margin: "0", fontSize: "17px", lineHeight: "1.65", color: "#475569", maxWidth: "520px" }}>
+              Based in Bucharest, our team brings local-language and source knowledge to cross-border due diligence,
+              with particular experience in Central and Eastern Europe.
+            </p>
+            <a href="/contact/" className="btn-primary">Discuss regional research ↗</a>
+          </div>
+          <div className="panel" role="table" aria-label="Regional focus">
+            <div className="panel-head">Regional focus</div>
+            {[
+              ["Romania", "Home market"],
+              ["Moldova", "Romanian and Russian sources"],
+              ["Central Europe", "Cross-border structures"],
+              ["The Balkans", "Data-scarce jurisdictions"],
+            ].map(([a, b]) => (
+              <div key={a} className="panel-row" role="row">
+                <strong role="cell">{a}</strong>
+                <span role="cell">{b}</span>
+              </div>
+            ))}
+            <div className="panel-foot">Source availability varies by country and record type.</div>
           </div>
         </div>
       </section>

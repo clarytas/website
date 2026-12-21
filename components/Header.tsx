@@ -96,7 +96,7 @@ export default function Header() {
                   </div>
                   <Link
                     href="/industries"
-                    style={{ width: "100%", padding: "10px 12px", fontSize: "13px", color: "#0891B2", borderTop: "1px solid rgba(27,58,107,.1)", marginTop: "4px" }}
+                    style={{ width: "100%", padding: "10px 12px", fontSize: "13px", color: "#2457E8", borderTop: "1px solid rgba(27,58,107,.1)", marginTop: "4px" }}
                   >
                     All industries →
                   </Link>

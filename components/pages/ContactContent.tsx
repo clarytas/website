@@ -49,7 +49,7 @@ export default function ContactContent() {
                 <span
                   style={{
                     fontFamily: "var(--font-mono), monospace",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     fontSize: "13px",
                     paddingTop: "3px",
                   }}
@@ -65,7 +65,7 @@ export default function ContactContent() {
                 <span
                   style={{
                     fontFamily: "var(--font-mono), monospace",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     fontSize: "13px",
                     paddingTop: "3px",
                   }}
@@ -81,7 +81,7 @@ export default function ContactContent() {
                 <span
                   style={{
                     fontFamily: "var(--font-mono), monospace",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     fontSize: "13px",
                     paddingTop: "3px",
                   }}

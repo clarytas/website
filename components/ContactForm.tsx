@@ -31,7 +31,7 @@ export default function ContactForm() {
       <div role="status" style={{ display: "flex", flexDirection: "column", gap: "14px", alignItems: "flex-start", padding: "40px 0" }}>
         <span
           aria-hidden="true"
-          style={{ width: "52px", height: "52px", borderRadius: "50%", background: "rgba(14,165,200,.14)", color: "#0891B2", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px" }}
+          style={{ width: "52px", height: "52px", borderRadius: "50%", background: "rgba(14,165,200,.14)", color: "#2457E8", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px" }}
         >
           ✓
         </span>

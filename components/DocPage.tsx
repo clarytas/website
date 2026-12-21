@@ -78,7 +78,7 @@ export default function DocPage({ doc, kind }: { doc: Doc; kind: "article" | "te
               <details key={f.q} className="faq" style={{ borderBottom: "1px solid rgba(27,58,107,.12)", padding: "20px 0" }}>
                 <summary style={{ display: "flex", justifyContent: "space-between", gap: "20px", fontSize: "18px", color: "#0B1736", alignItems: "center" }}>
                   <h3 style={{ margin: 0, fontSize: "18px", fontWeight: 400 }}>{f.q}</h3>
-                  <span className="pl" aria-hidden="true" style={{ fontSize: "22px", color: "#0891B2" }}>+</span>
+                  <span className="pl" aria-hidden="true" style={{ fontSize: "22px", color: "#2457E8" }}>+</span>
                 </summary>
                 <p style={{ margin: "14px 0 0", fontSize: "16px", lineHeight: 1.65, color: "#475569" }}>{f.a}</p>
               </details>

@@ -114,7 +114,7 @@ export default function IndPEContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -156,7 +156,7 @@ export default function IndPEContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -198,7 +198,7 @@ export default function IndPEContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -240,7 +240,7 @@ export default function IndPEContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -282,7 +282,7 @@ export default function IndPEContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -324,7 +324,7 @@ export default function IndPEContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -362,7 +362,7 @@ export default function IndPEContent() {
                 }}
               >
                 <span>Verified by a certified analyst</span>
-                <span style={{ color: "#0891B2" }}>L2</span>
+                <span style={{ color: "#2457E8" }}>L2</span>
               </div>
             </div>
           </div>
@@ -583,25 +583,25 @@ export default function IndPEContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Founder and management background checks before investment</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Target company, UBO and shareholder screening</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Co-investor and LP onboarding checks</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Ongoing portfolio monitoring after close</span>
@@ -634,25 +634,25 @@ export default function IndPEContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>EU AIFMD and national AML rules for fund managers</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>UK Money Laundering Regulations 2017</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>FinCEN AML rule for US investment advisers</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Sanctions regimes of the EU, UK, US and UN</span>
@@ -723,7 +723,7 @@ export default function IndPEContent() {
               }}
             >
               <span>Banks &amp; financial institutions</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/law-firms"
@@ -740,7 +740,7 @@ export default function IndPEContent() {
               }}
             >
               <span>Law firms &amp; professional services</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/corporates"
@@ -757,7 +757,7 @@ export default function IndPEContent() {
               }}
             >
               <span>Corporates &amp; procurement</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/risk-consultancies"
@@ -774,7 +774,7 @@ export default function IndPEContent() {
               }}
             >
               <span>Risk &amp; advisory consultancies</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
           </div>
         </div>

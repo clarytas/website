@@ -32,7 +32,7 @@ def fix_obj(s):
     dark_bg = bool(BLUEBG.search(s))
     if not dark_bg:
         s = re.sub(r'(\bcolor\s*:\s*"?)#FFFFFF', r'\1'+INK, s, flags=re.I)
-    s = re.sub(r'(\bcolor\s*:\s*"?)#5EE3F5', r'\1#0891B2', s, flags=re.I)
+    s = re.sub(r'(\bcolor\s*:\s*"?)#5EE3F5', r'\1#2457E8', s, flags=re.I)
     return s
 def process(text, css=False):
     if css:

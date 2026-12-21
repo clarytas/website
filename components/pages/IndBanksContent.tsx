@@ -115,7 +115,7 @@ export default function IndBanksContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -157,7 +157,7 @@ export default function IndBanksContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -199,7 +199,7 @@ export default function IndBanksContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -241,7 +241,7 @@ export default function IndBanksContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -283,7 +283,7 @@ export default function IndBanksContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -325,7 +325,7 @@ export default function IndBanksContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -363,7 +363,7 @@ export default function IndBanksContent() {
                 }}
               >
                 <span>Verified by a certified analyst</span>
-                <span style={{ color: "#0891B2" }}>L2</span>
+                <span style={{ color: "#2457E8" }}>L2</span>
               </div>
             </div>
           </div>
@@ -588,25 +588,25 @@ export default function IndBanksContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Customer onboarding: KYC on individuals, KYB and UBO verification on companies</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Enhanced due diligence on PEPs and high-risk customers, including source of wealth</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Correspondent banking and counterparty due diligence</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Periodic reviews and event-driven rescreening of the existing book</span>
@@ -639,31 +639,31 @@ export default function IndBanksContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>EU AML Regulation (EU) 2024/1624, applying from 10 July 2027</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>EU Anti-Money Laundering Directives and national laws such as Romania’s Law 129/2019</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>FATF Recommendations and high-risk jurisdiction lists</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>UK Money Laundering Regulations 2017</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>US Bank Secrecy Act and FinCEN Customer Due Diligence rule</span>
@@ -734,7 +734,7 @@ export default function IndBanksContent() {
               }}
             >
               <span>Private equity &amp; venture capital</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/law-firms"
@@ -751,7 +751,7 @@ export default function IndBanksContent() {
               }}
             >
               <span>Law firms &amp; professional services</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/corporates"
@@ -768,7 +768,7 @@ export default function IndBanksContent() {
               }}
             >
               <span>Corporates &amp; procurement</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/risk-consultancies"
@@ -785,7 +785,7 @@ export default function IndBanksContent() {
               }}
             >
               <span>Risk &amp; advisory consultancies</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
           </div>
         </div>

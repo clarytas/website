@@ -12,7 +12,7 @@ export default function Faq({ path }: { path: string }) {
         <details key={it.q} className="faq" style={{ borderBottom: "1px solid rgba(27,58,107,.12)", padding: "20px 0" }}>
           <summary style={{ display: "flex", justifyContent: "space-between", gap: "20px", fontSize: "18px", color: "#0B1736", fontWeight: 400, minHeight: "32px", alignItems: "center" }}>
             <h3 style={{ margin: 0, fontSize: "18px", fontWeight: 400 }}>{it.q}</h3>
-            <span className="pl" aria-hidden="true" style={{ fontSize: "22px", color: "#0891B2" }}>
+            <span className="pl" aria-hidden="true" style={{ fontSize: "22px", color: "#2457E8" }}>
               +
             </span>
           </summary>

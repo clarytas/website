@@ -114,7 +114,7 @@ export default function IndCorporateContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -156,7 +156,7 @@ export default function IndCorporateContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -198,7 +198,7 @@ export default function IndCorporateContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -240,7 +240,7 @@ export default function IndCorporateContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -282,7 +282,7 @@ export default function IndCorporateContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -324,7 +324,7 @@ export default function IndCorporateContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -362,7 +362,7 @@ export default function IndCorporateContent() {
                 }}
               >
                 <span>Verified by a certified analyst</span>
-                <span style={{ color: "#0891B2" }}>L2</span>
+                <span style={{ color: "#2457E8" }}>L2</span>
               </div>
             </div>
           </div>
@@ -582,25 +582,25 @@ export default function IndCorporateContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Supplier and vendor onboarding</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Distributor, agent and intermediary vetting for anti-bribery</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Sanctions and ownership checks on customers and partners</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Pre-acquisition checks on targets and their management</span>
@@ -633,25 +633,25 @@ export default function IndCorporateContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>UK Bribery Act 2010 and US Foreign Corrupt Practices Act</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>UK failure to prevent fraud offence (ECCTA 2023)</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>EU Corporate Sustainability Due Diligence Directive and Germany’s Supply Chain Act</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>EU, UK and US sanctions, including ownership and control rules</span>
@@ -722,7 +722,7 @@ export default function IndCorporateContent() {
               }}
             >
               <span>Banks &amp; financial institutions</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/private-equity"
@@ -739,7 +739,7 @@ export default function IndCorporateContent() {
               }}
             >
               <span>Private equity &amp; venture capital</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/law-firms"
@@ -756,7 +756,7 @@ export default function IndCorporateContent() {
               }}
             >
               <span>Law firms &amp; professional services</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/risk-consultancies"
@@ -773,7 +773,7 @@ export default function IndCorporateContent() {
               }}
             >
               <span>Risk &amp; advisory consultancies</span>
-              <span style={{ color: "#0891B2" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
           </div>
         </div>

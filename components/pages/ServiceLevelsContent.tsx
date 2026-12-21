@@ -110,7 +110,7 @@ export default function ServiceLevelsContent() {
                 background: "#FFFFFF",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#0891B2", fontSize: "13px" }}>L1</span>
+              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#2457E8", fontSize: "13px" }}>L1</span>
               <h3 style={{ margin: "0", fontSize: "26px", fontWeight: "400", color: "#0B1736" }}>AI Screening</h3>
               <p style={{ margin: "0", color: "#475569", lineHeight: "1.6" }}>
                 Fully automated. For routine, lower-risk, high-volume checks.
@@ -126,19 +126,19 @@ export default function ServiceLevelsContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Sanctions, PEP, adverse media, litigation and registry checks</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Sourced findings in minutes</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Ideal for onboarding and bulk rescreening</span>
@@ -157,7 +157,7 @@ export default function ServiceLevelsContent() {
                 background: "rgba(14,165,200,.04)",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#0891B2", fontSize: "13px" }}>L2</span>
+              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#2457E8", fontSize: "13px" }}>L2</span>
               <h3 style={{ margin: "0", fontSize: "26px", fontWeight: "400", color: "#0B1736" }}>Analyst Review</h3>
               <p style={{ margin: "0", color: "#475569", lineHeight: "1.6" }}>
                 AI research checked line by line by a certified analyst.
@@ -173,25 +173,25 @@ export default function ServiceLevelsContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Everything in L1</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Matches confirmed or discarded by an analyst</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Borderline items resolved by a human</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Written conclusion, ready for audit</span>
@@ -210,7 +210,7 @@ export default function ServiceLevelsContent() {
                 background: "#FFFFFF",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#0891B2", fontSize: "13px" }}>L3</span>
+              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#2457E8", fontSize: "13px" }}>L3</span>
               <h3 style={{ margin: "0", fontSize: "26px", fontWeight: "400", color: "#0B1736" }}>Full Investigation</h3>
               <p style={{ margin: "0", color: "#475569", lineHeight: "1.6" }}>
                 Led by a senior investigator for complex or high-stakes cases.
@@ -226,25 +226,25 @@ export default function ServiceLevelsContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Everything in L2</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Manual registry, court and archive research</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Source-language media research</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#0891B2" }} aria-hidden="true">
+                  <span style={{ color: "#2457E8" }} aria-hidden="true">
                     —
                   </span>
                   <span>Ownership and asset tracing across jurisdictions</span>

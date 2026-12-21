@@ -115,7 +115,7 @@ export default function ResourcesContent({ insights }: { insights: React.ReactNo
                 Five annotated EDD prompts, an AI tool comparison, a 20-point verification checklist and a gap analysis
                 framework.
               </p>
-              <a href="/contact" style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}>
+              <a href="/contact" style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}>
                 Learn more →
               </a>
             </div>
@@ -139,7 +139,7 @@ export default function ResourcesContent({ insights }: { insights: React.ReactNo
               </p>
               <a
                 href="https://academiaosint.ro"
-                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -164,7 +164,7 @@ export default function ResourcesContent({ insights }: { insights: React.ReactNo
               </p>
               <a
                 href="#insights"
-                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -187,7 +187,7 @@ export default function ResourcesContent({ insights }: { insights: React.ReactNo
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 See how a sourced Clarytas report reads, finding by finding.
               </p>
-              <a href="/contact" style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}>
+              <a href="/contact" style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}>
                 Learn more →
               </a>
             </div>

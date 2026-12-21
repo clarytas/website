@@ -113,7 +113,7 @@ export default function IndustriesContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -155,7 +155,7 @@ export default function IndustriesContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -197,7 +197,7 @@ export default function IndustriesContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -239,7 +239,7 @@ export default function IndustriesContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -281,7 +281,7 @@ export default function IndustriesContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -323,7 +323,7 @@ export default function IndustriesContent() {
                     height: "26px",
                     borderRadius: "50%",
                     background: "rgba(14,165,200,.12)",
-                    color: "#0891B2",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -361,7 +361,7 @@ export default function IndustriesContent() {
                 }}
               >
                 <span>Verified by a certified analyst</span>
-                <span style={{ color: "#0891B2" }}>L2</span>
+                <span style={{ color: "#2457E8" }}>L2</span>
               </div>
             </div>
           </div>
@@ -409,7 +409,7 @@ export default function IndustriesContent() {
               </p>
               <a
                 href="/industries/banks"
-                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -434,7 +434,7 @@ export default function IndustriesContent() {
               </p>
               <a
                 href="/industries/private-equity"
-                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -460,7 +460,7 @@ export default function IndustriesContent() {
               </p>
               <a
                 href="/industries/law-firms"
-                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -486,7 +486,7 @@ export default function IndustriesContent() {
               </p>
               <a
                 href="/industries/corporates"
-                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -512,7 +512,7 @@ export default function IndustriesContent() {
               </p>
               <a
                 href="/industries/risk-consultancies"
-                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -538,7 +538,7 @@ export default function IndustriesContent() {
               </p>
               <a
                 href="/industries/fintech"
-                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -564,7 +564,7 @@ export default function IndustriesContent() {
               </p>
               <a
                 href="/industries/crypto"
-                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -590,7 +590,7 @@ export default function IndustriesContent() {
               </p>
               <a
                 href="/industries/family-offices"
-                style={{ marginTop: "auto", color: "#0891B2", fontSize: "14.5px", fontWeight: "500" }}
+                style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}
               >
                 Learn more →
               </a>
@@ -629,25 +629,25 @@ export default function IndustriesContent() {
             }}
           >
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>Every finding links to its source, so reports stand up to audit</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>Certified analysts verify results at L2 and investigate at L3</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>Regulatory Map tracks AML laws and high-risk lists in 209 jurisdictions</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#0891B2" }} aria-hidden="true">
+              <span style={{ color: "#2457E8" }} aria-hidden="true">
                 —
               </span>
               <span>Works from your own AI assistant through Clarytas MCP</span>
