@@ -4,11 +4,11 @@ const FOUNDERS = [
     name: "Bryan Rosenthal",
     role: "CEO & Co-founder",
     photo: "/team/bryan-rosenthal.jpg",
-    bio: "Bryan has spent about nine years in due diligence and investigations. He helped build Exiger's compliance operations in Bucharest before co-founding Clarytas.",
+    bio: "Bryan has spent about nine years in due diligence and investigations. He has built and led compliance and investigation teams in Bucharest before co-founding Clarytas.",
   },
   {
     name: "Adrian Dorogan, CAMS",
-    role: "Co-founder",
+    role: "Managing Director & Co-founder",
     photo: "/team/adrian-dorogan.jpg",
     bio: "Adrian co-built the Bucharest operation with Bryan and leads investigations and training at Clarytas.",
   },

@@ -4,6 +4,7 @@ description: "The difference between no match and no search: what reviewers shou
 date: 2026-12-21
 author: "Clarytas team"
 category: "Methodology"
+image: "/blog/bryan-studio.jpg"
 related: ["/resources/methodology", "/resources/toolkit", "/glossary/adverse-media"]
 ---
 A report with no adverse findings is reassuring to read. It is only meaningful if the reader knows what was checked.
