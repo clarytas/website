@@ -18,7 +18,14 @@ RewriteRule ^insights/?$ /resources/ [L,R=301]
 RewriteRule ^feed/?$ /resources/ [L,R=301]
 RewriteRule ^wp-login\.php$ / [L,R=301]
 RewriteRule ^wp-admin(/.*)?$ / [L,R=301]
-# OLD-POST-REDIRECTS (one line per old article, added when the WordPress posts are migrated)
+# Old WordPress articles and landing pages
+RewriteRule ^what-ai-cannot-see/?$ /resources/what-ai-cannot-see/ [L,R=301]
+RewriteRule ^enhanced-due-diligence-vs-kyc-what-basic-screening-actually-misses/?$ /resources/enhanced-due-diligence-vs-kyc/ [L,R=301]
+RewriteRule ^how-ai-is-changing-compliance-screening-in-2026/?$ /resources/how-ai-is-changing-compliance-screening-in-2026/ [L,R=301]
+RewriteRule ^due-diligence-law-firms/?$ /industries/law-firms/ [L,R=301]
+RewriteRule ^due-diligence-for-private-equity/?$ /industries/private-equity/ [L,R=301]
+RewriteRule ^ai-due-diligence-software/?$ /platform/ [L,R=301]
+RewriteRule ^(category|tag|author)/.*$ /resources/ [L,R=301]
 
 # Pretty URLs: /platform -> /platform/
 RewriteCond %{REQUEST_FILENAME} !-f
