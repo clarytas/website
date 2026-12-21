@@ -2746,7 +2746,7 @@ export default function MainContent() {
                 Every rule change, the moment it lands.
               </h2>
               <p style={{ margin: "0", fontSize: "17px", lineHeight: "1.6", color: "#A7B5CF", fontWeight: "300" }}>
-                FATF and EU list updates, new AML legislation and transposition deadlines across 209 national profiles,
+                FATF and EU list updates, new AML legislation and transposition deadlines across 200+ national profiles,
                 mapped on one globe.
               </p>
             </div>

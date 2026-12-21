@@ -548,7 +548,7 @@ export default function IndBanksContent() {
                 Regulatory Map &amp; Watch
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
-                FATF and EU high-risk lists and national AML rules for 209 jurisdictions, with changes flagged as they
+                FATF and EU high-risk lists and national AML rules for 200+ jurisdictions, with changes flagged as they
                 land.
               </p>
             </div>
