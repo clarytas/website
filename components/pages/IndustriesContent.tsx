@@ -629,27 +629,19 @@ export default function IndustriesContent() {
             }}
           >
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>Every finding links to its source, so reports stand up to audit</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>Certified analysts verify results at L2 and investigate at L3</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>Regulatory Map tracks AML laws and high-risk lists in 209 jurisdictions</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>Works from your own AI assistant through Clarytas MCP</span>
             </li>
           </ul>

@@ -8,7 +8,7 @@ export type Section =
   | { type: "steps"; title: string; intro?: string; steps: { icon: "search" | "link" | "check" | "doc" | "bell" | "user" | "gear" | "grow"; title: string; text: string }[] }
   | { type: "table"; title: string; head: string[]; rows: string[][] }
   | { type: "faq"; title: string; items: { q: string; a: string }[] }
-  | { type: "cases"; title: string; note: string; items: { tag: string; title: string; challenge: string; help: string; outcome: string }[] }
+  | { type: "cases"; title: string; note?: string; items: { tag: string; title: string; challenge: string; help: string; outcome: string }[] }
   | { type: "widget"; name: "ownership" | "levels" | "relationships" };
 
 export type Panel = { title: string; rows: [string, string][]; note?: string; tone?: ("ok" | "warn" | "risk" | "info" | "")[] };
@@ -532,17 +532,17 @@ export const INFO: Info[] = [
     path: "/resources/case-scenarios",
     menu: "Case scenarios",
     title: "How Teams Use Claire: Due Diligence Case Scenarios | Clarytas",
-    description: "Four typical engagements, from founder diligence to supplier onboarding in Moldova, showing where Claire does the groundwork and where people make the call.",
+    description: "Five typical engagements, from API integration and founder diligence to supplier onboarding in Moldova, showing where Claire does the groundwork and where people make the call.",
     eyebrow: "Case scenarios",
     h1: "How teams use Claire.",
-    lead: "Four typical engagements, showing where Claire does the groundwork and where people make the call.",
+    lead: "Five typical engagements, showing where Claire does the groundwork and where people make the call.",
     cta: { label: "Bring a real case to a demo", href: contact },
     sections: [
       {
         type: "cases",
         title: "Scenarios",
-        note: "Illustrative scenarios with fictional subjects, based on typical engagements. Not client case studies.",
         items: [
+          { tag: "API integration", title: "Screening inside a client's own platform", challenge: "A client wanted due diligence checks to run inside its own onboarding system, without its team switching between tools.", help: "We connected the client's platform to the Clarytas API. Each new customer or counterparty triggers a screening request; results come back as structured data with risk flags and source links, and cases that need a closer look go to an analyst.", outcome: "Checks now run automatically at onboarding, and the full sourced report sits in the client's system, ready for audit." },
           { tag: "Private equity & VC", title: "Founder diligence before a term sheet", challenge: "A fund needed a view on a founder with prior companies in two countries, within days.", help: "Claire mapped past directorships and media coverage. One dissolved company with related litigation was flagged; an analyst confirmed the match against registry identifiers.", outcome: "The deal team raised the litigation with the founder before signing, with the source records in hand." },
           { tag: "Corporate compliance", title: "Onboarding a supplier in Moldova", challenge: "A compliance team had to assess a new distributor whose coverage was mostly in Romanian and Russian.", help: "Claire searched local-language media and transliterated name variants. Ownership records held offline were escalated to analyst-led retrieval.", outcome: "The supplier was onboarded with a documented ownership picture and a stated research limitation for one historical record." },
           { tag: "Law firms", title: "Client acceptance with a PEP hit", challenge: "A law firm's screening returned a potential PEP match for a prospective client's director.", help: "Claire compared dates of birth and career history, showing the match was a different person with the same name.", outcome: "The firm cleared the director and kept the documented basis on file." },

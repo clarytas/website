@@ -127,21 +127,15 @@ export default function ServiceLevelsContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Sanctions, PEP, adverse media, litigation and registry checks</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Sourced findings in minutes</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Ideal for onboarding and bulk rescreening</span>
                 </li>
               </ul>
@@ -174,27 +168,19 @@ export default function ServiceLevelsContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Everything in L1</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Matches confirmed or discarded by an analyst</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Borderline items resolved by a human</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Written conclusion, ready for audit</span>
                 </li>
               </ul>
@@ -227,27 +213,19 @@ export default function ServiceLevelsContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Everything in L2</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Manual registry, court and archive research</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Source-language media research</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Ownership and asset tracing across jurisdictions</span>
                 </li>
               </ul>

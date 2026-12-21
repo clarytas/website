@@ -582,27 +582,19 @@ export default function IndCryptoContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Counterparty VASP due diligence for the travel rule</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Customer KYC and EDD for high-value clients</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Token issuer and project team background checks</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Monitoring partners for new sanctions and enforcement</span>
                 </li>
               </ul>
@@ -633,27 +625,19 @@ export default function IndCryptoContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>EU Markets in Crypto-Assets Regulation (EU) 2023/1114</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>EU Transfer of Funds Regulation (EU) 2023/1113 (travel rule)</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>FATF Recommendations 15 and 16</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>OFAC, EU and UK sanctions</span>
                 </li>
               </ul>

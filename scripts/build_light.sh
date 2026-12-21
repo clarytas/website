@@ -8,5 +8,6 @@ python3 /root/tools/refine_workflows.py .
 python3 /root/tools/refine_hero.py .
 #python3 /root/tools/refine_home.py . && python3 /root/tools/refine_workflows.py . && python3 /root/tools/refine_hero.py .
 cp -r /root/tools/extra-light/* . 2>/dev/null; python3 /root/tools/refine_info.py . && true
+python3 /root/tools/refine_marks.py .
 cp /root/tools/*.py /root/tools/build_light.sh scripts/ 2>/dev/null || true
 npm run build 2>&1 | grep -iE "error|warn|✓ Generating|Type error" | head -20

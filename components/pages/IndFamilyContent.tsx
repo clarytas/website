@@ -582,27 +582,19 @@ export default function IndFamilyContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Source of wealth checks on new clients</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Co-investor and seller background checks</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Pre-investment research on direct deals</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Vetting of advisers, staff and household employees</span>
                 </li>
               </ul>
@@ -633,21 +625,15 @@ export default function IndFamilyContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>EU AML rules for wealth managers and trust and company service providers</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>FATF Recommendations on PEPs and beneficial ownership</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Sanctions regimes of the EU, UK, US and UN</span>
                 </li>
               </ul>

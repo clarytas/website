@@ -26,7 +26,6 @@ export default function Footer() {
           <Link href="/">Clarytas</Link>
           <a href={SITE.vector}>Vector</a>
           <a href={SITE.academy}>Academia OSINT</a>
-          <Link href="/industries/">Industries</Link>
         </div>
       </div>
       <div className="wrap ft-bar">

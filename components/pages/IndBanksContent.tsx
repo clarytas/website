@@ -588,27 +588,19 @@ export default function IndBanksContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Customer onboarding: KYC on individuals, KYB and UBO verification on companies</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Enhanced due diligence on PEPs and high-risk customers, including source of wealth</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Correspondent banking and counterparty due diligence</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Periodic reviews and event-driven rescreening of the existing book</span>
                 </li>
               </ul>
@@ -639,33 +631,23 @@ export default function IndBanksContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>EU AML Regulation (EU) 2024/1624, applying from 10 July 2027</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>EU Anti-Money Laundering Directives and national laws such as Romania’s Law 129/2019</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>FATF Recommendations and high-risk jurisdiction lists</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>UK Money Laundering Regulations 2017</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>US Bank Secrecy Act and FinCEN Customer Due Diligence rule</span>
                 </li>
               </ul>

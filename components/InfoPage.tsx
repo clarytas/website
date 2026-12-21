@@ -116,7 +116,7 @@ function Block({ s }: { s: Section }) {
     case "cases":
       return (
         <div className="ip-block">
-          <p className="ip-note">{s.note}</p>
+          {s.note && <p className="ip-note">{s.note}</p>}
           <div className="ip-cases">
             {s.items.map((c) => (
               <article key={c.title} className="ip-case">

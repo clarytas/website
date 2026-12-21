@@ -28,34 +28,6 @@ export default function MainContent() {
         ></div>
         <div className="wrap" style={{ display: "flex", flexWrap: "wrap", gap: "64px", alignItems: "center" }}>
           <div style={{ flex: "1 1 500px", display: "flex", flexDirection: "column", gap: "28px" }}>
-            <span
-              className="rise"
-              style={{
-                alignSelf: "flex-start",
-                display: "flex",
-                alignItems: "center",
-                gap: "10px",
-                fontFamily: "var(--font-mono), monospace",
-                fontSize: "12px",
-                letterSpacing: ".12em",
-                color: "#475569",
-                border: "1px solid rgba(27,58,107,.2)",
-                borderRadius: "999px",
-                padding: "8px 14px",
-              }}
-            >
-              <span
-                className="dot"
-                style={{
-                  width: "7px",
-                  height: "7px",
-                  borderRadius: "50%",
-                  background: "#22B8D6",
-                  boxShadow: "0 0 10px #22B8D6",
-                }}
-              ></span>
-              AI DUE DILIGENCE · LIVE
-            </span>
             <h1
               className="rise"
               style={
@@ -2632,18 +2604,18 @@ export default function MainContent() {
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "12px", fontSize: "15px", color: "#475569" }}>
               <span style={{ display: "flex", gap: "12px" }}>
-                <span style={{ color: "#2457E8" }}>—</span>Search any company or person in one field
+                <span className="mk" aria-hidden="true" />Search any company or person in one field
               </span>
               <span style={{ display: "flex", gap: "12px" }}>
-                <span style={{ color: "#2457E8" }}>—</span>Monitor subjects for sanctions, adverse media and litigation,
+                <span className="mk" aria-hidden="true" />Monitor subjects for sanctions, adverse media and litigation,
                 with alerts
               </span>
               <span style={{ display: "flex", gap: "12px" }}>
-                <span style={{ color: "#2457E8" }}>—</span>Regulatory Map: AML laws, FATF and EU high-risk lists in one
+                <span className="mk" aria-hidden="true" />Regulatory Map: AML laws, FATF and EU high-risk lists in one
                 view
               </span>
               <span style={{ display: "flex", gap: "12px" }}>
-                <span style={{ color: "#2457E8" }}>—</span>Claire AI answers with the sources behind every finding
+                <span className="mk" aria-hidden="true" />Claire AI answers with the sources behind every finding
               </span>
             </div>
           </div>

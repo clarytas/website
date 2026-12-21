@@ -560,39 +560,27 @@ export default function PlatformContent() {
             }}
           >
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>International sanctions lists: OFAC, EU, UK, UN and others</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>Politically exposed persons and their relatives and associates</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>Global adverse media, researched in the source language</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>Court, litigation and insolvency records</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>Corporate registries, shareholders and beneficial owners</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>Regulators’ enforcement actions and licences</span>
             </li>
           </ul>

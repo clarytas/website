@@ -582,27 +582,19 @@ export default function IndConsultContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Background reports for corporate and legal clients</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Pre-deal and pre-hire investigations</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Asset tracing and source-language research</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>White-labelled due diligence for your clients</span>
                 </li>
               </ul>
@@ -633,15 +625,11 @@ export default function IndConsultContent() {
                 }}
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Supports client obligations under EU, UK and US AML and anti-bribery laws</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-                  <span style={{ color: "#2457E8" }} aria-hidden="true">
-                    —
-                  </span>
+                  <span className="mk" aria-hidden="true" />
                   <span>Sources cited for every finding, ready for client and court scrutiny</span>
                 </li>
               </ul>

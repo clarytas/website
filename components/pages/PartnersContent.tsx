@@ -214,33 +214,23 @@ export default function PartnersContent() {
             }}
           >
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>Partner pricing and revenue share on every client</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>Sales enablement: demo access, decks and sample reports</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>Analyst support from certified Clarytas investigators</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>Co-marketing with Clarytas, Vector and Academia OSINT</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
-              <span style={{ color: "#2457E8" }} aria-hidden="true">
-                —
-              </span>
+              <span className="mk" aria-hidden="true" />
               <span>A named partner manager and joint account planning</span>
             </li>
           </ul>
