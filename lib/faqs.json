@@ -1,0 +1,206 @@
+{
+ "/industries/banks": [
+  {
+   "q": "What is enhanced due diligence (EDD) in banking?",
+   "a": "Enhanced due diligence is the deeper review a bank must apply to higher-risk customers, such as PEPs or clients linked to high-risk countries. It usually covers beneficial ownership, source of funds and wealth, adverse media and closer ongoing monitoring. Clarytas automates the research and has an analyst verify the result."
+  },
+  {
+   "q": "Can Clarytas replace our screening database?",
+   "a": "Clarytas sits on top of the sources that matter: sanctions lists, PEP data, media, court and corporate records. Many banks use it alongside their core screening tool for EDD, investigations and second-line reviews, where context matters more than raw hits."
+  },
+  {
+   "q": "How does Clarytas reduce false positives?",
+   "a": "Each potential match is resolved against identifiers such as date of birth, nationality, registry numbers and ownership links, and an analyst confirms or discards it at L2. You receive confirmed findings with the evidence attached, not a list of name matches."
+  },
+  {
+   "q": "Does Clarytas cover the new EU AML rulebook?",
+   "a": "The Regulatory Map tracks the EU AML Regulation, the AML directives and their national transposition, so your team can see which obligations apply in each jurisdiction and when they take effect."
+  }
+ ],
+ "/industries/private-equity": [
+  {
+   "q": "What does due diligence on a founder include?",
+   "a": "A founder check typically covers identity confirmation, sanctions and PEP screening, litigation and insolvency history, corporate roles, adverse media and conflicts of interest. Clarytas runs these checks in one pass and an analyst verifies the result."
+  },
+  {
+   "q": "How long does a Clarytas background check take?",
+   "a": "An L1 AI screening returns results in minutes. L2 adds analyst review, and L3 investigations are scoped to the deal’s complexity."
+  },
+  {
+   "q": "Can Clarytas screen investors in a fund (LPs)?",
+   "a": "Yes. You can screen individual and corporate LPs, including their beneficial owners, and keep them under monitoring for the life of the fund."
+  },
+  {
+   "q": "Does Clarytas cover companies outside the EU?",
+   "a": "Yes. Clarytas queries international sanctions lists, global media and corporate registries, and our analysts research in the source language where needed."
+  }
+ ],
+ "/industries/law-firms": [
+  {
+   "q": "Do law firms have to carry out AML checks on clients?",
+   "a": "In the EU and the UK, lawyers who handle transactions such as property, company formation or client funds are obliged entities under AML law. They must identify clients and beneficial owners, assess risk and keep records."
+  },
+  {
+   "q": "Can Clarytas check a client’s beneficial owners?",
+   "a": "Yes. Clarytas traces ownership through corporate registries and screens each beneficial owner for sanctions, PEP exposure and adverse media."
+  },
+  {
+   "q": "How do we document the checks for our regulator?",
+   "a": "Every report lists the sources queried, the findings and the analyst’s conclusion. Case Management keeps the decision and its audit trail with the client file."
+  },
+  {
+   "q": "Can Clarytas support litigation and disputes?",
+   "a": "Yes. Our L3 investigators research opposing parties, trace assets and review court records across jurisdictions."
+  }
+ ],
+ "/industries/corporates": [
+  {
+   "q": "What is third-party due diligence?",
+   "a": "Third-party due diligence is the process of checking suppliers, distributors, agents and other partners for legal, financial and reputational risk before and during the relationship. It typically covers ownership, sanctions, bribery and corruption, litigation and adverse media."
+  },
+  {
+   "q": "Can Clarytas screen our whole supplier list?",
+   "a": "Yes. Bulk Screening takes a list of companies and people, screens them in one batch and ranks the results by risk."
+  },
+  {
+   "q": "How does Clarytas find sanctions risk through ownership?",
+   "a": "Clarytas maps shareholders and beneficial owners from corporate registries and screens each of them, so a supplier owned by a sanctioned person is flagged even if its own name is clean."
+  },
+  {
+   "q": "Does Clarytas help with ESG and supply chain laws?",
+   "a": "Clarytas surfaces adverse media and litigation on labour, environmental and human rights issues, which feed into supply chain due diligence under laws such as Germany’s Supply Chain Act."
+  }
+ ],
+ "/industries/risk-consultancies": [
+  {
+   "q": "Can we white-label Clarytas reports?",
+   "a": "Yes. Through our reseller and value-added partner programme, consultancies can deliver Clarytas reports under their own brand. See the Partners page for details."
+  },
+  {
+   "q": "Will Clarytas replace our investigators?",
+   "a": "No. Clarytas automates the search and first-draft work so your investigators can spend their time on judgement, interviews and client advice."
+  },
+  {
+   "q": "Which sources does Clarytas search?",
+   "a": "Sanctions and PEP lists, global media, court and litigation records, corporate registries and regulatory sources, with analysts researching in the source language where needed."
+  },
+  {
+   "q": "Can we keep our own methodology?",
+   "a": "Case Management keeps your review steps, decisions and approvals in one place. Talk to us about matching report structure to your methodology."
+  }
+ ],
+ "/industries/fintech": [
+  {
+   "q": "What is KYB?",
+   "a": "Know Your Business (KYB) is the process of verifying a company before doing business with it: confirming it exists, who owns and controls it, and whether it or its owners carry sanctions, PEP or reputational risk."
+  },
+  {
+   "q": "Can Clarytas be built into our onboarding flow?",
+   "a": "Yes. Clarytas MCP lets your systems and AI assistants run screenings and read results, so checks can happen inside your existing onboarding flow."
+  },
+  {
+   "q": "How does ongoing monitoring work?",
+   "a": "Each customer or merchant stays on a monitoring list and is re-screened automatically. You get an alert when a new sanction, PEP status, lawsuit or adverse story appears."
+  },
+  {
+   "q": "Can Clarytas handle high volumes?",
+   "a": "Bulk Screening processes large lists in one batch, and results are ranked so analysts start with the highest risk."
+  }
+ ],
+ "/industries/crypto": [
+  {
+   "q": "What is counterparty VASP due diligence?",
+   "a": "Before sending or receiving crypto transfers on behalf of customers, a service provider has to assess the other exchange or wallet provider: who owns it, where it is licensed, and whether it is sanctioned or linked to illicit activity."
+  },
+  {
+   "q": "Does Clarytas track sanctioned crypto exchanges?",
+   "a": "Yes. Monitoring flags designations of exchanges and their operators, such as OFAC’s August 2025 action against Grinex and Garantex executives."
+  },
+  {
+   "q": "Does Clarytas cover MiCA?",
+   "a": "The Regulatory Map tracks MiCA and the Transfer of Funds Regulation alongside national AML laws, so you can see what applies where."
+  },
+  {
+   "q": "Can Clarytas research token project teams?",
+   "a": "Yes. Our analysts research founders and teams behind token projects, including corporate roles, litigation and adverse media."
+  }
+ ],
+ "/industries/family-offices": [
+  {
+   "q": "What is a source of wealth check?",
+   "a": "A source of wealth check establishes how a person built their overall wealth, for example through a business sale, inheritance or employment, and whether that account is consistent with public records."
+  },
+  {
+   "q": "Is the research discreet?",
+   "a": "Yes. Clarytas uses public and licensed sources and does not contact the subject. Reports are shared only with the people you authorise."
+  },
+  {
+   "q": "Can Clarytas research people outside Europe?",
+   "a": "Yes. Our analysts research in the source language and cover international registries, courts and media."
+  },
+  {
+   "q": "Do we need a compliance team to use Clarytas?",
+   "a": "No. Reports are written for decision-makers, with clear conclusions and sources, and our analysts are available for questions."
+  }
+ ],
+ "/industries": [
+  {
+   "q": "Which industries are required to carry out due diligence?",
+   "a": "Under EU, UK and US AML rules, banks, payment and e-money firms, crypto-asset service providers, investment firms, lawyers, accountants, estate agents and trust and company service providers are obliged entities. Many other companies carry out third-party due diligence to meet anti-bribery, sanctions and supply chain laws."
+  },
+  {
+   "q": "What is the difference between KYC, KYB and EDD?",
+   "a": "KYC verifies individual customers, KYB verifies companies and their owners, and enhanced due diligence (EDD) is the deeper review applied to higher-risk relationships."
+  },
+  {
+   "q": "Can one platform serve different industries?",
+   "a": "Yes. The checks are the same sources, but the scope, risk rules and reports differ. Clarytas adapts the checks and service level to each use case."
+  }
+ ],
+ "/integrations": [
+  {
+   "q": "What is MCP?",
+   "a": "The Model Context Protocol is an open standard that lets AI assistants use external tools. With Clarytas MCP, an assistant can start a screening and read the sourced results."
+  },
+  {
+   "q": "Which assistants work with Clarytas MCP?",
+   "a": "Any assistant or agent framework that supports MCP."
+  },
+  {
+   "q": "Is my data shared with the AI assistant’s provider?",
+   "a": "Only the results you request are returned to your assistant, under your own account and settings."
+  }
+ ],
+ "/partners": [
+  {
+   "q": "Who can become a Clarytas partner?",
+   "a": "Consultancies, law and advisory firms, software vendors, data providers and training organisations that serve clients with compliance, risk or investigation needs."
+  },
+  {
+   "q": "Can we sell Clarytas under our own brand?",
+   "a": "Yes, through the reseller and value-added programme, subject to a partner agreement."
+  },
+  {
+   "q": "How are referral partners paid?",
+   "a": "Referral partners earn a share of the revenue from clients they introduce. Terms are agreed in the partner agreement."
+  },
+  {
+   "q": "Is there a cost to join?",
+   "a": "Tell us about your firm and we will propose the programme and terms that fit."
+  }
+ ],
+ "/service-levels": [
+  {
+   "q": "Which level do I need?",
+   "a": "Use L1 for routine, lower-risk checks and bulk rescreening, L2 when you need confirmed findings for a decision or an audit file, and L3 for high-risk relationships, disputes or deals."
+  },
+  {
+   "q": "Can I upgrade a check later?",
+   "a": "Yes. An L1 result can be escalated to L2 or L3 from the same subject file."
+  },
+  {
+   "q": "How is pricing set?",
+   "a": "Pricing depends on volume and level. Tell us what you screen and we will send a proposal."
+  }
+ ]
+}

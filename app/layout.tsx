@@ -1,0 +1,58 @@
+import type { Metadata, Viewport } from "next";
+import { Inter, JetBrains_Mono } from "next/font/google";
+import "./globals.css";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import Assistant from "@/components/Assistant";
+import SiteShell from "@/components/SiteShell";
+import JsonLd from "@/components/JsonLd";
+import { SITE } from "@/lib/site";
+
+const inter = Inter({ subsets: ["latin", "latin-ext"], weight: ["300", "400", "500", "600"], variable: "--font-inter", display: "swap" });
+const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono", display: "swap" });
+
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE.url),
+  title: { default: "Clarytas | AI Due Diligence, Verified by Analysts", template: "%s" },
+  description: SITE.description,
+  openGraph: { type: "website", siteName: SITE.name, locale: "en_US", images: ["/og.png"] },
+  twitter: { card: "summary_large_image" },
+  icons: { icon: "/brand/clarytas-mark.png", apple: "/brand/clarytas-mark.png" },
+};
+
+export const viewport: Viewport = { themeColor: "#03081A", width: "device-width", initialScale: 1 };
+
+const org = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${SITE.url}/#organization`,
+      name: SITE.name,
+      legalName: SITE.legalName,
+      url: SITE.url,
+      logo: `${SITE.url}/brand/clarytas-mark.png`,
+      description: SITE.description,
+      address: { "@type": "PostalAddress", addressLocality: SITE.city, addressCountry: "RO" },
+      sameAs: [SITE.linkedin],
+    },
+    { "@type": "WebSite", "@id": `${SITE.url}/#website`, url: SITE.url, name: SITE.name, publisher: { "@id": `${SITE.url}/#organization` } },
+  ],
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="en" className={`${inter.variable} ${mono.variable}`}>
+      <body style={{ margin: 0, background: "#03081A" }}>
+        <a href="#main" className="skip">Skip to content</a>
+        <SiteShell>
+          <Header />
+          <main id="main">{children}</main>
+          <Footer />
+          <Assistant />
+        </SiteShell>
+        <JsonLd data={org} />
+      </body>
+    </html>
+  );
+}

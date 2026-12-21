@@ -1,0 +1,61 @@
+# clarytas.com
+
+Site-ul de prezentare Clarytas: Next.js, exportat ca site static (HTML/CSS/JS) și găzduit pe serverul DirectAdmin (`domains/clarytas.com/public_html`). Nu are nevoie de Node.js pe server.
+
+## Cum îl pornești local
+
+```bash
+npm install
+npm run dev        # http://localhost:3000, se reîncarcă la fiecare modificare
+npm run build      # produce folderul out/ = site-ul complet, gata de urcat
+```
+
+Formularul de contact merge doar pe server (are nevoie de PHP); local afișează mesajul de eroare.
+
+## Unde modifici ce
+
+| Vrei să schimbi… | Fișierul |
+| --- | --- |
+| Meniul, industriile din meniu, titlurile și descrierile SEO ale industriilor, linkuri (LinkedIn, aplicație) | `lib/site.ts` |
+| Textele unei pagini | `components/pages/<Pagina>Content.tsx` (ex. `PlatformContent.tsx`, `IndBanksContent.tsx`) |
+| Întrebările frecvente (FAQ) ale unei pagini | `lib/faqs.json` |
+| Titlul și descrierea SEO ale unei pagini | `app/<pagina>/page.tsx` (`pageMeta(...)`) |
+| Răspunsurile asistentului „Ask Clarytas” | `lib/assistant.ts` |
+| Fondatorii (nume, rol, poză) | `components/Founders.tsx`, poze în `public/team/` |
+| Datele de pe globul „Regulatory Map & Watch” | `lib/home/regwatch.ts` |
+| Footer | `components/Footer.tsx` |
+| Culori și stiluri comune | `app/globals.css` |
+| Politica de confidențialitate | `content/pages/privacy.md` |
+| Adresa la care ajung mesajele din formular | `public/contact.php` (`$TO`, `$FROM`) |
+| Redirect-uri de pe site-ul vechi | `public/.htaccess` |
+| Fișierul pentru asistenți AI | `public/llms.txt` |
+
+Textele paginilor au fost convertite automat din mockup-ul aprobat, de aceea stilurile sunt scrise direct în cod (`style={{ ... }}`). Textul dintre taguri se poate edita liber.
+
+## Blog (Resources)
+
+Fiecare articol este un fișier Markdown în `content/resources/`. Numele fișierului devine adresa: `kyb-vs-kyc.md` → `clarytas.com/resources/kyb-vs-kyc/`.
+
+1. Copiază `content/resources/_template.md`, redenumește-l (fără `_` la început).
+2. Completează titlul, descrierea, data și textul.
+3. Șterge linia `draft: true` când vrei să apară pe site.
+4. Imaginile articolelor merg în `public/blog/`.
+
+Articolele apar automat în pagina Resources, în sitemap și cu date structurate (Article, FAQ). Pentru a vedea și ciornele local: `SHOW_DRAFTS=1 npm run dev`.
+
+Glosarul (`/glossary/...`) funcționează la fel, din `content/glossary/`.
+
+## Publicare pe server
+
+1. `npm run build` → folderul `out/`.
+2. Se urcă **conținutul** lui `out/` (inclusiv fișierele ascunse `.htaccess`) în `public_html` al domeniului, prin File Manager din DirectAdmin sau FTP.
+3. Întâi pe `staging.clarytas.com`, verificat, apoi pe `clarytas.com` (doar cu aprobare).
+
+Atenție: pe `clarytas.com` rulează încă WordPress. Înainte de mutare se face backup, iar WordPress se mută într-un folder separat, nu se șterge.
+
+## Verificare rapidă după publicare
+
+- Toate paginile din meniu se deschid, inclusiv cele 8 industrii.
+- `/sitemap.xml`, `/robots.txt`, `/llms.txt` răspund.
+- `/insights` duce la `/resources/`.
+- Formularul de contact trimite un email la adresa din `contact.php`.

@@ -1,0 +1,288 @@
+import Faq from "@/components/Faq";
+/* Generated from the approved mockup (Integrations.html); edit freely. */
+
+export default function IntegrationsContent() {
+  return (
+    <>
+      <section style={{ position: "relative", paddingTop: "72px", paddingBottom: "96px" }}>
+        <div className="gridbg" style={{ position: "absolute", inset: "0", zIndex: "-1" }} aria-hidden="true"></div>
+        <div
+          className="orb"
+          style={{
+            width: "520px",
+            height: "520px",
+            left: "-140px",
+            top: "-120px",
+            background: "rgba(31,91,255,.32)",
+            zIndex: "-1",
+          }}
+          aria-hidden="true"
+        ></div>
+        <div className="wrap" style={{ display: "flex", flexWrap: "wrap", gap: "56px", alignItems: "center" }}>
+          <div style={{ flex: "1 1 520px", display: "flex", flexDirection: "column", gap: "24px" }}>
+            <h1
+              style={{
+                margin: "0",
+                fontWeight: "300",
+                fontSize: "54px",
+                lineHeight: "1.06",
+                letterSpacing: "-0.03em",
+                color: "#FFFFFF",
+              }}
+            >
+              Works where your team already works
+            </h1>
+            <p
+              style={{
+                margin: "0",
+                fontSize: "18px",
+                lineHeight: "1.6",
+                color: "#A7B5CF",
+                maxWidth: "640px",
+                fontWeight: "300",
+              }}
+            >
+              Run Clarytas from your AI assistant, pull filings straight into reports and screen whole lists at once.
+            </p>
+            <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
+              <a
+                href="/contact"
+                style={{
+                  background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
+                  color: "#FFFFFF",
+                  fontSize: "15px",
+                  fontWeight: "600",
+                  padding: "15px 26px",
+                  borderRadius: "999px",
+                  boxShadow: "0 8px 30px rgba(31,91,255,.45)",
+                }}
+              >
+                Request a demo
+              </a>
+              <a
+                href="/partners"
+                style={{
+                  border: "1px solid rgba(160,190,255,.25)",
+                  color: "#E8EEFA",
+                  fontSize: "15px",
+                  fontWeight: "500",
+                  padding: "14px 26px",
+                  borderRadius: "999px",
+                }}
+              >
+                Become a technology partner
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+        <div
+          className="wrap"
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+        >
+          <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
+            <h2
+              style={{
+                margin: "0",
+                fontSize: "40px",
+                lineHeight: "1.1",
+                fontWeight: "300",
+                letterSpacing: "-0.03em",
+                color: "#FFFFFF",
+                maxWidth: "820px",
+              }}
+            >
+              Ways to connect
+            </h2>
+          </div>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(420px, 1fr))", gap: "16px" }}>
+            <div
+              className="card"
+              style={{
+                border: "1px solid rgba(160,190,255,.12)",
+                background: "rgba(255,255,255,.02)",
+                borderRadius: "18px",
+                padding: "28px",
+                display: "flex",
+                flexDirection: "column",
+                gap: "12px",
+              }}
+            >
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+                Clarytas MCP
+              </h3>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+                Connect Clarytas to any MCP-compatible AI assistant, so your team can run screenings and read results
+                from the tools they already use.
+              </p>
+            </div>
+            <div
+              className="card"
+              style={{
+                border: "1px solid rgba(160,190,255,.12)",
+                background: "rgba(255,255,255,.02)",
+                borderRadius: "18px",
+                padding: "28px",
+                display: "flex",
+                flexDirection: "column",
+                gap: "12px",
+              }}
+            >
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+                SEC &amp; IAPD
+              </h3>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+                Company filings and investment adviser records pulled directly into your reports.
+              </p>
+            </div>
+            <div
+              className="card"
+              style={{
+                border: "1px solid rgba(160,190,255,.12)",
+                background: "rgba(255,255,255,.02)",
+                borderRadius: "18px",
+                padding: "28px",
+                display: "flex",
+                flexDirection: "column",
+                gap: "12px",
+              }}
+            >
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+                Bulk upload
+              </h3>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+                Upload spreadsheets of companies or people and screen them in one batch.
+              </p>
+            </div>
+            <div
+              className="card"
+              style={{
+                border: "1px solid rgba(160,190,255,.12)",
+                background: "rgba(255,255,255,.02)",
+                borderRadius: "18px",
+                padding: "28px",
+                display: "flex",
+                flexDirection: "column",
+                gap: "12px",
+              }}
+            >
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+                Your systems
+              </h3>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+                Need Clarytas inside your onboarding or case tools? Talk to us about connecting it.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+        <div
+          className="wrap"
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+        >
+          <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
+            <h2
+              style={{
+                margin: "0",
+                fontSize: "40px",
+                lineHeight: "1.1",
+                fontWeight: "300",
+                letterSpacing: "-0.03em",
+                color: "#FFFFFF",
+                maxWidth: "820px",
+              }}
+            >
+              Integration questions
+            </h2>
+          </div>
+          <div style={{ borderTop: "1px solid rgba(160,190,255,.12)" }}>
+            <Faq path="/integrations" />
+          </div>
+        </div>
+      </section>
+      <section
+        style={{
+          position: "relative",
+          borderTop: "1px solid rgba(160,190,255,.08)",
+          paddingTop: "110px",
+          paddingBottom: "110px",
+        }}
+      >
+        <div
+          className="orb"
+          style={{
+            width: "620px",
+            height: "620px",
+            left: "50%",
+            top: "-120px",
+            marginLeft: "-310px",
+            background: "rgba(31,91,255,.25)",
+            zIndex: "-1",
+          }}
+          aria-hidden="true"
+        ></div>
+        <div
+          className="wrap"
+          style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: "22px" }}
+        >
+          <h2
+            style={{
+              margin: "0",
+              fontSize: "46px",
+              lineHeight: "1.08",
+              fontWeight: "300",
+              letterSpacing: "-0.03em",
+              color: "#FFFFFF",
+              maxWidth: "760px",
+            }}
+          >
+            Ready to see it on your own subjects?
+          </h2>
+          <p
+            style={{
+              margin: "0",
+              fontSize: "18px",
+              color: "#A7B5CF",
+              maxWidth: "600px",
+              lineHeight: "1.6",
+              fontWeight: "300",
+            }}
+          >
+            Tell us what you screen today. We will set up a demo on real cases from your industry.
+          </p>
+          <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center" }}>
+            <a
+              href="/contact"
+              style={{
+                background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
+                color: "#FFFFFF",
+                fontSize: "15px",
+                fontWeight: "600",
+                padding: "15px 26px",
+                borderRadius: "999px",
+                boxShadow: "0 8px 30px rgba(31,91,255,.45)",
+              }}
+            >
+              Request a demo
+            </a>
+            <a
+              href="/contact"
+              style={{
+                border: "1px solid rgba(160,190,255,.25)",
+                color: "#E8EEFA",
+                fontSize: "15px",
+                fontWeight: "500",
+                padding: "14px 26px",
+                borderRadius: "999px",
+              }}
+            >
+              Talk to our team
+            </a>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
