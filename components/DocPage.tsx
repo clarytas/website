@@ -12,7 +12,14 @@ export default function DocPage({ doc, kind }: { doc: Doc; kind: "article" | "te
   const related = (doc.related || [])
     .map((href) => {
       const ind = INDUSTRIES.find((i) => `/industries/${i.slug}` === href.replace(/\/$/, ""));
-      return { href, label: ind ? ind.name : href.replace(/^\//, "").replace(/[-/]/g, " ") };
+      if (ind) return { href, label: ind.name };
+      const parts = href.replace(/^\/|\/$/g, "").split("/");
+      const ACR: Record<string, string> = { ubo: "UBO", pep: "PEP", kyc: "KYC", kyb: "KYB", aml: "AML", edd: "EDD", osint: "OSINT" };
+      const words = parts[parts.length - 1].split("-").map((w) => ACR[w] || w);
+      let label = words.join(" ");
+      label = label.charAt(0).toUpperCase() + label.slice(1);
+      if (parts[0] === "glossary") label += " (glossary)";
+      return { href, label };
     });
   const ld: object[] = [
     breadcrumbs([
