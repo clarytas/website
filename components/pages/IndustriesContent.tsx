@@ -638,7 +638,7 @@ export default function IndustriesContent() {
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
               <span className="mk" aria-hidden="true" />
-              <span>Regulatory Map tracks AML laws and high-risk lists in 209 jurisdictions</span>
+              <span>Regulatory Map tracks AML laws and high-risk lists in 200+ jurisdictions</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
               <span className="mk" aria-hidden="true" />

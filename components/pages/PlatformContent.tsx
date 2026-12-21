@@ -505,7 +505,7 @@ export default function PlatformContent() {
                 Regulatory Map &amp; Watch
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                AML laws, FATF and EU high-risk lists for 209 jurisdictions, with changes tracked as they land.
+                AML laws, FATF and EU high-risk lists for 200+ jurisdictions, with changes tracked as they land.
               </p>
             </div>
             <div

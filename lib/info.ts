@@ -111,6 +111,13 @@ export const INFO: Info[] = [
       {
         type: "text",
         items: [
+          { title: "US filings in one workspace", text: "For any SEC registrant, Claire opens an EDGAR workspace: filings on one timeline with press, litigation and sanctions results, holders from Schedules 13D/13G and insiders from Forms 3, 4 and 5 screened against sanctions and PEP lists, subsidiaries from Exhibit 21 and five years of XBRL financials." },
+          { title: "Investment advisers", text: "The Regulatory tab adds SEC investment adviser records (IAPD). Each adviser profile is read from the latest Form ADV, with assets, clients, ownership and disclosures, and red flags raised for disciplinary answers." },
+        ],
+      },
+      {
+        type: "text",
+        items: [
           { title: "Romania coverage example", text: "For a Romanian company, Claire queries registry information and consults beneficial ownership records where access is permitted. Open-source research adds Romanian-language media. Where filings or historical records need retrieval, Clarytas can scope analyst-led research." },
           { title: "Coverage is not the same as access", text: "Source availability and record depth vary by jurisdiction. A missing result does not establish that no risk exists, which is why every Claire report records what was searched. Ask us about specific countries, languages and record types." },
         ],
