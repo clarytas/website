@@ -3,7 +3,7 @@
 export const SITE = {
   name: "Clarytas",
   url: "https://clarytas.com",
-  appUrl: "https://next.app.clarytas.com",
+  appUrl: "https://next.app.clarytas.com/login",
   tagline: "AI-powered due diligence and compliance screening, backed by certified analysts.",
   description:
     "Clarytas screens companies and people against sanctions, PEP, adverse media, litigation, corporate registry and UBO data in one run. Material findings link to their sources, and certified analyst review is available.",
