@@ -104,7 +104,7 @@ export function GET() {
     line("About Clarytas", "/about", "Founders, approach and Clarytas Group (Clarytas, Vector, Academia OSINT)."),
     info("/global-research"),
     info("/academy"),
-    line("Partners", "/partners", "Referral, reseller, technology and training partner programs."),
+    line("Partners", "/partners", "Refer clients for a revenue share, resell reports under your own brand at partner pricing, integrate through the API or MCP, or deliver training. Includes the partner application form."),
     line("Contact", "/contact", "Request a demo, ask about pricing or a specific investigation."),
     "",
     "## Common questions",

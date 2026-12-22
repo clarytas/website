@@ -1,3 +1,4 @@
+import { PartnerInvite } from "@/components/Grow";
 import Faq from "@/components/Faq";
 /* Generated from the approved mockup (IndConsult.html); edit freely. */
 
@@ -754,6 +755,7 @@ export default function IndConsultContent() {
           </div>
         </div>
       </section>
+      <PartnerInvite type="resell" text="Deliver due diligence reports under your own brand, with partner pricing and our analysts behind you." />
       <section
         style={{
           position: "relative",

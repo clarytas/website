@@ -1,6 +1,7 @@
 "use client";
 import { useHomeAnimations } from "@/lib/home/useHomeAnimations";
 import LogoMarquee from "@/components/LogoMarquee";
+import Grow from "@/components/Grow";
 import Pillars from "@/components/Pillars";
 import Modules, { HomeResources } from "@/components/Modules";
 /* Generated from the approved mockup (Main.html); edit freely. */
@@ -2267,6 +2268,7 @@ export default function MainContent() {
           </div>
         </div>
       </section>
+      <Grow />
       <HomeResources />
       <section
         style={{

@@ -1,3 +1,4 @@
+import { PartnerInvite } from "@/components/Grow";
 import Faq from "@/components/Faq";
 /* Generated from the approved mockup (IndLegal.html); edit freely. */
 
@@ -762,6 +763,7 @@ export default function IndLegalContent() {
           </div>
         </div>
       </section>
+      <PartnerInvite type="resell" text="Add sourced due diligence to your client work, under your firm’s name, with our analysts behind you." />
       <section
         style={{
           position: "relative",

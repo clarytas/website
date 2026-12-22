@@ -920,7 +920,7 @@ export const MENU: { label: string; href: string; groups?: { href: string; label
       { href: "/about", label: "About Clarytas", note: "Built by investigators" },
       { href: "/global-research", label: "Global research", note: "More than 50 languages" },
       { href: "/academy", label: "Academy & training", note: "OSINT, compliance, Maltego" },
-      { href: "/partners", label: "Partners", note: "Who we work with" },
+      { href: "/partners", label: "Partner program", note: "Refer, resell or integrate" },
       { href: "/contact", label: "Contact", note: "Talk to the team" },
     ],
   },

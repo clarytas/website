@@ -17,7 +17,6 @@ const TOPICS: [string, string][] = [
   ["supply-chain", "Supply chain and suppliers"],
   ["coverage", "Countries and data coverage"],
   ["security", "Security documentation"],
-  ["partnership", "Partnership"],
   ["training", "Training"],
   ["other", "Something else"],
 ];
@@ -96,6 +95,7 @@ export default function ContactForm() {
         <select id="c-topic" name="topic" className="fi" value={topic} onChange={(e) => setTopic(e.target.value)}>
           {TOPICS.map(([k, label]) => <option key={k}>{label}</option>)}
         </select>
+        <span style={{ fontSize: "14px", color: "#475569" }}>Want to refer clients or resell? <a href="/partners/#apply">Use the partner form</a>.</span>
       </div>
       <div style={field}>
         <label htmlFor="c-msg" style={label}>Message</label>

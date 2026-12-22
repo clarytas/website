@@ -136,10 +136,10 @@ export const QA: QAItem[] = [
   },
   {
     q: "How do I become a partner?",
-    a: "We work with referral partners, resellers, technology partners and training partners. Tell us about your firm and we will propose the right program.",
-    link: "Partner programs",
-    href: "/partners/",
-    keys: ["partner", "resell", "referral", "affiliate"],
+    a: "You can refer clients and earn a share of the revenue, resell our reports under your own brand at partner pricing, integrate Clarytas in your software, or train with us. The partner form takes a minute.",
+    link: "Become a partner",
+    href: "/partners/#apply",
+    keys: ["partner", "resell", "referral", "refer ", "affiliate", "commission", "revenue share", "white-label"],
   },
 ];
 
