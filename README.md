@@ -27,7 +27,7 @@ Formularul de contact merge doar pe server (are nevoie de PHP); local afișează
 | Culori și stiluri comune | `app/globals.css` |
 | Politica de confidențialitate | `content/pages/privacy.md` |
 | Adresa la care ajung mesajele din formular | `public/contact.php` (`$TO`, `$FROM`) |
-| Raportul exemplu și toolkit-ul (pagina și PDF-ul) | `components/SampleReport.tsx`, `components/Toolkit.tsx`; PDF-urile se refac cu `npm run build && node scripts/pdf.mjs && npm run build` |
+| Toolkit-ul (pagina și PDF-ul) | `components/Toolkit.tsx`; PDF-ul se reface cu `npm run build && node scripts/pdf.mjs && npm run build` |
 | Subiectele din formular și linkurile de tip `/contact/?topic=pricing` | `components/ContactForm.tsx` (`TOPICS`) |
 | Paginile Platform, Solutions, FAQ, Pricing, Security și meniul | `lib/info.ts` |
 | Cardurile de pe homepage | `components/Modules.tsx` |

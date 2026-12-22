@@ -12,6 +12,7 @@ const row = { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200
 const TOPICS: [string, string][] = [
   ["demo", "Request a demo"],
   ["pricing", "Pricing and service levels"],
+  ["report", "A redacted report"],
   ["investigation", "A specific investigation"],
   ["coverage", "Countries and data coverage"],
   ["security", "Security documentation"],

@@ -31,7 +31,6 @@ export type Info = {
 // Contact links carry a topic, so the form opens with the right subject already selected (see components/ContactForm.tsx).
 const contact = "/contact/";
 const ask = (topic: string) => `/contact/?topic=${topic}`;
-const SAMPLE = "/platform/reports/sample/";
 
 export const INFO: Info[] = [
   // ---------------- Platform ----------------
@@ -44,7 +43,7 @@ export const INFO: Info[] = [
     h1: "From a name to a reviewed report in five steps.",
     lead: "Claire handles the searching, reading and drafting. Your analyst handles identity, judgement and sign-off.",
     cta: { label: "Request a live demo", href: ask("demo") },
-    cta2: { label: "See a sample report", href: SAMPLE },
+    cta2: { label: "Request a redacted report", href: ask("report") },
     sections: [
       {
         type: "steps",
@@ -134,11 +133,11 @@ export const INFO: Info[] = [
     path: "/platform/reports",
     menu: "Reports",
     title: "Due Diligence Reports: Format and Contents | Clarytas",
-    description: "Structured PDF and Word reports with citations on every material finding and a clear statement of what was and was not searched. Read a full sample.",
+    description: "Structured PDF and Word reports with citations on every material finding and a clear statement of what was and was not searched. Redacted reports on request.",
     eyebrow: "Reports",
     h1: "Reports your reviewers can actually check.",
     lead: "Claire drafts structured due diligence reports in PDF and Word, with citations on every material finding and a clear statement of what was and was not searched.",
-    cta: { label: "Open the sample report", href: SAMPLE },
+    cta: { label: "Request a redacted report", href: ask("report") },
     cta2: { label: "Discuss your template", href: ask("demo") },
     panel: {
       title: "Illustrative report excerpt · Example Holdings Ltd. (fictional)",
@@ -177,19 +176,6 @@ export const INFO: Info[] = [
       },
     ],
     related: ["/platform/how-it-works", "/resources/methodology", "/resources/clean-report", "/industries/risk-consultancies"],
-  },
-  {
-    path: "/platform/reports/sample",
-    menu: "Sample report",
-    title: "Sample Due Diligence Report (Fictional) | Clarytas",
-    description: "Read a complete fictional due diligence report: summary, registry data, screening, adverse media, identity basis, sources and stated limitations.",
-    eyebrow: "Sample report",
-    h1: "A sample due diligence report.",
-    lead: "This is a fictional company. It shows how findings, sources, identity checks and limitations are written, so you can judge the format before you talk to us.",
-    cta: { label: "Request a demo", href: ask("demo") },
-    cta2: { label: "Download as PDF", href: "/downloads/clarytas-sample-report.pdf" },
-    sections: [], // the page itself is components/SampleReport.tsx
-    related: ["/platform/reports", "/resources/methodology", "/service-levels", "/solutions/enhanced-due-diligence"],
   },
   {
     path: "/platform/security",
@@ -268,8 +254,8 @@ export const INFO: Info[] = [
     eyebrow: "Enhanced due diligence",
     h1: "Enhanced due diligence that goes beyond the screening hit.",
     lead: "Bring corporate records, adverse media, litigation and sanctions research together to understand the counterparties behind your decisions.",
-    cta: { label: "See a sample report", href: SAMPLE },
-    cta2: { label: "Request a demo", href: ask("demo") },
+    cta: { label: "Request a demo", href: ask("demo") },
+    cta2: { label: "Request a redacted report", href: ask("report") },
     sections: [
       {
         type: "steps",
@@ -309,7 +295,7 @@ export const INFO: Info[] = [
         type: "text",
         items: [
           { title: "When enhanced due diligence is required", text: "EU anti-money laundering rules require it for politically exposed persons, for relationships that involve high-risk third countries, for cross-border correspondent relationships, and wherever your own risk assessment finds higher risk. Many firms also use it before an investment, an acquisition or a large supplier contract, where the reason is commercial rather than regulatory." },
-          { title: "An example", text: "A screening tool clears a distributor: no sanctions, no PEP. An enhanced review finds that a former director was questioned in a procurement inquiry in 2023, and that no beneficial owner appears in the registry extract. Neither fact decides the matter. Both change the questions you ask before signing. Our sample report works through this case." },
+          { title: "An example", text: "A screening tool clears a distributor: no sanctions, no PEP. An enhanced review finds that a former director was questioned in a procurement inquiry in 2023, and that no beneficial owner appears in the registry extract. Neither fact decides the matter. Both change the questions you ask before signing." },
         ],
       },
       {
@@ -333,7 +319,7 @@ export const INFO: Info[] = [
     h1: "Sanctions and PEP screening you can explain.",
     lead: "Screen companies and individuals against integrated sanctions and politically exposed person datasets, then review potential matches with the identifying details side by side.",
     cta: { label: "Request a screening demo", href: ask("demo") },
-    cta2: { label: "See a sample report", href: SAMPLE },
+    cta2: { label: "Request a redacted report", href: ask("report") },
     panel: {
       title: "Screening result · Example Holdings Ltd. (fictional)",
       rows: [
@@ -394,7 +380,7 @@ export const INFO: Info[] = [
     h1: "Adverse media screening that finds the relevant story.",
     lead: "AI-assisted open-source research finds and organises reputationally relevant reporting, in the languages your subjects actually work in.",
     cta: { label: "Request a demo", href: ask("demo") },
-    cta2: { label: "See a sample report", href: SAMPLE },
+    cta2: { label: "Request a redacted report", href: ask("report") },
     panel: {
       title: "Adverse media finding (fictional)",
       rows: [
@@ -456,7 +442,7 @@ export const INFO: Info[] = [
     h1: "Corporate investigations: the company behind the name.",
     lead: "Research corporate structures, ownership, directors, related entities and public-record risk indicators.",
     cta: { label: "Discuss a case", href: ask("investigation") },
-    cta2: { label: "See a sample report", href: SAMPLE },
+    cta2: { label: "Request a redacted report", href: ask("report") },
     panel: {
       title: "Claire · live investigation (fictional subject)",
       rows: [
@@ -617,7 +603,7 @@ export const INFO: Info[] = [
     eyebrow: "Methodology",
     h1: "How we decide what a finding means.",
     lead: "The same principles guide Claire's design and our analysts' work, so reports read consistently whoever produced them.",
-    cta: { label: "See it applied in a sample report", href: SAMPLE },
+    cta: { label: "Request a redacted report", href: ask("report") },
     panel: {
       title: "Source hierarchy",
       rows: [
@@ -684,7 +670,7 @@ export const INFO: Info[] = [
           { q: "How is pricing structured?", a: "Searching and reviewing results is free; credits are used when you generate a report. Ask the team to confirm current terms and volume options." },
           { q: "Can we evaluate Clarytas first?", a: "Yes. We agree a defined evaluation or paid pilot with real subjects, a manual baseline and clear success criteria." },
           { q: "Can I use my own report template?", a: "Yes. Consultancies and in-house teams can use their own structure, headings and risk scale. We configure templates during onboarding." },
-          { q: "Can I see a sample report?", a: "Yes. A complete fictional report is open on this site, with findings, sources, identity checks and limitations." },
+          { q: "Can I see a sample report?", a: "Yes, on request. Tell us your industry and we will send a redacted report." },
           { q: "What formats do reports come in?", a: "PDF and Word, so analysts can edit the draft before delivery." },
           { q: "How is customer data handled?", a: "Request our security documentation, data processing terms and hosting details through the Security page." },
           { q: "Does Clarytas provide human-led research?", a: "Yes. Analyst-reviewed research and full investigations are available, scoped per engagement." },
@@ -703,7 +689,7 @@ export const INFO: Info[] = [
     h1: "How teams use Clarytas.",
     lead: "Seven typical engagements, showing where Claire does the groundwork and where people make the call.",
     cta: { label: "Bring your own case to a demo", href: ask("demo") },
-    cta2: { label: "See a sample report", href: SAMPLE },
+    cta2: { label: "Request a redacted report", href: ask("report") },
     sections: [
       {
         type: "cases",
@@ -816,7 +802,6 @@ export const MENU: { label: string; href: string; groups?: { href: string; label
       { href: "/platform/how-it-works", label: "How it works", note: "From a name to a reviewed report" },
       { href: "/platform/data-coverage", label: "Data & coverage", note: "Where findings come from" },
       { href: "/platform/reports", label: "Reports", note: "What a report contains" },
-      { href: "/platform/reports/sample", label: "Sample report", note: "Read a full example, no form" },
       { href: "/integrations", label: "Integrations & MCP", note: "Use Clarytas from your tools" },
       { href: "/platform/security", label: "Security", note: "Procurement and vendor review" },
       { href: "/pricing", label: "Plans & pricing", note: "Search freely, pay per report" },

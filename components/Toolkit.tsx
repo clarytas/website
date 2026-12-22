@@ -1,5 +1,4 @@
 // Content of /resources/toolkit/. The PDF in public/downloads is printed from this page: run `node scripts/pdf.mjs` after editing.
-import Link from "next/link";
 
 const PROMPTS = [
   {
@@ -119,7 +118,7 @@ export default function Toolkit() {
       </section>
       <section>
         <h2 className="ip-h2">Gap analysis framework</h2>
-        <p className="ip-intro">Fill in one table for each open question. The example uses the company from our fictional <Link href="/platform/reports/sample/">sample report</Link>.</p>
+        <p className="ip-intro">Fill in one table for each open question. The example is about a fictional distributor.</p>
         <div className="ip-tablewrap">
           <table className="ip-table">
             <thead><tr><th scope="col">Question</th><th scope="col">What to write</th><th scope="col">Example</th></tr></thead>

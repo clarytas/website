@@ -1,5 +1,5 @@
-// Prints the sample report and the toolkit to PDF, from the built site in out/.
-// Run after `npm run build`, then build again so that out/ contains the new files:
+// Prints the toolkit to PDF, from the built site in out/.
+// Run after `npm run build`, then build again so that out/ contains the new file:
 //   npm run build && node scripts/pdf.mjs && npm run build
 // Needs Playwright with Chromium (npm i -g playwright).
 import http from "node:http";
@@ -11,7 +11,6 @@ const { chromium } = createRequire(import.meta.url)("playwright");
 const OUT = path.resolve("out");
 const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".png": "image/png", ".woff2": "font/woff2", ".svg": "image/svg+xml" };
 const PAGES = [
-  ["/platform/reports/sample/", "clarytas-sample-report.pdf"],
   ["/resources/toolkit/", "clarytas-ai-due-diligence-toolkit.pdf"],
 ];
 

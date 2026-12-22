@@ -89,7 +89,7 @@ export default function MainContent() {
                 Request a demo
               </a>
               <a
-                href="/platform/reports/sample/"
+                href="/platform/"
                 style={{
                   border: "1px solid rgba(27,58,107,.25)",
                   color: "#0B1736",
@@ -99,7 +99,7 @@ export default function MainContent() {
                   borderRadius: "999px",
                 }}
               >
-                See a sample report
+                See the platform
               </a>
             </div>
           </div>

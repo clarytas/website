@@ -182,13 +182,13 @@ export default function ResourcesContent({ insights }: { insights: React.ReactNo
               }}
             >
               <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
-                Sample report
+                Redacted report
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                See how a sourced Clarytas report reads, finding by finding.
+                See how a sourced Clarytas report reads. We send a redacted one on request.
               </p>
-              <a href="/platform/reports/sample/" style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}>
-                Learn more →
+              <a href="/contact/?topic=report" style={{ marginTop: "auto", color: "#2457E8", fontSize: "14.5px", fontWeight: "500" }}>
+                Request a report →
               </a>
             </div>
           </div>

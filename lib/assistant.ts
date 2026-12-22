@@ -17,9 +17,9 @@ export const QA: QAItem[] = [
   },
   {
     q: "Can I see a sample report?",
-    a: "Yes. A complete fictional report is open on this site, with findings, sources, identity checks and limitations. There is no form to fill in.",
-    link: "Open the sample report",
-    href: "/platform/reports/sample/",
+    a: "Yes, on request. Tell us your industry in the contact form and we will send you a redacted report.",
+    link: "Request a redacted report",
+    href: "/contact/?topic=report",
     keys: ["sample", "example report", "report example", "report look", "see a report", "demo report", "example"],
   },
   {

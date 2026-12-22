@@ -37,16 +37,16 @@ export default function Modules() {
 }
 
 const RES = [
-  { t: "Sample report", d: "A complete fictional report: findings, sources, identity checks and limitations. No form to fill in.", a: "Open the sample report", h: "/platform/reports/sample/" },
   { t: "AI Due Diligence Toolkit", d: "Five annotated EDD prompts, a comparison of AI tool types, a 20-point verification checklist and a gap analysis framework.", a: "Get the free toolkit", h: "/resources/toolkit/" },
   { t: "Typical engagements", d: "Seven examples, from API onboarding for a bank to checking a supplier in Moldova.", a: "See how teams use Clarytas", h: "/resources/case-scenarios/" },
+  { t: "Company registers in CEE", d: "What you can check online in Romania, Moldova, Poland and Czechia, and who can still see beneficial owners.", a: "Read the guide", h: "/resources/company-registers-cee/" },
 ];
 
 export function HomeResources() {
   return (
     <section id="resources" className="hr">
       <div className="wrap">
-        <h2 style={{ marginBottom: "28px" }}>See the work before you talk to us.</h2>
+        <h2 style={{ marginBottom: "28px" }}>Useful before you talk to us.</h2>
         <div className="hr-grid">
           {RES.map((r) => (
             <Link key={r.t} href={r.h} className="hr-card card">

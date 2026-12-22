@@ -154,7 +154,7 @@ export default function InfoPage({ page, children }: { page: Info; children?: Re
   if (parts.length > 1) crumbs.push({ name: name("/" + parts[0]), path: "/" + parts[0] });
   crumbs.push({ name: page.menu, path: page.path });
   const ld: object[] = [breadcrumbs(crumbs)];
-  if (page.path.startsWith("/solutions/") || (page.path.startsWith("/platform/") && page.path !== "/platform/reports/sample"))
+  if (page.path.startsWith("/solutions/") || page.path.startsWith("/platform/"))
     ld.push({
       "@context": "https://schema.org",
       "@type": "Service",

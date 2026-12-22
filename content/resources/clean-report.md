@@ -39,7 +39,7 @@ The first sounds stronger. The second is stronger, because a reviewer can see it
 - The court or registry does not publish records for that period.
 - The tool could not reach the source on the day, and did not say so.
 
-Only the first is good news. An automated tool should report the last four as clearly as it reports a match, and our [sample report](/platform/reports/sample/) shows one way to do it.
+Only the first is good news. An automated tool should report the last four as clearly as it reports a match.
 
 ## Questions to ask before you sign
 
