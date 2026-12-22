@@ -7,6 +7,10 @@ ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
 RewriteEngine On
 
+# Spam addresses left by the October 2026 WordPress hack (/?v=a3f0t2e3...): gone for good
+RewriteCond %{QUERY_STRING} (^|&)[a-z]=([a-z][0-9]){5,}(&|$) [NC]
+RewriteRule ^ - [G,L]
+
 # Force HTTPS and the bare domain (www -> clarytas.com)
 RewriteCond %{HTTPS} !=on [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
