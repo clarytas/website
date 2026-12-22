@@ -26,7 +26,7 @@ Key facts:
 - Service levels: L1 AI Screening (automated, results in minutes), L2 Analyst Review (findings confirmed by a certified analyst), L3 Full Investigation (led by a senior investigator, with manual registry, court and source-language research).
 - Integrations: API for onboarding, AML and procurement systems; Clarytas MCP for MCP-compatible AI assistants; bulk upload of lists.
 - Global research: collaborators cover more than 50 languages and research in the source language, across different alphabets.
-- Regulations it helps clients meet: EU AML Regulation (EU) 2024/1624 (AMLR) and the EU AML directives, FATF Recommendations, UK Money Laundering Regulations 2017, US Bank Secrecy Act and FinCEN Customer Due Diligence rule, EU MiCA (EU) 2023/1114 and the Transfer of Funds Regulation (EU) 2023/1113, UK Bribery Act 2010, US FCPA, UK failure to prevent fraud offence (ECCTA 2023), EU Corporate Sustainability Due Diligence Directive, Germany's Supply Chain Act, and EU, UK, US and UN sanctions regimes.
+- Regulations it helps clients meet: EU AML Regulation (EU) 2024/1624 (AMLR) and the EU AML directives, FATF Recommendations, UK Money Laundering Regulations 2017, US Bank Secrecy Act and FinCEN Customer Due Diligence rule, EU MiCA (EU) 2023/1114 and the Transfer of Funds Regulation (EU) 2023/1113, UK Bribery Act 2010, US FCPA, UK failure to prevent fraud offence (ECCTA 2023), US Uyghur Forced Labor Prevention Act (UFLPA), EU Forced Labour Regulation (EU) 2024/3015, EU Corporate Sustainability Due Diligence Directive, Germany's Supply Chain Act, and EU, UK, US and UN sanctions regimes.
 - Pricing: searching and reviewing results costs nothing; credits are used when Claire generates a report. Individual, team and enterprise plans.
 - Contact: office@clarytas.com`;
 
@@ -39,7 +39,7 @@ const AREAS: [string, string, string][] = [
   ["Sanctions and PEP screening", "/solutions/sanctions-pep-screening", "OFAC, EU, UK and UN lists, PEPs and their associates, with explainable results."],
   ["Adverse media screening", "/solutions/adverse-media", "News and public sources in the subject's own languages."],
   ["UBO and ownership intelligence", "/solutions/ownership-intelligence", "Holding companies, shareholders and indirect owners, with evidence for every link."],
-  ["Third-party and supply-chain due diligence", "/glossary/third-party-due-diligence", "Suppliers, distributors and agents checked for sanctions, bribery, ESG and reputational risk."],
+  ["Third-party and supply-chain due diligence", "/solutions/supply-chain-due-diligence", "Bulk screening of supplier lists for sanctions, ownership, bribery, labor, environmental and reputational risk, with investigation of the higher-risk ones and monitoring."],
   ["Supplier and vendor onboarding", "/industries/corporates", "Bulk screening and monitoring of supplier lists for procurement teams."],
   ["Corporate investigations", "/solutions/corporate-investigations", "The company behind the name: registries, litigation, people and history."],
   ["Pre-investment and M&A due diligence", "/industries/private-equity", "Founder, management, target and LP checks for deal teams."],

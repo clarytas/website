@@ -591,7 +591,104 @@ export const INFO: Info[] = [
         ],
       },
     ],
-    related: ["/solutions", "/industries/banks", "/industries/corporates", "/glossary/ongoing-monitoring"],
+    related: ["/solutions/supply-chain-due-diligence", "/industries/banks", "/industries/corporates", "/glossary/ongoing-monitoring"],
+  },
+
+  {
+    path: "/solutions/supply-chain-due-diligence",
+    menu: "Supply chain due diligence",
+    title: "Supply Chain Due Diligence & Supplier Screening | Clarytas",
+    description: "Screen your whole supplier list for sanctions, ownership, corruption, litigation and labor or environmental reporting, then investigate the few that need it.",
+    eyebrow: "Supply chain",
+    h1: "Supply chain due diligence: know who is behind your suppliers.",
+    lead: "Screen the whole supplier list, look closely at the few that need it, and keep watching the ones you approve. Every finding comes with its source.",
+    cta: { label: "Discuss your supplier list", href: ask("supply-chain") },
+    cta2: { label: "Request a redacted report", href: ask("report") },
+    panel: {
+      title: "Supplier list · first screening (fictional)",
+      rows: [
+        ["Suppliers screened", "240"],
+        ["No findings", "221"],
+        ["To review", "16"],
+        ["To investigate", "3"],
+        ["Typical reason", "Owner, not supplier, on a list"],
+      ],
+      tone: ["", "ok", "warn", "risk", "info"],
+      note: "Every supplier keeps a record of what was searched.",
+    },
+    sections: [
+      {
+        type: "steps",
+        title: "From a supplier list to a decision",
+        steps: [
+          { icon: "doc", title: "Upload the list", text: "Names, countries and registry numbers, from a spreadsheet or through the API." },
+          { icon: "search", title: "Screen everyone", text: "The same checks for every supplier, ranked by risk." },
+          { icon: "link", title: "Look behind the name", text: "Owners, directors and related companies." },
+          { icon: "user", title: "Investigate the few", text: "Analyst review or a full investigation where findings call for it." },
+          { icon: "bell", title: "Keep watching", text: "Alerts when lists, courts, directors or news change." },
+        ],
+      },
+      {
+        type: "table",
+        title: "What we check on each supplier",
+        head: ["Risk", "What Clarytas looks at", "Why it matters"],
+        rows: [
+          ["Sanctions", "The supplier, its directors and its owners, against OFAC, EU, UK and UN lists.", "A supplier that is not listed can still be off limits because of who owns it."],
+          ["Ownership", "Shareholders, holding companies and beneficial owners, where registers allow.", "It shows who profits from the contract, and whether two suppliers share an owner."],
+          ["Bribery and corruption", "Political exposure, links to officials, enforcement actions and media reports.", "Companies can be liable for bribes paid by agents and intermediaries."],
+          ["Labor and human rights", "Media reports, court cases and enforcement on forced labor, child labor and working conditions, in local languages.", "These issues are often reported locally long before they reach an English-language source."],
+          ["Environment", "Reported pollution, permit disputes, fines and litigation.", "It can stop a site, a shipment or a contract."],
+          ["Reliability", "Insolvency, lawsuits, dissolved companies and changes of control.", "Early signs that a supplier may not be able to deliver."],
+        ],
+      },
+      {
+        type: "lists",
+        items: [
+          { title: "When to check", points: ["Before a new supplier is approved", "Before a contract is renewed or extended", "When you enter a new country", "When an owner or a director changes", "When a customer or auditor asks for evidence"] },
+          { title: "Who can be checked", points: ["Direct suppliers and manufacturers", "Sub-suppliers you have identified", "Distributors, agents and resellers", "Logistics and customs intermediaries", "The people who own and run them"] },
+          { title: "What you can show afterwards", points: ["The sources and languages searched", "Each finding with its source", "Who reviewed it and what was decided", "What could not be verified"] },
+        ],
+      },
+      {
+        type: "text",
+        items: [
+          { title: "Not every supplier needs the same depth", text: "A local office supplier and a sole manufacturer in a new market are different risks. Screen everyone at the same basic level, then go deeper by country, sector, value and what the first screening found." },
+          { title: "An example", text: "A parts manufacturer passes a name check. Its registry file shows a new majority shareholder, a holding company set up two months ago. The owner behind it also controls a company named in a labor dispute reported only in the local press. The supplier is not rejected. It is asked to explain, before the contract is signed." },
+        ],
+      },
+      {
+        type: "table",
+        title: "The rules behind supplier checks",
+        head: ["Rule", "What it asks", "Who it affects"],
+        rows: [
+          ["US Uyghur Forced Labor Prevention Act", "Goods made wholly or partly in Xinjiang, or by a listed entity, are presumed to involve forced labor and barred from entry unless the importer proves otherwise.", "Importers into the United States."],
+          ["US FCPA and UK Bribery Act 2010", "Control over the agents and partners who act for you. In the UK, adequate procedures are a defense.", "Companies that use intermediaries abroad."],
+          ["US, EU and UK sanctions", "No dealings with listed parties. Under the OFAC 50 Percent Rule, this extends to companies they own 50 percent or more.", "Any company with international suppliers."],
+          ["EU Corporate Sustainability Due Diligence Directive", "Human rights and environmental due diligence across the chain of activities, applying from 26 July 2029.", "EU companies with more than 5,000 employees and over €1.5 billion turnover, and non-EU companies with over €1.5 billion turnover in the EU."],
+          ["Germany's Supply Chain Act", "Risk management, risk analysis, preventive measures and a complaints procedure. Changes to the law are being discussed.", "Companies with at least 1,000 employees in Germany."],
+          ["EU Forced Labour Regulation", "Products made with forced labor may not be sold in or exported from the EU, from 14 December 2027.", "Businesses of all sizes that sell in the EU."],
+        ],
+      },
+      {
+        type: "text",
+        items: [
+          { title: "Smaller suppliers are affected too", text: "Most companies are below the thresholds of these laws. They still receive the questions, because large customers pass their obligations down through contracts and questionnaires. A documented check of your own suppliers is a faster answer than a new questionnaire each time." },
+          { title: "What this does not replace", text: "Clarytas checks the companies and people in your supply chain. It does not trace materials or products through production, and it does not replace a site audit. It tells you where an audit or a closer question is worth the effort." },
+        ],
+      },
+      {
+        type: "faq",
+        title: "Common questions",
+        items: [
+          { q: "What is supply chain due diligence?", a: "Checking the companies and people that supply your business for legal, financial, human rights, environmental and reputational risk, before you work with them and for as long as you do." },
+          { q: "Can Clarytas screen our whole supplier list?", a: "Yes. Upload the list or send it through the API. Every supplier is screened in one batch and the results are ranked by risk." },
+          { q: "Do you check suppliers beyond the first tier?", a: "Yes, for the companies you can name. Sub-suppliers you identify go through the same checks. Clarytas does not discover an unknown production chain automatically; that takes information from your direct suppliers." },
+          { q: "What do you need to start?", a: "Company name and country for each supplier. A registry number, an address or a website makes the match more certain." },
+          { q: "Does screening make us compliant with supply chain laws?", a: "Not by itself. It gives you the risk information and the record behind your decisions. Policies, contracts, complaints procedures and corrective action remain with your company." },
+        ],
+      },
+    ],
+    related: ["/industries/corporates", "/solutions/ownership-intelligence", "/solutions/monitoring", "/glossary/third-party-due-diligence"],
   },
 
   // ---------------- Resources ----------------
@@ -669,6 +766,7 @@ export const INFO: Info[] = [
           { q: "Is every jurisdiction covered equally?", a: "No. Source access, languages and record depth vary by country. Every report records what was searched, and we can scope analyst-led research where automated sources stop." },
           { q: "How is pricing structured?", a: "Searching and reviewing results is free; credits are used when you generate a report. Ask the team to confirm current terms and volume options." },
           { q: "Can we evaluate Clarytas first?", a: "Yes. We agree a defined evaluation or paid pilot with real subjects, a manual baseline and clear success criteria." },
+          { q: "Do you cover supply chain due diligence?", a: "Yes. You can upload a supplier list, screen every company and its owners in one batch, investigate the higher-risk ones and keep the rest under monitoring. See Supply chain due diligence under Solutions." },
           { q: "Can I use my own report template?", a: "Yes. Consultancies and in-house teams can use their own structure, headings and risk scale. We configure templates during onboarding." },
           { q: "Can I see a sample report?", a: "Yes, on request. Tell us your industry and we will send a redacted report." },
           { q: "What formats do reports come in?", a: "PDF and Word, so analysts can edit the draft before delivery." },
@@ -705,7 +803,7 @@ export const INFO: Info[] = [
         ],
       },
     ],
-    related: ["/industries/private-equity", "/industries/corporates", "/industries/law-firms", "/industries/risk-consultancies"],
+    related: ["/solutions/supply-chain-due-diligence", "/industries/private-equity", "/industries/corporates", "/industries/law-firms", "/industries/risk-consultancies"],
   },
 
   // ---------------- Company ----------------
@@ -839,6 +937,7 @@ export const MENU: { label: string; href: string; groups?: { href: string; label
       { href: "/solutions/adverse-media", label: "Adverse media", note: "In the subject's languages" },
       { href: "/solutions/corporate-investigations", label: "Corporate investigations", note: "The company behind the name" },
       { href: "/solutions/ownership-intelligence", label: "Ownership intelligence", note: "Who really controls it" },
+      { href: "/solutions/supply-chain-due-diligence", label: "Supply chain due diligence", note: "Who is behind your suppliers" },
       { href: "/solutions/monitoring", label: "Re-screening & monitoring", note: "What changed since last time" },
       { href: "/service-levels", label: "Service levels L1–L3", note: "AI, analyst or investigator" },
     ],

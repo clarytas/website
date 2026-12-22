@@ -14,6 +14,7 @@ const TOPICS: [string, string][] = [
   ["pricing", "Pricing and service levels"],
   ["report", "A redacted report"],
   ["investigation", "A specific investigation"],
+  ["supply-chain", "Supply chain and suppliers"],
   ["coverage", "Countries and data coverage"],
   ["security", "Security documentation"],
   ["partnership", "Partnership"],

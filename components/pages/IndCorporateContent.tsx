@@ -1,6 +1,8 @@
 import Faq from "@/components/Faq";
 /* Generated from the approved mockup (IndCorporate.html); edit freely. */
 
+import Link from "next/link";
+
 export default function IndCorporateContent() {
   return (
     <>
@@ -583,7 +585,7 @@ export default function IndCorporateContent() {
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
                   <span className="mk" aria-hidden="true" />
-                  <span>Supplier and vendor onboarding</span>
+                  <span>Supplier and vendor onboarding, as part of <Link href="/solutions/supply-chain-due-diligence/" style={{ color: "#1F5BFF" }}>supply chain due diligence</Link></span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
                   <span className="mk" aria-hidden="true" />
