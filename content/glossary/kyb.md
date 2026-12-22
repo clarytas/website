@@ -1,9 +1,11 @@
 ---
 title: KYB (Know Your Business)
 description: Verifying a company, its directors and its beneficial owners before doing business with it.
+seoTitle: "What Is KYB (Know Your Business)? | Clarytas"
+seoDescription: "KYB means verifying a company, its directors and its beneficial owners before you do business with it. What to check, and how KYB differs from KYC."
 date: 2026-12-21
 updated: 2026-12-21
-related: ["/industries/fintech", "/industries/banks", "/industries/corporates"]
+related: ["/solutions/ownership-intelligence", "/industries/fintech", "/industries/banks", "/industries/corporates"]
 faq:
   - q: Why is KYB harder than KYC?
     a: A company can hide its real owners behind layers of other companies, trusts and nominees in several countries. KYB has to follow that chain to the natural persons at the end of it, using registries that differ from country to country.

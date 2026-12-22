@@ -1,6 +1,8 @@
 ---
 title: "Is this the same person?"
 description: "Resolving identity before an adverse media finding goes into a report: identifiers, transliteration, recording the basis and describing allegations correctly."
+seoTitle: "Identity Resolution in Adverse Media Checks | Clarytas"
+seoDescription: "Same name, wrong person? How to confirm identity before an adverse media finding goes into a report: identifiers, transliteration and wording."
 date: 2026-12-21
 updated: 2026-12-22
 author: "Clarytas team"

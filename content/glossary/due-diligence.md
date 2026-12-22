@@ -1,9 +1,11 @@
 ---
 title: Due diligence
 description: Checking a company or person for legal, financial and reputational risk before and during a business relationship.
+seoTitle: "What Is Due Diligence? | Clarytas"
+seoDescription: "Due diligence means checking a company or person for legal, financial and reputational risk before and during a relationship. Types, steps and who needs it."
 date: 2026-12-21
 updated: 2026-12-21
-related: ["/industries/corporates", "/industries/private-equity", "/industries/banks"]
+related: ["/solutions/enhanced-due-diligence", "/solutions/supply-chain-due-diligence", "/industries/corporates", "/industries/private-equity", "/industries/banks"]
 faq:
   - q: Is due diligence a legal requirement?
     a: For banks, payment firms, crypto providers, lawyers, accountants and other obliged entities under anti-money laundering law, customer due diligence is mandatory. For other companies it is often required indirectly, through anti-bribery, sanctions and supply-chain laws that expect them to know who they deal with.

@@ -2,6 +2,7 @@ import Link from "next/link";
 import JsonLd from "./JsonLd";
 import { formatDate, type Doc } from "@/lib/content";
 import { breadcrumbs } from "@/lib/seo";
+import { INFO } from "@/lib/info";
 import { INDUSTRIES, SITE } from "@/lib/site";
 
 // Layout for one article (/resources/<slug>/) or glossary term (/glossary/<slug>/).
@@ -13,6 +14,8 @@ export default function DocPage({ doc, kind }: { doc: Doc; kind: "article" | "te
     .map((href) => {
       const ind = INDUSTRIES.find((i) => `/industries/${i.slug}` === href.replace(/\/$/, ""));
       if (ind) return { href, label: ind.name };
+      const info = INFO.find((i) => i.path === href.replace(/\/$/, ""));
+      if (info) return { href, label: info.menu };
       const parts = href.replace(/^\/|\/$/g, "").split("/");
       const ACR: Record<string, string> = { ubo: "UBO", pep: "PEP", kyc: "KYC", kyb: "KYB", aml: "AML", edd: "EDD", osint: "OSINT", ai: "AI" };
       const words = parts[parts.length - 1].split("-").map((w) => ACR[w] || w);

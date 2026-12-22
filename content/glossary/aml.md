@@ -1,9 +1,11 @@
 ---
 title: AML compliance
 description: The laws, controls and checks that prevent money laundering and terrorist financing.
+seoTitle: "What Is AML Compliance? | Clarytas"
+seoDescription: "AML compliance covers the laws, controls and checks that prevent money laundering. Who must comply, what a program includes and where due diligence fits."
 date: 2026-12-21
 updated: 2026-12-21
-related: ["/industries/banks", "/industries/crypto", "/industries/law-firms"]
+related: ["/solutions/sanctions-pep-screening", "/industries/banks", "/industries/crypto", "/industries/law-firms"]
 faq:
   - q: What changes with the EU AML Regulation?
     a: Regulation (EU) 2024/1624 replaces many national variations with one directly applicable rulebook for customer due diligence, beneficial ownership and reporting. It applies from 10 July 2027, and the new EU Anti-Money Laundering Authority (AMLA) in Frankfurt will supervise the riskiest firms directly.

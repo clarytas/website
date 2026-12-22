@@ -10,6 +10,8 @@ export type Doc = {
   slug: string;
   title: string;
   description: string;
+  seoTitle?: string; // title in search results, when it should differ from the page title
+  seoDescription?: string;
   date: string; // YYYY-MM-DD
   updated?: string;
   author?: string;
@@ -39,6 +41,8 @@ function readDir(dir: string): Doc[] {
         slug: f.replace(/\.md$/, ""),
         title: String(data.title || f),
         description: String(data.description || ""),
+        seoTitle: data.seoTitle ? String(data.seoTitle) : undefined,
+        seoDescription: data.seoDescription ? String(data.seoDescription) : undefined,
         date: asDate(data.date) || "2026-01-01",
         updated: asDate(data.updated),
         author: data.author ? String(data.author) : undefined,

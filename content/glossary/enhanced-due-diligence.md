@@ -1,9 +1,11 @@
 ---
 title: Enhanced due diligence (EDD)
 description: The deeper review required for higher-risk customers such as PEPs or clients linked to high-risk countries.
+seoTitle: "What Is Enhanced Due Diligence (EDD)? | Clarytas"
+seoDescription: "Enhanced due diligence (EDD) is the deeper review for higher-risk customers, such as PEPs. When it is required, what it covers and how it differs from CDD."
 date: 2026-12-21
 updated: 2026-12-21
-related: ["/industries/banks", "/industries/family-offices", "/industries/law-firms"]
+related: ["/solutions/enhanced-due-diligence", "/industries/banks", "/industries/family-offices", "/industries/law-firms"]
 faq:
   - q: When is enhanced due diligence mandatory?
     a: Under EU rules EDD is required for politically exposed persons, for relationships involving high-risk third countries identified by the European Commission, for cross-border correspondent relationships and wherever the firm's own risk assessment finds higher risk.

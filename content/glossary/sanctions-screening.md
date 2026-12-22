@@ -1,9 +1,11 @@
 ---
 title: Sanctions screening
 description: Checking names and owners against OFAC, EU, UK and UN lists, including ownership and control rules.
+seoTitle: "What Is Sanctions Screening? | Clarytas"
+seoDescription: "Sanctions screening checks names and owners against OFAC, EU, UK and UN lists. How ownership rules work and how to handle false positives."
 date: 2026-12-21
 updated: 2026-12-21
-related: ["/industries/corporates", "/industries/crypto", "/industries/banks"]
+related: ["/solutions/sanctions-pep-screening", "/industries/corporates", "/industries/crypto", "/industries/banks"]
 faq:
   - q: What is the 50% rule?
     a: Under US OFAC guidance, an entity owned 50% or more, individually or in aggregate, by one or more blocked persons is itself blocked, even if it is not on the list. The EU and UK apply similar ownership and control tests, so screening has to cover owners as well as names.

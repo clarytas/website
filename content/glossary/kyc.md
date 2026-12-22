@@ -1,9 +1,11 @@
 ---
 title: KYC (Know Your Customer)
 description: Verifying the identity of individual customers and assessing their money laundering risk under AML rules.
+seoTitle: "What Is KYC (Know Your Customer)? | Clarytas"
+seoDescription: "KYC means verifying who a customer is and assessing their money laundering risk. What the process includes, who must do it and how it differs from EDD."
 date: 2026-12-21
 updated: 2026-12-21
-related: ["/industries/banks", "/industries/fintech", "/industries/crypto"]
+related: ["/solutions/enhanced-due-diligence", "/industries/banks", "/industries/fintech", "/industries/crypto"]
 faq:
   - q: What is the difference between KYC and KYB?
     a: KYC is about individual customers. KYB applies the same logic to companies, and adds checks on the company's registration, directors and beneficial owners.

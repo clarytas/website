@@ -1,9 +1,11 @@
 ---
 title: Ultimate beneficial owner (UBO)
 description: The natural person who ultimately owns or controls a company, and how to trace ownership chains.
+seoTitle: "What Is an Ultimate Beneficial Owner (UBO)? | Clarytas"
+seoDescription: "An ultimate beneficial owner (UBO) is the person who really owns or controls a company. Thresholds, registers and how to trace an ownership chain."
 date: 2026-12-21
 updated: 2026-12-21
-related: ["/industries/law-firms", "/industries/private-equity", "/industries/fintech"]
+related: ["/solutions/ownership-intelligence", "/industries/law-firms", "/industries/private-equity", "/industries/fintech"]
 faq:
   - q: What ownership percentage makes someone a UBO?
     a: In the EU the reference threshold is an ownership interest of around 25%, held directly or indirectly. Control through other means, such as voting agreements or the right to appoint directors, also makes someone a beneficial owner regardless of the percentage.

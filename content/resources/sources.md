@@ -1,6 +1,8 @@
 ---
 title: "Ranking sources in a due diligence report"
 description: "Why a registry extract and a blog post should not carry the same weight, and how a simple source hierarchy makes reports easier to review."
+seoTitle: "Source Reliability in Due Diligence Reports | Clarytas"
+seoDescription: "Why a registry extract and a blog post should not carry the same weight, and how a simple source hierarchy makes reports easier to review."
 date: 2026-12-21
 updated: 2026-12-22
 author: "Clarytas team"

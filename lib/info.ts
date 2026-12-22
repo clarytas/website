@@ -24,6 +24,7 @@ export type Info = {
   cta: { label: string; href: string };
   cta2?: { label: string; href: string };
   panel?: Panel;
+  close?: { title: string; bold: string; text: string }; // call to action at the end of the page
   sections: Section[];
   related: string[]; // paths of other pages
 };
@@ -38,12 +39,13 @@ export const INFO: Info[] = [
     path: "/platform/how-it-works",
     menu: "How it works",
     title: "How Clarytas Works: From a Name to a Reviewed Report",
-    description: "Five steps from a subject name to a cited due diligence report. Claire does the searching and drafting; your analyst confirms identity and signs off.",
+    description: "From a name to a cited due diligence report in five steps. Claire searches and drafts, your analysts decide. See who does what at each step.",
     eyebrow: "How it works",
     h1: "From a name to a reviewed report in five steps.",
-    lead: "Claire handles the searching, reading and drafting. Your analyst handles identity, judgement and sign-off.",
+    lead: "Claire does the searching, reading and drafting, so your analysts spend their time on identity, judgment and sign-off.",
     cta: { label: "Request a live demo", href: ask("demo") },
     cta2: { label: "Request a redacted report", href: ask("report") },
+    close: { title: "Watch it run on", bold: "a name you choose.", text: "Bring a subject you already know well and compare the result." },
     sections: [
       {
         type: "steps",
@@ -82,12 +84,12 @@ export const INFO: Info[] = [
         ],
       },
     ],
-    related: ["/solutions", "/resources/case-scenarios", "/platform/data-coverage", "/platform/reports", "/resources/methodology"],
+    related: ["/resources/how-ai-is-changing-compliance-screening-in-2026", "/solutions", "/resources/case-scenarios", "/platform/data-coverage", "/platform/reports", "/resources/methodology"],
   },
   {
     path: "/platform/data-coverage",
     menu: "Data & coverage",
-    title: "Data & Coverage: Where Clarytas Findings Come From",
+    title: "Due Diligence Data Sources & Coverage | Clarytas",
     description: "Corporate registries, sanctions and PEP data, US litigation and filings, UBO registers and multilingual open sources. Every report says what was searched.",
     eyebrow: "Data & coverage",
     h1: "Know where your intelligence comes from.",
@@ -104,6 +106,7 @@ export const INFO: Info[] = [
       ],
       note: "Coverage varies by jurisdiction and record type.",
     },
+    close: { title: "Ask about", bold: "your countries.", text: "Tell us where your counterparties are and we will say what can be searched there." },
     sections: [
       {
         type: "lists",
@@ -151,6 +154,7 @@ export const INFO: Info[] = [
       tone: ["ok", "", "warn", "", "warn"],
       note: "Research limitation: beneficial ownership remains unverified.",
     },
+    close: { title: "See a report", bold: "before you decide.", text: "Tell us your industry and we will send a redacted one." },
     sections: [
       {
         type: "cards",
@@ -175,12 +179,12 @@ export const INFO: Info[] = [
         items: [{ title: "Your template, your house style", text: "Consultancies and in-house teams can use their own structure, headings and risk rating scale. We configure templates with you during onboarding." }],
       },
     ],
-    related: ["/platform/how-it-works", "/resources/methodology", "/resources/clean-report", "/industries/risk-consultancies"],
+    related: ["/resources/clean-report", "/platform/how-it-works", "/resources/methodology", "/resources/clean-report", "/industries/risk-consultancies"],
   },
   {
     path: "/platform/security",
     menu: "Security",
-    title: "Security & Procurement | Clarytas",
+    title: "Security & Vendor Assessment | Clarytas",
     description: "How Clarytas handles access and customer data, and how to request security documentation, data processing terms and hosting details for your vendor assessment.",
     eyebrow: "Trust & security",
     h1: "Security and procurement.",
@@ -242,7 +246,7 @@ export const INFO: Info[] = [
         items: [{ title: "Start with a pilot", text: "Agree a defined evaluation or paid pilot with real subjects, a manual baseline and clear success criteria, so you can judge Clarytas on your own cases." }],
       },
     ],
-    related: ["/service-levels", "/platform/security", "/resources/faq"],
+    related: ["/resources/economics", "/service-levels", "/platform/security", "/resources/faq"],
   },
 
   // ---------------- Solutions ----------------
@@ -250,12 +254,13 @@ export const INFO: Info[] = [
     path: "/solutions/enhanced-due-diligence",
     menu: "Enhanced due diligence",
     title: "Enhanced Due Diligence (EDD) Software & Research | Clarytas",
-    description: "Bring corporate records, adverse media, litigation and sanctions research together to understand the counterparties behind your decisions, with cited findings.",
+    description: "Enhanced due diligence that shows who you are dealing with: ownership, litigation, adverse media and sanctions in one cited report. Request a demo.",
     eyebrow: "Enhanced due diligence",
     h1: "Enhanced due diligence that goes beyond the screening hit.",
-    lead: "Bring corporate records, adverse media, litigation and sanctions research together to understand the counterparties behind your decisions.",
+    lead: "A clean screening result does not tell you who you are dealing with. See ownership, litigation, media and sanctions in one cited report, before you sign.",
     cta: { label: "Request a demo", href: ask("demo") },
     cta2: { label: "Request a redacted report", href: ask("report") },
+    close: { title: "Try it on", bold: "a counterparty you know.", text: "See what an enhanced review adds to the check you run today." },
     sections: [
       {
         type: "steps",
@@ -308,16 +313,16 @@ export const INFO: Info[] = [
         ],
       },
     ],
-    related: ["/solutions/sanctions-pep-screening", "/solutions/adverse-media", "/platform/reports", "/glossary/enhanced-due-diligence"],
+    related: ["/resources/enhanced-due-diligence-vs-kyc", "/solutions/sanctions-pep-screening", "/solutions/adverse-media", "/platform/reports", "/glossary/enhanced-due-diligence"],
   },
   {
     path: "/solutions/sanctions-pep-screening",
     menu: "Sanctions & PEP screening",
     title: "Sanctions & PEP Screening You Can Explain | Clarytas",
-    description: "Screen companies and individuals against integrated sanctions and PEP datasets, then review potential matches with the identifying details side by side.",
+    description: "Screen companies, owners and directors against OFAC, EU, UK and UN lists and PEP data. See why each match was confirmed or ruled out. Request a demo.",
     eyebrow: "Sanctions & PEP",
     h1: "Sanctions and PEP screening you can explain.",
-    lead: "Screen companies and individuals against integrated sanctions and politically exposed person datasets, then review potential matches with the identifying details side by side.",
+    lead: "Check companies, their owners and their directors against OFAC, EU, UK and UN lists and PEP data. Every match shows why it was confirmed or ruled out, so the next reviewer does not start again.",
     cta: { label: "Request a screening demo", href: ask("demo") },
     cta2: { label: "Request a redacted report", href: ask("report") },
     panel: {
@@ -329,6 +334,7 @@ export const INFO: Info[] = [
       ],
       tone: ["ok", "warn", ""],
     },
+    close: { title: "Bring us", bold: "your hardest name match.", text: "We will show you how it is resolved, step by step." },
     sections: [
       {
         type: "lists",
@@ -369,16 +375,16 @@ export const INFO: Info[] = [
         ],
       },
     ],
-    related: ["/solutions/enhanced-due-diligence", "/platform/data-coverage", "/glossary/sanctions-screening", "/glossary/pep"],
+    related: ["/solutions/supply-chain-due-diligence", "/solutions/enhanced-due-diligence", "/platform/data-coverage", "/glossary/sanctions-screening", "/glossary/pep"],
   },
   {
     path: "/solutions/adverse-media",
     menu: "Adverse media",
-    title: "Adverse Media Research in Every Language | Clarytas",
-    description: "AI-assisted open-source research that finds and organises reputationally relevant reporting in the languages your subjects work in, with identity checks.",
+    title: "Adverse Media Screening in Local Languages | Clarytas",
+    description: "Adverse media screening that reads local-language news in context, confirms it is the right person and separates allegations from outcomes.",
     eyebrow: "Adverse media",
     h1: "Adverse media screening that finds the relevant story.",
-    lead: "AI-assisted open-source research finds and organises reputationally relevant reporting, in the languages your subjects actually work in.",
+    lead: "The story that matters is often published once, locally, in another language. Clarytas finds it, checks that it is about the right person and says what was actually established.",
     cta: { label: "Request a demo", href: ask("demo") },
     cta2: { label: "Request a redacted report", href: ask("report") },
     panel: {
@@ -391,6 +397,7 @@ export const INFO: Info[] = [
       ],
       tone: ["", "", "ok", "warn"],
     },
+    close: { title: "Search for", bold: "the story you might be missing.", text: "Choose a subject and a language, and see what comes back." },
     sections: [
       {
         type: "lists",
@@ -437,10 +444,10 @@ export const INFO: Info[] = [
     path: "/solutions/corporate-investigations",
     menu: "Corporate investigations",
     title: "Corporate Investigations & Company Research | Clarytas",
-    description: "Research corporate structures, ownership, directors, related entities and public-record risk indicators, with analyst-led research where sources run out.",
+    description: "Corporate investigations into owners, directors, related companies and litigation, with investigators who continue where databases stop. Discuss a case.",
     eyebrow: "Corporate investigations",
     h1: "Corporate investigations: the company behind the name.",
-    lead: "Research corporate structures, ownership, directors, related entities and public-record risk indicators.",
+    lead: "Find out who runs the company, what else they run and what the record says about them. When databases stop, our investigators continue.",
     cta: { label: "Discuss a case", href: ask("investigation") },
     cta2: { label: "Request a redacted report", href: ask("report") },
     panel: {
@@ -455,6 +462,7 @@ export const INFO: Info[] = [
       tone: ["", "", "ok", "ok", "warn"],
       note: "10 sources queried · 2 findings for review · 14 citations",
     },
+    close: { title: "Have a company", bold: "you need to understand?", text: "Tell us the question. We will propose the scope." },
     sections: [
       {
         type: "lists",
@@ -497,12 +505,13 @@ export const INFO: Info[] = [
   {
     path: "/solutions/ownership-intelligence",
     menu: "Ownership intelligence",
-    title: "Ownership Intelligence: Map Who Controls a Company | Clarytas",
-    description: "Trace holding companies, shareholders and indirect owners, and see the evidence behind every link. An interactive, fictional example.",
+    title: "Beneficial Ownership & UBO Checks | Clarytas",
+    description: "Trace beneficial owners through holding companies, nominees and indirect shareholders, with a source for every link. Try the interactive example.",
     eyebrow: "Ownership intelligence",
     h1: "Beneficial ownership: see who really controls a company.",
-    lead: "One holding company separates this supplier from its controlling shareholder. Select a node to inspect the evidence.",
+    lead: "The name on the contract is rarely the whole story. In this example, one holding company separates a supplier from the person who controls it. Select a node to inspect the evidence.",
     cta: { label: "Discuss an ownership case", href: ask("investigation") },
+    close: { title: "Who really owns", bold: "your next counterparty?", text: "Give us the company name and we will show you how the chain is traced." },
     sections: [
       { type: "widget", name: "ownership" },
       {
@@ -530,16 +539,16 @@ export const INFO: Info[] = [
         ],
       },
     ],
-    related: ["/solutions/corporate-investigations", "/glossary/ubo", "/global-research"],
+    related: ["/solutions/supply-chain-due-diligence", "/solutions/corporate-investigations", "/glossary/ubo", "/global-research"],
   },
   {
     path: "/solutions/monitoring",
     menu: "Re-screening & monitoring",
-    title: "Re-screening & Ongoing Monitoring | Clarytas",
-    description: "Re-run research on existing relationships and see what changed since the last review: directors, adverse media, litigation, sanctions and PEP status.",
+    title: "Ongoing Monitoring & Re-screening Software | Clarytas",
+    description: "Know when an approved customer or supplier changes: new sanctions, owners, directors, lawsuits or media. Ongoing monitoring set to your review cycle.",
     eyebrow: "Monitoring and re-screening",
     h1: "Ongoing monitoring: due diligence after the first report.",
-    lead: "Re-run research on existing relationships and see what has changed since the last review.",
+    lead: "The company you approved last year may have a new owner, a new lawsuit or a new sanctions listing today. Clarytas re-checks your relationships and shows only what changed.",
     cta: { label: "Discuss monitoring", href: ask("demo") },
     panel: {
       title: "Re-screening update (fictional)",
@@ -551,6 +560,7 @@ export const INFO: Info[] = [
       ],
       tone: ["warn", "warn", "ok", "ok"],
     },
+    close: { title: "Start with", bold: "the relationships you already have.", text: "Bring a list and see what has changed since you approved it." },
     sections: [
       {
         type: "lists",
@@ -598,10 +608,10 @@ export const INFO: Info[] = [
     path: "/solutions/supply-chain-due-diligence",
     menu: "Supply chain due diligence",
     title: "Supply Chain Due Diligence & Supplier Screening | Clarytas",
-    description: "Screen your whole supplier list for sanctions, ownership, corruption, litigation and labor or environmental reporting, then investigate the few that need it.",
+    description: "Know who is behind your suppliers. Screen a whole supplier list for sanctions, ownership, corruption, litigation and forced labor reporting in one batch.",
     eyebrow: "Supply chain",
     h1: "Supply chain due diligence: know who is behind your suppliers.",
-    lead: "Screen the whole supplier list, look closely at the few that need it, and keep watching the ones you approve. Every finding comes with its source.",
+    lead: "One supplier with the wrong owner can stop a shipment, a contract or an audit. Screen your whole list in one batch, investigate the few that need it and keep watching the ones you approve.",
     cta: { label: "Discuss your supplier list", href: ask("supply-chain") },
     cta2: { label: "Request a redacted report", href: ask("report") },
     panel: {
@@ -616,6 +626,7 @@ export const INFO: Info[] = [
       tone: ["", "ok", "warn", "risk", "info"],
       note: "Every supplier keeps a record of what was searched.",
     },
+    close: { title: "See Clarytas on", bold: "your own suppliers.", text: "Bring a sample of your list and see which ones deserve a closer look." },
     sections: [
       {
         type: "steps",
@@ -683,6 +694,7 @@ export const INFO: Info[] = [
           { q: "What is supply chain due diligence?", a: "Checking the companies and people that supply your business for legal, financial, human rights, environmental and reputational risk, before you work with them and for as long as you do." },
           { q: "Can Clarytas screen our whole supplier list?", a: "Yes. Upload the list or send it through the API. Every supplier is screened in one batch and the results are ranked by risk." },
           { q: "Do you check suppliers beyond the first tier?", a: "Yes, for the companies you can name. Sub-suppliers you identify go through the same checks. Clarytas does not discover an unknown production chain automatically; that takes information from your direct suppliers." },
+          { q: "Is this the same as third-party risk management?", a: "It is one part of it. Third-party risk management covers every outside party and also topics such as information security. Supply chain due diligence looks at the suppliers and intermediaries behind your products and services, and at who owns and runs them." },
           { q: "What do you need to start?", a: "Company name and country for each supplier. A registry number, an address or a website makes the match more certain." },
           { q: "Does screening make us compliant with supply chain laws?", a: "Not by itself. It gives you the risk information and the record behind your decisions. Policies, contracts, complaints procedures and corrective action remain with your company." },
         ],
@@ -695,7 +707,7 @@ export const INFO: Info[] = [
   {
     path: "/resources/methodology",
     menu: "Research methodology",
-    title: "Our Research Methodology: How We Weigh a Finding | Clarytas",
+    title: "Due Diligence Research Methodology | Clarytas",
     description: "Source hierarchy, identity resolution, search documentation and human review: the principles behind Claire's design and our analysts' work.",
     eyebrow: "Methodology",
     h1: "How we decide what a finding means.",
@@ -748,7 +760,7 @@ export const INFO: Info[] = [
   {
     path: "/resources/faq",
     menu: "FAQs",
-    title: "Frequently Asked Questions about Clarytas | Clarytas",
+    title: "Clarytas FAQ: Sources, Pricing, Reports, Data",
     description: "What Clarytas and Claire are, which sources and languages it covers, how pricing works, report formats, data handling, human-led research and training.",
     eyebrow: "FAQ",
     h1: "Frequently asked questions.",
@@ -781,8 +793,8 @@ export const INFO: Info[] = [
   {
     path: "/resources/case-scenarios",
     menu: "Typical engagements",
-    title: "How Teams Use Clarytas: Typical Due Diligence Engagements | Clarytas",
-    description: "Seven typical engagements, from API integrations to founder diligence to supplier onboarding in a new market, showing where Claire does the groundwork and where people make the call.",
+    title: "Due Diligence Examples: How Teams Use Clarytas",
+    description: "Seven due diligence examples: API onboarding, bank AML screening, founder checks, supplier onboarding and more, with what Claire did and what people decided.",
     eyebrow: "Typical engagements",
     h1: "How teams use Clarytas.",
     lead: "Seven typical engagements, showing where Claire does the groundwork and where people make the call.",

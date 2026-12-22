@@ -14,7 +14,7 @@ const name = (href: string) => {
   const known: Record<string, string> = {
     "/platform": "Platform overview", "/solutions": "All solutions", "/integrations": "Integrations & MCP", "/service-levels": "Service levels", "/partners": "Partners",
     "/about": "About Clarytas", "/resources/what-ai-cannot-see": "What AI cannot see", "/resources/clean-report": "A clean report is not a complete report",
-    "/resources/identity": "Is this the same person?", "/resources/sources": "Ranking sources in a report",
+    "/resources/identity": "Is this the same person?", "/resources/economics": "The economics of automated EDD", "/resources/enhanced-due-diligence-vs-kyc": "EDD vs. KYC", "/resources/how-ai-is-changing-compliance-screening-in-2026": "How AI is changing screening", "/resources/sources": "Ranking sources in a report",
   };
   if (known[href]) return known[href];
   const last = href.split("/").filter(Boolean).pop() || "";
@@ -161,7 +161,8 @@ export default function InfoPage({ page, children }: { page: Info; children?: Re
       name: page.menu,
       description: page.description,
       serviceType: page.menu,
-      provider: { "@type": "Organization", name: "Clarytas", url: "https://clarytas.com" },
+      provider: { "@id": "https://clarytas.com/#organization" },
+      audience: { "@type": "BusinessAudience", audienceType: "Compliance, legal, procurement and investment teams" },
       areaServed: ["United States", "Worldwide"],
       url: `https://clarytas.com${page.path}/`,
     });
@@ -217,10 +218,10 @@ export default function InfoPage({ page, children }: { page: Info; children?: Re
       </div>
       <section className="ip-cta">
         <div className="wrap">
-          <h2>See Clarytas on <b>your own subject.</b></h2>
-          <p>A live walkthrough with our team.</p>
+          <h2>{page.close?.title || "See Clarytas on"} <b>{page.close?.bold || "your own subject."}</b></h2>
+          <p>{page.close?.text || "A live walkthrough with our team."}</p>
           <div className="ip-actions" style={{ justifyContent: "center" }}>
-            <Link href="/contact/" className="btn-primary">Request a demo</Link>
+            <Link href={page.close ? page.cta.href : "/contact/"} className="btn-primary">{page.close ? page.cta.label : "Request a demo"}</Link>
             <Link href="/service-levels/" className="btn-ghost">Compare service levels</Link>
           </div>
         </div>

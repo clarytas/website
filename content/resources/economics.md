@@ -1,13 +1,15 @@
 ---
 title: "The economics of automated enhanced due diligence"
 description: "How to think about research capacity, cost and analyst review when you evaluate an automated EDD tool, and where the savings usually come from."
+seoTitle: "The Cost of Enhanced Due Diligence, Automated | Clarytas"
+seoDescription: "How to measure the real cost of an enhanced due diligence case, where automation saves analyst time and what to ask when you evaluate an EDD tool."
 date: 2026-12-21
 updated: 2026-12-22
 author: "Clarytas team"
 category: "AI in Due Diligence"
 image: "/blog/economics.jpg"
 imageAlt: "A person marking printed charts on a desk beside a screen"
-related: ["/pricing", "/industries/risk-consultancies", "/platform/how-it-works"]
+related: ["/solutions/enhanced-due-diligence", "/pricing", "/industries/risk-consultancies", "/platform/how-it-works"]
 ---
 Automation can cut repetitive research and report assembly. Whether it saves money depends on what happens around it.
 

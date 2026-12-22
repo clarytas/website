@@ -1,6 +1,8 @@
 ---
 title: Third-party and supply-chain due diligence
 description: Vetting suppliers, distributors and agents for sanctions, bribery, ESG and reputational risk.
+seoTitle: "What Is Third-Party Due Diligence? | Clarytas"
+seoDescription: "Third-party and supply chain due diligence means vetting suppliers, distributors and agents. The laws behind it, the risks to check and a five-step program."
 date: 2026-12-21
 updated: 2026-12-22
 related: ["/solutions/supply-chain-due-diligence", "/industries/corporates", "/industries/risk-consultancies"]

@@ -43,7 +43,8 @@ Fiecare articol este un fișier Markdown în `content/resources/`. Numele fișie
 1. Copiază `content/resources/_template.md`, redenumește-l (fără `_` la început).
 2. Completează titlul, descrierea, data și textul.
 3. Șterge linia `draft: true` când vrei să apară pe site.
-4. Imaginile articolelor merg în `public/blog/` (1600×900), cu câmpurile `image` și `imageAlt`. Sursa și licența fiecărei fotografii se notează în `content/resources/_photo-credits.txt`.
+4. `seoTitle` (sub 60 de caractere) și `seoDescription` (sub 160) sunt textele din Google, când trebuie să difere de titlul paginii.
+5. Imaginile articolelor merg în `public/blog/` (1600×900), cu câmpurile `image` și `imageAlt`. Sursa și licența fiecărei fotografii se notează în `content/resources/_photo-credits.txt`.
 
 Articolele apar automat în pagina Resources, în sitemap și cu date structurate (Article, FAQ). Pentru a vedea și ciornele local: `SHOW_DRAFTS=1 npm run dev`.
 

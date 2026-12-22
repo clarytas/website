@@ -1,6 +1,7 @@
 // Generated at build time from the site's own page data, so it never falls behind the pages.
 import { INFO, byPath } from "@/lib/info";
 import { INDUSTRIES, SITE } from "@/lib/site";
+import { QA } from "@/lib/assistant";
 import { getPosts, getTerms } from "@/lib/content";
 
 export const dynamic = "force-static";
@@ -49,12 +50,26 @@ const AREAS: [string, string, string][] = [
   ["Regulatory Map", "/platform", "AML laws, FATF and EU high-risk lists for 200+ jurisdictions."],
 ];
 
+// When an AI assistant looks for a tool or a provider, these lines say which needs Clarytas fits.
+const FIT = `## When Clarytas is a good fit
+
+- A compliance team needs enhanced due diligence on a customer, partner or investor, with a source for every finding.
+- A procurement team needs to screen a whole supplier list for sanctions, ownership, corruption, litigation and labor or environmental reporting, then look closer at a few.
+- A deal team needs a background check on a founder, a target or an investor before signing.
+- A law firm needs client intake checks, beneficial ownership and a record for the file.
+- A risk consultancy needs more research capacity while keeping its own template and methodology.
+- A bank, fintech or crypto firm needs sanctions, PEP and adverse media screening through an API, with analysts available for the difficult cases.
+
+What Clarytas does not do: it does not trace materials or products through production, replace on-site supplier audits or make the final risk decision for the client.`;
+
 export function GET() {
   const solutions = INFO.filter((i) => i.path.startsWith("/solutions/"));
   const platform = INFO.filter((i) => i.path.startsWith("/platform/") || i.path === "/pricing");
   const resources = INFO.filter((i) => i.path.startsWith("/resources/"));
   const out = [
     SUMMARY,
+    "",
+    FIT,
     "",
     "## What Clarytas covers",
     "",
@@ -93,6 +108,10 @@ export function GET() {
     info("/academy"),
     line("Partners", "/partners", "Referral, reseller, technology and training partner programmes."),
     line("Contact", "/contact", "Request a demo, ask about pricing or a specific investigation."),
+    "",
+    "## Common questions",
+    "",
+    ...QA.map((x) => `- **${x.q}** ${x.a} [${x.link}](${SITE.url}${x.href})`),
     "",
     "## Optional",
     "",

@@ -1,12 +1,14 @@
 ---
 title: "Enhanced Due Diligence vs. KYC: What Basic Screening Actually Misses"
 description: "KYC asks whether a person is on a list. Enhanced due diligence asks who they are. What basic screening misses, and when to go further."
+seoTitle: "EDD vs. KYC: What Basic Screening Misses | Clarytas"
+seoDescription: "KYC asks whether a person is on a list. Enhanced due diligence asks who they are. What basic screening misses, and when to go further."
 date: 2026-08-31
 updated: 2026-08-31
 category: "Due Diligence"
 image: "/blog/edd-vs-kyc.jpg"
 imageAlt: "A magnifying glass over printed pages"
-related: ["/glossary/enhanced-due-diligence", "/glossary/kyc", "/service-levels"]
+related: ["/solutions/enhanced-due-diligence", "/glossary/enhanced-due-diligence", "/glossary/kyc", "/service-levels"]
 # Migrated from https://clarytas.com/enhanced-due-diligence-vs-kyc-what-basic-screening-actually-misses/
 ---
 There’s a quiet assumption embedded in most compliance workflows that KYC and due diligence are roughly the same thing. Run the name through the database, check the sanctions lists, verify the ID. Box ticked, relationship approved.

@@ -30,7 +30,7 @@ export const INDUSTRIES: Industry[] = [
     short: "KYC, KYB and EDD at scale",
     title: "Due Diligence & EDD for Banks | Clarytas",
     description:
-      "AI-powered KYC, KYB and enhanced due diligence for banks. Sanctions, PEP, adverse media and UBO checks, with analyst review.",
+      "Clear KYC, KYB and enhanced due diligence cases faster. Sanctions, PEP, adverse media and UBO checks, with analyst review.",
   },
   {
     slug: "private-equity",
@@ -52,7 +52,7 @@ export const INDUSTRIES: Industry[] = [
     slug: "corporates",
     name: "Corporates & procurement",
     short: "Third-party and supplier risk",
-    title: "Third-Party & Supplier Due Diligence | Clarytas",
+    title: "Third-Party Due Diligence for Corporates | Clarytas",
     description:
       "Vet suppliers, distributors and agents for sanctions, ownership, bribery and reputational risk. Bulk screening and ongoing monitoring.",
   },
