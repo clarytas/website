@@ -2,7 +2,7 @@ import IntegrationsContent from "@/components/pages/IntegrationsContent";
 import JsonLd from "@/components/JsonLd";
 import { pageMeta, breadcrumbs } from "@/lib/seo";
 
-export const metadata = pageMeta("/integrations", "Integrations: Clarytas MCP, SEC & IAPD Data | Clarytas", "Run due diligence from your AI assistant with Clarytas MCP, pull SEC and IAPD records into reports, and screen whole lists by bulk upload.");
+export const metadata = pageMeta("/integrations", "Due Diligence API, MCP & Bulk Screening | Clarytas", "Run due diligence from your AI assistant with Clarytas MCP, connect your own systems through the API, and screen whole lists by bulk upload.");
 
 export default function Page() {
   return (

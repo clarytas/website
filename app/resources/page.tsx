@@ -7,7 +7,7 @@ import { pageMeta, breadcrumbs } from "@/lib/seo";
 export const metadata = pageMeta(
   "/resources",
   "Resources & Insights on Due Diligence and AML | Clarytas",
-  "Articles on sanctions, AML regulation and investigation practice, plus the free AI Due Diligence Toolkit and investigator training."
+  "Practical articles on due diligence, sanctions, AML regulation and investigation practice, plus the free AI Due Diligence Toolkit and investigator training."
 );
 
 export default function Page() {

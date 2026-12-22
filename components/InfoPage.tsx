@@ -12,9 +12,9 @@ const name = (href: string) => {
   const hit = INFO.find((i) => i.path === href.replace(/\/$/, ""));
   if (hit) return hit.menu;
   const known: Record<string, string> = {
-    "/platform": "Claire platform", "/integrations": "Integrations & MCP", "/service-levels": "Service levels", "/partners": "Partners",
+    "/platform": "Platform overview", "/solutions": "All solutions", "/integrations": "Integrations & MCP", "/service-levels": "Service levels", "/partners": "Partners",
     "/about": "About Clarytas", "/resources/what-ai-cannot-see": "What AI cannot see", "/resources/clean-report": "A clean report is not a complete report",
-    "/resources/identity": "Is this the same person?", "/resources/sources": "Ranking sources in a report",
+    "/resources/identity": "Is this the same person?", "/resources/economics": "The economics of automated EDD", "/resources/enhanced-due-diligence-vs-kyc": "EDD vs. KYC", "/resources/how-ai-is-changing-compliance-screening-in-2026": "How AI is changing screening", "/resources/sources": "Ranking sources in a report",
   };
   if (known[href]) return known[href];
   const last = href.split("/").filter(Boolean).pop() || "";
@@ -23,6 +23,10 @@ const name = (href: string) => {
   const label = last.replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
   return href.startsWith("/glossary/") ? label + " (glossary)" : label;
 };
+
+function Cta({ href, label, className }: { href: string; label: string; className: string }) {
+  return href.endsWith(".pdf") ? <a href={href} className={className} download>{label}</a> : <Link href={href} className={className}>{label}</Link>;
+}
 
 function Block({ s }: { s: Section }) {
   switch (s.type) {
@@ -93,7 +97,7 @@ function Block({ s }: { s: Section }) {
               <thead><tr>{s.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
               <tbody>
                 {s.rows.map((r) => (
-                  <tr key={r[0]}>{r.map((c, i) => (i === 0 ? <th key={i} scope="row">{c}</th> : <td key={i}>{c}</td>))}</tr>
+                  <tr key={r[0]}>{r.map((c, i) => (i === 0 ? <th key={i} scope="row">{c}</th> : <td key={i} data-l={s.head[i]}>{c}</td>))}</tr>
                 ))}
               </tbody>
             </table>
@@ -103,6 +107,7 @@ function Block({ s }: { s: Section }) {
     case "faq":
       return (
         <div className="ip-block">
+          {s.title !== "Questions" && <h2 className="ip-h2" style={{ marginBottom: "20px" }}>{s.title}</h2>}
           <div className="ip-faq">
             {s.items.map((f) => (
               <details key={f.q} className="faq">
@@ -124,8 +129,8 @@ function Block({ s }: { s: Section }) {
                 <h3>{c.title}</h3>
                 <dl>
                   <dt>Challenge</dt><dd>{c.challenge}</dd>
-                  <dt>How Claire helped</dt><dd>{c.help}</dd>
-                  <dt>Outcome</dt><dd>{c.outcome}</dd>
+                  <dt>How Claire helps</dt><dd>{c.help}</dd>
+                  <dt>What the team gets</dt><dd>{c.outcome}</dd>
                 </dl>
               </article>
             ))}
@@ -143,7 +148,7 @@ function Block({ s }: { s: Section }) {
   }
 }
 
-export default function InfoPage({ page }: { page: Info }) {
+export default function InfoPage({ page, children }: { page: Info; children?: React.ReactNode }) {
   const crumbs = [{ name: "Home", path: "/" }];
   const parts = page.path.split("/").filter(Boolean);
   if (parts.length > 1) crumbs.push({ name: name("/" + parts[0]), path: "/" + parts[0] });
@@ -153,11 +158,12 @@ export default function InfoPage({ page }: { page: Info }) {
     ld.push({
       "@context": "https://schema.org",
       "@type": "Service",
-      name: page.h1.replace(/\.$/, ""),
+      name: page.menu,
       description: page.description,
       serviceType: page.menu,
-      provider: { "@type": "Organization", name: "Clarytas", url: "https://clarytas.com" },
-      areaServed: ["Europe", "United States", "Worldwide"],
+      provider: { "@id": "https://clarytas.com/#organization" },
+      audience: { "@type": "BusinessAudience", audienceType: "Compliance, legal, procurement and investment teams" },
+      areaServed: ["United States", "Worldwide"],
       url: `https://clarytas.com${page.path}/`,
     });
   for (const s of page.sections)
@@ -177,8 +183,9 @@ export default function InfoPage({ page }: { page: Info }) {
             <span className="eyebrow">{page.eyebrow}</span>
             <h1>{page.h1}</h1>
             <p>{page.lead}</p>
-            <div className="ip-actions">
-              <Link href={page.cta.href} className="btn-primary">{page.cta.label} ↗</Link>
+            <div className="ip-actions noprint">
+              <Cta href={page.cta.href} className="btn-primary" label={page.cta.label} />
+              {page.cta2 && <Cta href={page.cta2.href} className="btn-ghost" label={page.cta2.label} />}
             </div>
           </div>
           {page.panel && (
@@ -196,6 +203,7 @@ export default function InfoPage({ page }: { page: Info }) {
         </div>
       </section>
       <div className="wrap ip-body">
+        {children}
         {page.sections.map((s, i) => <Block key={i} s={s} />)}
         {page.related.length > 0 && (
           <nav className="ip-related" aria-label="Related pages">
@@ -210,10 +218,10 @@ export default function InfoPage({ page }: { page: Info }) {
       </div>
       <section className="ip-cta">
         <div className="wrap">
-          <h2>See Clarytas on <b>your own subject.</b></h2>
-          <p>A live walkthrough with our team.</p>
+          <h2>{page.close?.title || "See Clarytas on"} <b>{page.close?.bold || "your own subject."}</b></h2>
+          <p>{page.close?.text || "A live walkthrough with our team."}</p>
           <div className="ip-actions" style={{ justifyContent: "center" }}>
-            <Link href="/contact/" className="btn-primary">Request a demo ↗</Link>
+            <Link href={page.close ? page.cta.href : "/contact/"} className="btn-primary">{page.close ? page.cta.label : "Request a demo"}</Link>
             <Link href="/service-levels/" className="btn-ghost">Compare service levels</Link>
           </div>
         </div>

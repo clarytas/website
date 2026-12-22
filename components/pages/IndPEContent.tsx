@@ -4,7 +4,7 @@ import Faq from "@/components/Faq";
 export default function IndPEContent() {
   return (
     <>
-      <section style={{ position: "relative", paddingTop: "72px", paddingBottom: "96px" }}>
+      <section style={{ position: "relative", paddingTop: "clamp(42px, 5.8vw, 72px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}>
         <div className="gridbg" style={{ position: "absolute", inset: "0", zIndex: "-1" }} aria-hidden="true"></div>
         <div
           className="orb"
@@ -24,7 +24,7 @@ export default function IndPEContent() {
               style={{
                 margin: "0",
                 fontWeight: "300",
-                fontSize: "54px",
+                fontSize: "clamp(36px, 7.7vw, 54px)",
                 lineHeight: "1.06",
                 letterSpacing: "-0.03em",
                 color: "#0B1736",
@@ -48,7 +48,7 @@ export default function IndPEContent() {
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
               <a
-                href="/contact"
+                href="/contact/"
                 style={{
                   background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
                   color: "#FFFFFF",
@@ -95,7 +95,7 @@ export default function IndPEContent() {
               <div style={{ display: "flex", alignItems: "center", gap: "12px", paddingBottom: "14px" }}>
                 <img src="/brand/clarytas-mark.png" alt="" style={{ width: "30px", height: "30px" }} />
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#0B1736" }}>One run, every source</b>
+                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#0B1736" }}>One run, many sources</b>
                   <span style={{ fontSize: "13px", color: "#64748B" }}>Deal, founder and LP checks</span>
                 </span>
               </div>
@@ -336,7 +336,7 @@ export default function IndPEContent() {
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
                   <span style={{ fontSize: "15px", color: "#0B1736" }}>Regulatory</span>
-                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licences</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licenses</span>
                 </span>
                 <span
                   className="dot"
@@ -361,8 +361,8 @@ export default function IndPEContent() {
                   color: "#475569",
                 }}
               >
-                <span>Verified by a certified analyst</span>
-                <span style={{ color: "#2457E8" }}>L2</span>
+                <span>Certified analyst review</span>
+                <span style={{ color: "#2457E8" }}>Available</span>
               </div>
             </div>
           </div>
@@ -371,13 +371,13 @@ export default function IndPEContent() {
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "40px",
+                fontSize: "clamp(30px, 5.7vw, 40px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -388,7 +388,7 @@ export default function IndPEContent() {
               What makes due diligence hard in private equity
             </h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "16px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 300px), 1fr))", gap: "16px" }}>
             <div
               className="card"
               style={{
@@ -453,13 +453,13 @@ export default function IndPEContent() {
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "40px",
+                fontSize: "clamp(30px, 5.7vw, 40px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -470,7 +470,7 @@ export default function IndPEContent() {
               AI does the searching. Analysts confirm what matters.
             </h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "16px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", gap: "16px" }}>
             <div
               className="card"
               style={{
@@ -487,7 +487,7 @@ export default function IndPEContent() {
                 AI Screening
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Founders, management and targets screened in minutes, with every claim linked to its source.
+                Founders, management and targets screened in minutes, with material findings linked to their sources.
               </p>
             </div>
             <div
@@ -503,7 +503,7 @@ export default function IndPEContent() {
               }}
             >
               <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
-                L3 Full Investigation
+                Full Investigation
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Senior investigators trace ownership, court records and source-language media for complex deals.
@@ -544,7 +544,7 @@ export default function IndPEContent() {
                 Claire AI
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Ask questions about a target in plain English and get answers backed by filings and records.
+                Ask questions about a target in plain English and get answers backed by records.
               </p>
             </div>
           </div>
@@ -553,13 +553,13 @@ export default function IndPEContent() {
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "40px",
+                fontSize: "clamp(30px, 5.7vw, 40px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -635,7 +635,7 @@ export default function IndPEContent() {
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
                   <span className="mk" aria-hidden="true" />
-                  <span>FinCEN AML rule for US investment advisers</span>
+                  <span>FinCEN AML rule for US investment advisers, due to take effect on January 1, 2028</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
                   <span className="mk" aria-hidden="true" />
@@ -649,13 +649,13 @@ export default function IndPEContent() {
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "40px",
+                fontSize: "clamp(30px, 5.7vw, 40px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -674,13 +674,13 @@ export default function IndPEContent() {
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "40px",
+                fontSize: "clamp(30px, 5.7vw, 40px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -691,7 +691,7 @@ export default function IndPEContent() {
               Other industries
             </h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "12px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", gap: "12px" }}>
             <a
               href="/industries/banks"
               className="card"
@@ -767,8 +767,8 @@ export default function IndPEContent() {
         style={{
           position: "relative",
           borderTop: "1px solid rgba(27,58,107,.08)",
-          paddingTop: "110px",
-          paddingBottom: "110px",
+          paddingTop: "clamp(64px, 8.8vw, 110px)",
+          paddingBottom: "clamp(64px, 8.8vw, 110px)",
         }}
       >
         <div
@@ -791,7 +791,7 @@ export default function IndPEContent() {
           <h2
             style={{
               margin: "0",
-              fontSize: "46px",
+              fontSize: "clamp(30px, 6.6vw, 46px)",
               lineHeight: "1.08",
               fontWeight: "300",
               letterSpacing: "-0.03em",
@@ -815,7 +815,7 @@ export default function IndPEContent() {
           </p>
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center" }}>
             <a
-              href="/contact"
+              href="/contact/"
               style={{
                 background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
                 color: "#FFFFFF",
@@ -829,7 +829,7 @@ export default function IndPEContent() {
               Request a demo
             </a>
             <a
-              href="/contact"
+              href="/contact/"
               style={{
                 border: "1px solid rgba(27,58,107,.25)",
                 color: "#0B1736",

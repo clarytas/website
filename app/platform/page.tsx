@@ -2,7 +2,7 @@ import PlatformContent from "@/components/pages/PlatformContent";
 import JsonLd from "@/components/JsonLd";
 import { pageMeta, breadcrumbs } from "@/lib/seo";
 
-export const metadata = pageMeta("/platform", "Due Diligence Platform: AI Screening, Monitoring & Cases | Clarytas", "One platform for AI screening, ongoing monitoring, bulk screening, case management, regulatory watch and Claire AI, with analyst verification built in.");
+export const metadata = pageMeta("/platform", "AI Due Diligence Platform: Screen, Monitor, Report | Clarytas", "One due diligence platform to screen, monitor, manage cases and report, for customers, partners and suppliers, with analyst review available on every check.");
 
 export default function Page() {
   return (

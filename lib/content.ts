@@ -10,11 +10,14 @@ export type Doc = {
   slug: string;
   title: string;
   description: string;
+  seoTitle?: string; // title in search results, when it should differ from the page title
+  seoDescription?: string;
   date: string; // YYYY-MM-DD
   updated?: string;
   author?: string;
   category?: string;
   image?: string;
+  imageAlt?: string;
   tags: string[];
   related?: string[]; // links like "/industries/banks"
   faq?: { q: string; a: string }[];
@@ -38,11 +41,14 @@ function readDir(dir: string): Doc[] {
         slug: f.replace(/\.md$/, ""),
         title: String(data.title || f),
         description: String(data.description || ""),
+        seoTitle: data.seoTitle ? String(data.seoTitle) : undefined,
+        seoDescription: data.seoDescription ? String(data.seoDescription) : undefined,
         date: asDate(data.date) || "2026-01-01",
         updated: asDate(data.updated),
         author: data.author ? String(data.author) : undefined,
         category: data.category ? String(data.category) : undefined,
         image: data.image ? String(data.image) : undefined,
+        imageAlt: data.imageAlt ? String(data.imageAlt) : undefined,
         tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
         related: Array.isArray(data.related) ? data.related.map(String) : undefined,
         faq: Array.isArray(data.faq) ? data.faq : undefined,
@@ -62,5 +68,5 @@ export const getTerm = (slug: string) => getTerms().find((p) => p.slug === slug)
 
 export function formatDate(d: string) {
   const dt = new Date(d + "T00:00:00Z");
-  return dt.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+  return dt.toLocaleDateString("en-US", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 }

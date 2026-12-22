@@ -1,9 +1,11 @@
 ---
 title: Adverse media screening
 description: Searching news and public sources for links to crime, fraud, corruption or other risk.
+seoTitle: "What Is Adverse Media Screening? | Clarytas"
+seoDescription: "Adverse media screening means searching news and public sources for links to crime, fraud or corruption. What counts, how it is checked and what to record."
 date: 2026-12-21
 updated: 2026-12-21
-related: ["/industries/private-equity", "/industries/risk-consultancies", "/industries/family-offices"]
+related: ["/solutions/adverse-media", "/industries/private-equity", "/industries/risk-consultancies", "/industries/family-offices"]
 faq:
   - q: Why search in the source language?
     a: Most local reporting on a person or company is never translated. Searching only in English misses the court reports, investigative articles and regional news where risk usually appears first.
@@ -21,7 +23,7 @@ Sanctions and PEP lists only show what governments have formally decided. Advers
 
 - Searches **in the subject's own language** and in the countries where they operate.
 - Filters out **false positives** such as namesakes.
-- Classifies findings by **risk category** (fraud, bribery, money laundering, organised crime, sanctions, environmental or human rights abuses).
+- Classifies findings by **risk category** (fraud, bribery, money laundering, organized crime, sanctions, environmental or human rights abuses).
 - Weighs **source credibility and date**.
 - Links each finding to its **original source**.
 

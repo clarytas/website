@@ -60,7 +60,7 @@ export default function LevelFinder() {
                 <li key={t} className={j < L.inc.length ? "y" : "n"}>{t}</li>
               ))}
             </ul>
-            <Link href="/contact/" className="btn-primary">Discuss {L.code} ↗</Link>
+            <Link href="/contact/?topic=pricing" className="btn-primary">Discuss {L.code}</Link>
           </>
         ) : (
           <p className="lf-wait">Answer the three questions to see which level we would suggest. You can always start lower and escalate later without starting over.</p>

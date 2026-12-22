@@ -2,7 +2,7 @@
  "/industries/banks": [
   {
    "q": "What is enhanced due diligence (EDD) in banking?",
-   "a": "Enhanced due diligence is the deeper review a bank must apply to higher-risk customers, such as PEPs or clients linked to high-risk countries. It usually covers beneficial ownership, source of funds and wealth, adverse media and closer ongoing monitoring. Clarytas automates the research and has an analyst verify the result."
+   "a": "Enhanced due diligence is the deeper review a bank must apply to higher-risk customers, such as PEPs or clients linked to high-risk countries. It usually covers beneficial ownership, source of funds and wealth, adverse media and closer ongoing monitoring. Clarytas automates the research, and you can add an analyst who verifies the result."
   },
   {
    "q": "Can Clarytas replace our screening database?",
@@ -10,7 +10,7 @@
   },
   {
    "q": "How does Clarytas reduce false positives?",
-   "a": "Each potential match is resolved against identifiers such as date of birth, nationality, registry numbers and ownership links, and an analyst confirms or discards it at L2. You receive confirmed findings with the evidence attached, not a list of name matches."
+   "a": "Each potential match is resolved against identifiers such as date of birth, nationality, registry numbers and ownership links, and with Analyst Review a certified analyst confirms or discards it. You receive confirmed findings with the evidence attached, not a list of name matches."
   },
   {
    "q": "Does Clarytas cover the new EU AML rulebook?",
@@ -20,11 +20,11 @@
  "/industries/private-equity": [
   {
    "q": "What does due diligence on a founder include?",
-   "a": "A founder check typically covers identity confirmation, sanctions and PEP screening, litigation and insolvency history, corporate roles, adverse media and conflicts of interest. Clarytas runs these checks in one pass and an analyst verifies the result."
+   "a": "A founder check typically covers identity confirmation, sanctions and PEP screening, litigation and insolvency history, corporate roles, adverse media and conflicts of interest. Clarytas runs these checks in one pass, and you can add an analyst who verifies the result."
   },
   {
    "q": "How long does a Clarytas background check take?",
-   "a": "An L1 AI screening returns results in minutes. L2 adds analyst review, and L3 investigations are scoped to the deal’s complexity."
+   "a": "An AI Screening returns results in minutes. Analyst Review adds a certified analyst, and a Full Investigation is scoped to the deal’s complexity."
   },
   {
    "q": "Can Clarytas screen investors in a fund (LPs)?",
@@ -50,7 +50,7 @@
   },
   {
    "q": "Can Clarytas support litigation and disputes?",
-   "a": "Yes. Our L3 investigators research opposing parties, trace assets and review court records across jurisdictions."
+   "a": "Yes. Our senior investigators research opposing parties, trace assets and review court records across jurisdictions."
   }
  ],
  "/industries/corporates": [
@@ -68,17 +68,17 @@
   },
   {
    "q": "Does Clarytas help with ESG and supply chain laws?",
-   "a": "Clarytas surfaces adverse media and litigation on labour, environmental and human rights issues, which feed into supply chain due diligence under laws such as Germany’s Supply Chain Act."
+   "a": "Yes. Clarytas screens your supplier list, documents the findings with their sources and keeps a record. That supports the supply chain due diligence your company has to carry out and document."
   }
  ],
  "/industries/risk-consultancies": [
   {
    "q": "Can we white-label Clarytas reports?",
-   "a": "Yes. Through our reseller and value-added partner programme, consultancies can deliver Clarytas reports under their own brand. See the Partners page for details."
+   "a": "Yes. Through our reseller and value-added partner program, consultancies can deliver Clarytas reports under their own brand. See the Partners page for details."
   },
   {
    "q": "Will Clarytas replace our investigators?",
-   "a": "No. Clarytas automates the search and first-draft work so your investigators can spend their time on judgement, interviews and client advice."
+   "a": "No. Clarytas automates the search and first-draft work so your investigators can spend their time on judgment, interviews and client advice."
   },
   {
    "q": "Which sources does Clarytas search?",
@@ -132,11 +132,11 @@
   },
   {
    "q": "Is the research discreet?",
-   "a": "Yes. Clarytas uses public and licensed sources and does not contact the subject. Reports are shared only with the people you authorise."
+   "a": "Yes. Clarytas uses public and licensed sources and does not contact the subject. Reports are shared only with the people you authorize."
   },
   {
-   "q": "Can Clarytas research people outside Europe?",
-   "a": "Yes. Our analysts research in the source language and cover international registries, courts and media."
+   "q": "Can Clarytas research people in any country?",
+   "a": "We research internationally, with collaborators who cover more than 50 languages. Record access differs by country, so we confirm what is available before we start."
   },
   {
    "q": "Do we need a compliance team to use Clarytas?",
@@ -174,11 +174,11 @@
  "/partners": [
   {
    "q": "Who can become a Clarytas partner?",
-   "a": "Consultancies, law and advisory firms, software vendors, data providers and training organisations that serve clients with compliance, risk or investigation needs."
+   "a": "Consultancies, law and advisory firms, software vendors, data providers and training organizations that serve clients with compliance, risk or investigation needs."
   },
   {
    "q": "Can we sell Clarytas under our own brand?",
-   "a": "Yes, through the reseller and value-added programme, subject to a partner agreement."
+   "a": "Yes, through the reseller and value-added program, subject to a partner agreement."
   },
   {
    "q": "How are referral partners paid?",
@@ -186,17 +186,17 @@
   },
   {
    "q": "Is there a cost to join?",
-   "a": "Tell us about your firm and we will propose the programme and terms that fit."
+   "a": "Costs and terms, if any, depend on the program and are set out before you sign. Send the partner form and we will reply with a proposal."
   }
  ],
  "/service-levels": [
   {
    "q": "Which level do I need?",
-   "a": "Use L1 for routine, lower-risk checks and bulk rescreening, L2 when you need confirmed findings for a decision or an audit file, and L3 for high-risk relationships, disputes or deals."
+   "a": "Use AI Screening (L1) for routine, lower-risk checks and bulk rescreening, Analyst Review (L2) when you need confirmed findings for a decision or an audit file, and Full Investigation (L3) for high-risk relationships, disputes or deals."
   },
   {
    "q": "Can I upgrade a check later?",
-   "a": "Yes. An L1 result can be escalated to L2 or L3 from the same subject file."
+   "a": "Yes. An AI Screening result can be escalated to Analyst Review or Full Investigation from the same subject file."
   },
   {
    "q": "How is pricing set?",

@@ -6,11 +6,11 @@ const items = INFO.filter((i) => i.path.startsWith("/solutions/"));
 const page: Info = {
   path: "/solutions",
   menu: "Solutions",
-  title: "Due Diligence Solutions: EDD, Screening, Investigations | Clarytas",
-  description: "Enhanced due diligence, sanctions and PEP screening, adverse media, corporate investigations, ownership intelligence and re-screening, on one platform.",
+  title: "Due Diligence Solutions: EDD, Screening, Suppliers | Clarytas",
+  description: "Enhanced due diligence, sanctions and PEP screening, adverse media, corporate investigations, ownership, supply chain checks and re-screening on one platform.",
   eyebrow: "Solutions",
   h1: "What could change your decision?",
-  lead: "Find the relevant risk signals, put them in context and document what the sources actually support.",
+  lead: "One missed owner, lawsuit or listing can change a deal. Choose the check you need, from a single name to a whole supplier list, and get findings you can act on.",
   cta: { label: "Talk to our team", href: "/contact/" },
   sections: [
     { type: "cards", title: "Solutions", items: items.map((i) => ({ title: i.menu, text: i.lead, href: i.path + "/" })) },

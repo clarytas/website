@@ -1,11 +1,15 @@
 ---
 title: "What AI Cannot See: The Challenge of Accessing Investigative Data"
 description: "How do you verify a 1996 factory purchase when the ownership records start in 2001? Bryan Rosenthal explores what AI can access in due diligence and how investigators can report gaps in the evidence."
+seoTitle: "What AI Cannot See in Due Diligence | Clarytas"
+seoDescription: "What AI can and cannot access in due diligence research, and how investigators should report the gaps in the evidence. By Bryan Rosenthal, CEO of Clarytas."
 date: 2026-12-15
 updated: 2026-12-15
 author: "Bryan Rosenthal"
 category: "AI in Due Diligence"
-related: ["/glossary/source-of-wealth", "/industries/family-offices", "/platform"]
+image: "/blog/what-ai-cannot-see.jpg"
+imageAlt: "Rows of old labelled drawers in an archive"
+related: ["/solutions/corporate-investigations", "/glossary/source-of-wealth", "/industries/family-offices", "/platform"]
 # Migrated from https://clarytas.com/what-ai-cannot-see/
 ---
 Consider a hypothetical example. How would you investigate the source of wealth of a businessman who says he made his first million acquiring a factory in Moldova in the 1990s?

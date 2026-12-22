@@ -4,13 +4,13 @@ const FOUNDERS = [
     name: "Bryan Rosenthal",
     role: "CEO & Co-founder",
     photo: "/team/bryan-rosenthal.jpg",
-    bio: "Bryan has spent about nine years in due diligence and investigations. He has built and led compliance and investigation teams in Bucharest before co-founding Clarytas.",
+    bio: "Bryan has worked in due diligence and investigations for about nine years. Before co-founding Clarytas, he helped build the compliance operations of an international compliance firm.",
   },
   {
     name: "Adrian Dorogan, CAMS",
     role: "Managing Director & Co-founder",
     photo: "/team/adrian-dorogan.jpg",
-    bio: "Adrian co-built the Bucharest operation with Bryan and leads investigations and training at Clarytas.",
+    bio: "Adrian is a Certified Anti-Money Laundering Specialist (CAMS). He built compliance operations at an international firm together with Bryan, and now leads investigations and training at Clarytas.",
   },
 ];
 const BELIEFS = ["Evidence over scores", "Analysts stay in control", "Coverage is stated honestly", "Escalate when automation reaches its limits"];
@@ -33,7 +33,7 @@ export default function Founders() {
       <div className="fd-beliefs">
         <div>
           <span className="eyebrow">Our approach</span>
-          <p>We believe AI should extend what investigators can do, not hide the evidence behind their decisions. We build around real research workflows and the judgement needed to interpret findings.</p>
+          <p>We believe AI should extend what investigators can do, not hide the evidence behind their decisions. We build around real research workflows and the judgment needed to interpret findings.</p>
         </div>
         <ul>{BELIEFS.map((b) => <li key={b}>{b}</li>)}</ul>
       </div>

@@ -3,12 +3,11 @@
 export const SITE = {
   name: "Clarytas",
   url: "https://clarytas.com",
-  appUrl: "https://next.app.clarytas.com",
+  appUrl: "https://next.app.clarytas.com/login",
   tagline: "AI-powered due diligence and compliance screening, backed by certified analysts.",
   description:
-    "Clarytas screens companies and people against sanctions, PEP, adverse media, litigation, corporate registry and UBO data in one run. Every finding is sourced and verified by certified analysts.",
-  city: "Bucharest",
-  country: "Romania",
+    "Clarytas screens companies and people against sanctions, PEP, adverse media, litigation, corporate registry and UBO data in one run. Material findings link to their sources, and certified analyst review is available.",
+  country: "US-registered (Delaware)",
   legalName: "Clarytas LLC",
   linkedin: "https://www.linkedin.com/company/clarytas",
   academy: "https://academiaosint.ro",
@@ -31,7 +30,7 @@ export const INDUSTRIES: Industry[] = [
     short: "KYC, KYB and EDD at scale",
     title: "Due Diligence & EDD for Banks | Clarytas",
     description:
-      "AI-powered KYC, KYB and enhanced due diligence for banks. Sanctions, PEP, adverse media and UBO checks, verified by certified analysts.",
+      "Clear KYC, KYB and enhanced due diligence cases faster. Sanctions, PEP, adverse media and UBO checks, with analyst review.",
   },
   {
     slug: "private-equity",
@@ -47,13 +46,13 @@ export const INDUSTRIES: Industry[] = [
     short: "Client intake and counterparties",
     title: "Client Due Diligence for Law Firms | Clarytas",
     description:
-      "AML client intake, UBO checks, source of funds and litigation support for law firms. Audit-ready reports, verified by analysts.",
+      "AML client intake, UBO checks, source of funds and litigation support for law firms. Audit-ready reports, with analyst review.",
   },
   {
     slug: "corporates",
     name: "Corporates & procurement",
     short: "Third-party and supplier risk",
-    title: "Third-Party & Supplier Due Diligence | Clarytas",
+    title: "Third-Party Due Diligence for Corporates | Clarytas",
     description:
       "Vet suppliers, distributors and agents for sanctions, ownership, bribery and reputational risk. Bulk screening and ongoing monitoring.",
   },

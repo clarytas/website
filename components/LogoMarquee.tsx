@@ -3,11 +3,11 @@ import { LOGOS } from "@/lib/logos";
 function Row({ hidden }: { hidden?: boolean }) {
   return (
     <ul className="lm-row" aria-hidden={hidden ? "true" : undefined}>
-      {LOGOS.map((l) => (
-        <li key={l.name}>
+      {[...LOGOS, ...LOGOS].map((l, i) => (
+        <li key={i} aria-hidden={i >= LOGOS.length ? "true" : undefined}>
           {l.logo ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={l.logo} alt={hidden ? "" : l.name} style={{ height: `${l.h ?? 30}px` }} />
+            <img src={l.logo} alt={hidden || i >= LOGOS.length ? "" : l.name} style={{ height: `${l.h ?? 30}px` }} />
           ) : (
             <span className="lm-word">{l.name}</span>
           )}

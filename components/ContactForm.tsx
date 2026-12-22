@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 // The form posts to /contact.php (public/contact.php), a small PHP script on the same hosting
 // that emails the message to the Clarytas team. No third-party service is involved.
@@ -8,7 +8,27 @@ const label = { fontSize: "14px", color: "#334155" } as const;
 const field = { display: "flex", flexDirection: "column", gap: "8px" } as const;
 const row = { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "16px" } as const;
 
+// Links such as /contact/?topic=pricing open the form with that subject selected.
+const TOPICS: [string, string][] = [
+  ["demo", "Request a demo"],
+  ["pricing", "Pricing and service levels"],
+  ["report", "A redacted report"],
+  ["investigation", "A specific investigation"],
+  ["supply-chain", "Supply chain and suppliers"],
+  ["coverage", "Countries and data coverage"],
+  ["security", "Security documentation"],
+  ["training", "Training"],
+  ["other", "Something else"],
+];
+
 export default function ContactForm() {
+  const [topic, setTopic] = useState(TOPICS[0][1]);
+  useEffect(() => {
+    const t = new URLSearchParams(window.location.search).get("topic");
+    const hit = TOPICS.find(([k]) => k === t);
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the page is static, the address is only known in the browser
+    if (hit) setTopic(hit[1]);
+  }, []);
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
@@ -37,7 +57,7 @@ export default function ContactForm() {
         </span>
         <h2 style={{ margin: 0, fontSize: "30px", fontWeight: 300, color: "#0B1736" }}>Thank you. We have your message.</h2>
         <p style={{ margin: 0, color: "#475569", lineHeight: 1.6 }}>
-          A member of our team will get back to you by email. If it is urgent, ask the assistant in the corner of the page.
+          A member of our team will get back to you by email. If it is urgent, write to office@clarytas.com.
         </p>
         <button
           onClick={() => setState("idle")}
@@ -66,19 +86,16 @@ export default function ContactForm() {
           <input id="c-company" name="company" type="text" className="fi" autoComplete="organization" required maxLength={160} />
         </div>
         <div style={field}>
-          <label htmlFor="c-role" style={label}>Job title</label>
-          <input id="c-role" name="role" type="text" className="fi" autoComplete="organization-title" required maxLength={120} />
+          <label htmlFor="c-role" style={label}>Job title <span style={{ color: "#64748B" }}>(optional)</span></label>
+          <input id="c-role" name="role" type="text" className="fi" autoComplete="organization-title" maxLength={120} />
         </div>
       </div>
       <div style={field}>
         <label htmlFor="c-topic" style={label}>How can we help?</label>
-        <select id="c-topic" name="topic" className="fi">
-          <option>Request a demo</option>
-          <option>Pricing and service levels</option>
-          <option>Partnership</option>
-          <option>A specific investigation</option>
-          <option>Something else</option>
+        <select id="c-topic" name="topic" className="fi" value={topic} onChange={(e) => setTopic(e.target.value)}>
+          {TOPICS.map(([k, label]) => <option key={k}>{label}</option>)}
         </select>
+        <span style={{ fontSize: "14px", color: "#475569" }}>Want to refer clients or resell? <a href="/partners/#apply">Use the partner form</a>.</span>
       </div>
       <div style={field}>
         <label htmlFor="c-msg" style={label}>Message</label>
@@ -97,7 +114,7 @@ export default function ContactForm() {
       </label>
       {state === "error" && (
         <p role="alert" style={{ margin: 0, color: "#DC2626", fontSize: "14px", lineHeight: 1.5 }}>
-          We could not send your message just now. Please try again in a minute, or ask the assistant in the corner of the page.
+          We could not send your message just now. Please try again in a minute, or write to <a href="mailto:office@clarytas.com">office@clarytas.com</a>.
         </p>
       )}
       <button
