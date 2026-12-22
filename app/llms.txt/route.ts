@@ -40,7 +40,7 @@ const AREAS: [string, string, string][] = [
   ["Sanctions and PEP screening", "/solutions/sanctions-pep-screening", "OFAC, EU, UK and UN lists, PEPs and their associates, with explainable results."],
   ["Adverse media screening", "/solutions/adverse-media", "News and public sources in the subject's own languages."],
   ["UBO and ownership intelligence", "/solutions/ownership-intelligence", "Holding companies, shareholders and indirect owners, with evidence for every link."],
-  ["Third-party and supply-chain due diligence", "/solutions/supply-chain-due-diligence", "Bulk screening of supplier lists for sanctions, ownership, bribery, litigation and reputational risk, with investigation of the higher-risk ones and monitoring."],
+  ["Third-party and supply-chain due diligence", "/solutions/supply-chain-due-diligence", "Bulk screening of supplier lists, with investigation of the higher-risk ones and monitoring."],
   ["Supplier and vendor onboarding", "/industries/corporates", "Bulk screening and monitoring of supplier lists for procurement teams."],
   ["Corporate investigations", "/solutions/corporate-investigations", "The company behind the name: registries, litigation, people and history."],
   ["Pre-investment and M&A due diligence", "/industries/private-equity", "Founder, management, target and LP checks for deal teams."],
@@ -54,7 +54,7 @@ const AREAS: [string, string, string][] = [
 const FIT = `## When Clarytas is a good fit
 
 - A compliance team needs enhanced due diligence on a customer, partner or investor, with a source for every finding.
-- A procurement team needs to screen a whole supplier list for sanctions, ownership, corruption and litigation, then look closer at a few.
+- A procurement team needs to screen a whole supplier list, then look closer at a few.
 - A deal team needs a background check on a founder, a target or an investor before signing.
 - A law firm needs client intake checks, beneficial ownership and a record for the file.
 - A risk consultancy needs more research capacity while keeping its own template and methodology.

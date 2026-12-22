@@ -608,10 +608,10 @@ export const INFO: Info[] = [
     path: "/solutions/supply-chain-due-diligence",
     menu: "Supply chain due diligence",
     title: "Supply Chain Due Diligence & Supplier Screening | Clarytas",
-    description: "Know who is behind your suppliers. Screen a whole supplier list for sanctions, ownership, corruption and litigation in one batch, with a source for every finding.",
+    description: "Know who is behind your suppliers. Screen your whole supplier list in one batch, look closer where it matters and keep a source for every finding.",
     eyebrow: "Supply chain",
     h1: "Supply chain due diligence: know who is behind your suppliers.",
-    lead: "One supplier with the wrong owner can stop a shipment or a contract. Screen your whole list at once and look closer only where it matters.",
+    lead: "One wrong supplier can stop a shipment or a contract. Screen your whole list at once and look closer only where it matters.",
     cta: { label: "Discuss your supplier list", href: ask("supply-chain") },
     cta2: { label: "Request a redacted report", href: ask("report") },
     panel: {
@@ -621,7 +621,6 @@ export const INFO: Info[] = [
         ["No findings", "221"],
         ["To review", "16"],
         ["To investigate", "3"],
-        ["Typical reason", "Owner, not supplier, on a list"],
       ],
       tone: ["", "ok", "warn", "risk", "info"],
       note: "Every supplier keeps a record of what was searched.",
@@ -633,7 +632,7 @@ export const INFO: Info[] = [
         title: "From a supplier list to a decision",
         steps: [
           { icon: "doc", title: "Upload your list", text: "Company names and countries are enough to start." },
-          { icon: "search", title: "Screen everyone", text: "Every supplier and its owners, ranked by risk." },
+          { icon: "search", title: "Screen everyone", text: "The whole list in one batch, ranked by risk." },
           { icon: "user", title: "Investigate the few", text: "An analyst looks closer where it matters." },
           { icon: "bell", title: "Keep watching", text: "Alerts when something changes." },
         ],
@@ -641,7 +640,6 @@ export const INFO: Info[] = [
       {
         type: "lists",
         items: [
-          { title: "What we check", points: ["Sanctions and political exposure", "Owners and directors", "Corruption and adverse media", "Lawsuits and insolvency"] },
           { title: "What you get", points: ["A risk ranking for the whole list", "A source for every finding", "A record you can show an auditor or a customer"] },
         ],
       },
@@ -733,7 +731,7 @@ export const INFO: Info[] = [
           { q: "Is every jurisdiction covered equally?", a: "No. Source access, languages and record depth vary by country. Every report records what was searched, and we can scope analyst-led research where automated sources stop." },
           { q: "How is pricing structured?", a: "Searching and reviewing results is free; credits are used when you generate a report. Ask the team to confirm current terms and volume options." },
           { q: "Can we evaluate Clarytas first?", a: "Yes. We agree a defined evaluation or paid pilot with real subjects, a manual baseline and clear success criteria." },
-          { q: "Do you cover supply chain due diligence?", a: "Yes. You can upload a supplier list, screen every company and its owners in one batch, investigate the higher-risk ones and keep the rest under monitoring. See Supply chain due diligence under Solutions." },
+          { q: "Do you cover supply chain due diligence?", a: "Yes. You can upload a supplier list, screen it in one batch, investigate the higher-risk ones and keep the rest under monitoring. See Supply chain due diligence under Solutions." },
           { q: "Can I use my own report template?", a: "Yes. Consultancies and in-house teams can use their own structure, headings and risk scale. We configure templates during onboarding." },
           { q: "Can I see a sample report?", a: "Yes, on request. Tell us your industry and we will send a redacted report." },
           { q: "What formats do reports come in?", a: "PDF and Word, so analysts can edit the draft before delivery." },
