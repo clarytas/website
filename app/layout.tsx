@@ -13,7 +13,7 @@ const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500"], variab
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: "Clarytas | AI Due Diligence, Verified by Analysts", template: "%s" },
+  title: { default: "Clarytas | AI Due Diligence, Backed by Analysts", template: "%s" },
   description: SITE.description,
   openGraph: { type: "website", siteName: SITE.name, locale: "en_US", images: ["/og.png"] },
   twitter: { card: "summary_large_image" },

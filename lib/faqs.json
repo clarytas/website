@@ -2,7 +2,7 @@
  "/industries/banks": [
   {
    "q": "What is enhanced due diligence (EDD) in banking?",
-   "a": "Enhanced due diligence is the deeper review a bank must apply to higher-risk customers, such as PEPs or clients linked to high-risk countries. It usually covers beneficial ownership, source of funds and wealth, adverse media and closer ongoing monitoring. Clarytas automates the research and has an analyst verify the result."
+   "a": "Enhanced due diligence is the deeper review a bank must apply to higher-risk customers, such as PEPs or clients linked to high-risk countries. It usually covers beneficial ownership, source of funds and wealth, adverse media and closer ongoing monitoring. Clarytas automates the research, and from level L2 an analyst verifies the result."
   },
   {
    "q": "Can Clarytas replace our screening database?",
@@ -20,7 +20,7 @@
  "/industries/private-equity": [
   {
    "q": "What does due diligence on a founder include?",
-   "a": "A founder check typically covers identity confirmation, sanctions and PEP screening, litigation and insolvency history, corporate roles, adverse media and conflicts of interest. Clarytas runs these checks in one pass and an analyst verifies the result."
+   "a": "A founder check typically covers identity confirmation, sanctions and PEP screening, litigation and insolvency history, corporate roles, adverse media and conflicts of interest. Clarytas runs these checks in one pass, and from level L2 an analyst verifies the result."
   },
   {
    "q": "How long does a Clarytas background check take?",

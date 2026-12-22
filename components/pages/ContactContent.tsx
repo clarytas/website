@@ -4,7 +4,7 @@ import ContactForm from "@/components/ContactForm";
 export default function ContactContent() {
   return (
     <>
-      <section style={{ position: "relative", paddingTop: "72px", paddingBottom: "110px" }}>
+      <section style={{ position: "relative", paddingTop: "clamp(42px, 5.8vw, 72px)", paddingBottom: "clamp(64px, 8.8vw, 110px)" }}>
         <div className="gridbg" style={{ position: "absolute", inset: "0", zIndex: "-1" }} aria-hidden="true"></div>
         <div
           className="orb"
@@ -24,7 +24,7 @@ export default function ContactContent() {
               style={{
                 margin: "0",
                 fontWeight: "300",
-                fontSize: "54px",
+                fontSize: "clamp(36px, 7.7vw, 54px)",
                 lineHeight: "1.06",
                 letterSpacing: "-0.03em",
                 color: "#0B1736",
@@ -95,7 +95,7 @@ export default function ContactContent() {
               </li>
             </ul>
             <p style={{ margin: "0", fontSize: "15px", color: "#64748B" }}>
-              Need an answer now? Ask the assistant in the corner of the page.
+              Prefer email? Write to office@clarytas.com.
             </p>
           </div>
           <div className="rise" style={{ flex: "1 1 460px", "--d": ".15s" } as React.CSSProperties}>

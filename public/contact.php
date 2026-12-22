@@ -48,7 +48,7 @@ $topic   = field('topic', 80);
 $message = field('message', 5000);
 $consent = field('consent', 5);
 
-if ($name === '' || $company === '' || $role === '' || $consent !== 'yes') reply(422, ['ok' => false, 'error' => 'missing']);
+if ($name === '' || $company === '' || $consent !== 'yes') reply(422, ['ok' => false, 'error' => 'missing']);
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) reply(422, ['ok' => false, 'error' => 'email']);
 
 // Header fields must be single-line.

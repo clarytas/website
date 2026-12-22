@@ -1,11 +1,12 @@
 import Workflow from "@/components/Workflow";
 import Pillars from "@/components/Pillars";
+import PlatformTour from "@/components/PlatformTour";
 /* Generated from the approved mockup (Platform.html); edit freely. */
 
 export default function PlatformContent() {
   return (
     <>
-      <section style={{ position: "relative", paddingTop: "72px", paddingBottom: "96px" }}>
+      <section style={{ position: "relative", paddingTop: "clamp(42px, 5.8vw, 72px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}>
         <div className="gridbg" style={{ position: "absolute", inset: "0", zIndex: "-1" }} aria-hidden="true"></div>
         <div
           className="orb"
@@ -25,7 +26,7 @@ export default function PlatformContent() {
               style={{
                 margin: "0",
                 fontWeight: "300",
-                fontSize: "54px",
+                fontSize: "clamp(36px, 7.7vw, 54px)",
                 lineHeight: "1.06",
                 letterSpacing: "-0.03em",
                 color: "#0B1736",
@@ -44,11 +45,11 @@ export default function PlatformContent() {
               }}
             >
               Clarytas brings screening, investigation, monitoring and regulatory intelligence into one platform, with
-              AI doing the searching and certified analysts verifying what matters.
+              AI doing the searching and, from level L2, certified analysts verifying the findings.
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
               <a
-                href="/contact"
+                href="/contact/"
                 style={{
                   background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
                   color: "#FFFFFF",
@@ -361,7 +362,7 @@ export default function PlatformContent() {
                   color: "#475569",
                 }}
               >
-                <span>Verified by a certified analyst</span>
+                <span>Analyst verification from</span>
                 <span style={{ color: "#2457E8" }}>L2</span>
               </div>
             </div>
@@ -371,13 +372,13 @@ export default function PlatformContent() {
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "40px",
+                fontSize: "clamp(30px, 5.7vw, 40px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -388,19 +389,19 @@ export default function PlatformContent() {
               Five steps, one subject file
             </h2>
           </div>
-          <Workflow label="Five steps, one subject file" steps={[{"icon": "search", "title": "Search", "text": "Enter a company or person"}, {"icon": "link", "title": "Cross-check", "text": "AI queries every source in parallel"}, {"icon": "check", "title": "Verify", "text": "A certified analyst confirms findings"}, {"icon": "doc", "title": "Report", "text": "Sourced report, ready to file"}, {"icon": "bell", "title": "Monitor", "text": "Alerts when anything changes"}]} />
+          <Workflow label="Five steps, one subject file" steps={[{"icon": "search", "title": "Search", "text": "Enter a company or person"}, {"icon": "link", "title": "Cross-check", "text": "AI queries every source in parallel"}, {"icon": "check", "title": "Verify", "text": "From L2, a certified analyst confirms findings"}, {"icon": "doc", "title": "Report", "text": "Sourced report, ready to file"}, {"icon": "bell", "title": "Monitor", "text": "Alerts when anything changes"}]} />
         </div>
       </section>
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "40px",
+                fontSize: "clamp(30px, 5.7vw, 40px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -411,7 +412,7 @@ export default function PlatformContent() {
               Everything your team needs
             </h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "16px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 300px), 1fr))", gap: "16px" }}>
             <div
               className="card"
               style={{
@@ -530,17 +531,18 @@ export default function PlatformContent() {
           </div>
         </div>
       </section>
+      <PlatformTour />
       <Pillars />
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "40px",
+                fontSize: "clamp(30px, 5.7vw, 40px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -592,8 +594,8 @@ export default function PlatformContent() {
         style={{
           position: "relative",
           borderTop: "1px solid rgba(27,58,107,.08)",
-          paddingTop: "110px",
-          paddingBottom: "110px",
+          paddingTop: "clamp(64px, 8.8vw, 110px)",
+          paddingBottom: "clamp(64px, 8.8vw, 110px)",
         }}
       >
         <div
@@ -616,7 +618,7 @@ export default function PlatformContent() {
           <h2
             style={{
               margin: "0",
-              fontSize: "46px",
+              fontSize: "clamp(30px, 6.6vw, 46px)",
               lineHeight: "1.08",
               fontWeight: "300",
               letterSpacing: "-0.03em",
@@ -640,7 +642,7 @@ export default function PlatformContent() {
           </p>
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center" }}>
             <a
-              href="/contact"
+              href="/contact/"
               style={{
                 background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
                 color: "#FFFFFF",
@@ -654,7 +656,7 @@ export default function PlatformContent() {
               Request a demo
             </a>
             <a
-              href="/contact"
+              href="/contact/"
               style={{
                 border: "1px solid rgba(27,58,107,.25)",
                 color: "#0B1736",

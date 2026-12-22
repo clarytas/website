@@ -213,8 +213,11 @@ export function startScene(canvas: HTMLCanvasElement, reduce: boolean): Scene {
         g.fill(path);
       }
       if (stage === 2 && mm > 0.8) {
-        g.font = "600 11px var(--font-inter), system-ui, sans-serif";
-        FLAGS.forEach(([node, label, side, dy], i) => {
+        // On phones the drawing is smaller, so the labels are shorter and drawn larger to stay readable.
+        const k = Math.max(1, Math.min(2, 600 / (canvas.clientWidth || 600)));
+        g.font = `600 ${11 * k}px Inter, system-ui, sans-serif`;
+        FLAGS.forEach(([node, full, side, dy], i) => {
+          const label = k > 1.2 ? full.split(" · ")[0] : full;
           const a = Math.max(0, Math.min(1, ((performance.now() - stageT) / 1000 - 0.3 - i * 0.45) / 0.4));
           if (a <= 0) return;
           const [nx, ny] = NODES[node];
@@ -226,17 +229,17 @@ export function startScene(canvas: HTMLCanvasElement, reduce: boolean): Scene {
           g.beginPath();
           g.arc(X, Y, 14 + ph * 22, 0, 6.2832);
           g.stroke();
-          const w = g.measureText(label).width + 20;
-          const bx = side > 0 ? X + 18 : X - 18 - w;
-          const by = Y + dy - 12;
+          const w = g.measureText(label).width + 20 * k;
+          const bx = Math.max(-296, Math.min(296 - w, side > 0 ? X + 18 : X - 18 - w));
+          const by = Y + dy - 12 * k;
           g.fillStyle = "rgba(255,255,255,.96)";
           g.strokeStyle = "rgba(229,72,77,.5)";
           g.beginPath();
-          g.roundRect(bx, by, w, 24, 12);
+          g.roundRect(bx, by, w, 24 * k, 12 * k);
           g.fill();
           g.stroke();
           g.fillStyle = "#B42318";
-          g.fillText(label, bx + 10, by + 16);
+          g.fillText(label, bx + 10 * k, by + 16 * k);
           g.globalAlpha = 1;
         });
       }

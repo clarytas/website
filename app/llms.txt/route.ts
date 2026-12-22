@@ -14,7 +14,7 @@ const info = (path: string, label?: string) => {
 
 const SUMMARY = `# Clarytas
 
-> Clarytas is an AI-powered due diligence and compliance screening platform, backed by certified analysts. Its AI agent, Claire, plans the research, queries every source directly and drafts a cited report; analysts verify what matters before it reaches the client. One run covers sanctions, politically exposed persons (PEPs), adverse media, litigation and court records, corporate registries, beneficial ownership (UBO), US SEC filings and regulatory sources. Clarytas is based in Bucharest, Romania, and is part of Clarytas Group (Clarytas, Vector, Academia OSINT).
+> Clarytas is an AI-powered due diligence and compliance screening platform, backed by certified analysts. Its AI agent, Claire, plans the research, queries every source directly and drafts a cited report; from service level L2, certified analysts verify the findings before the client receives them. One run covers sanctions, politically exposed persons (PEPs), adverse media, litigation and court records, corporate registries, beneficial ownership (UBO), US SEC filings and regulatory sources. Clarytas is based in Bucharest, Romania, and is part of Clarytas Group (Clarytas, Vector, Academia OSINT).
 
 Clarytas is used for AML (anti-money laundering) compliance, KYC (Know Your Customer), KYB (Know Your Business), customer due diligence (CDD), enhanced due diligence (EDD), sanctions and PEP screening, adverse media screening, UBO and ownership checks, third-party and supply-chain due diligence, vendor and supplier onboarding, pre-investment and M&A due diligence, corporate investigations, source of wealth and source of funds checks, and ongoing monitoring of customers, suppliers and counterparties.
 
@@ -45,6 +45,7 @@ const AREAS: [string, string, string][] = [
   ["Pre-investment and M&A due diligence", "/industries/private-equity", "Founder, management, target and LP checks for deal teams."],
   ["Source of wealth and source of funds", "/glossary/source-of-wealth", "How a person built their wealth and where the money in a transaction comes from."],
   ["Ongoing monitoring", "/solutions/monitoring", "Re-screening with alerts when lists, courts or news change."],
+  ["Company registers in Central and Eastern Europe", "/resources/company-registers-cee", "What can be checked online in Romania, Moldova, Poland and Czechia, and who can see beneficial owners."],
   ["US SEC filings and investment advisers", "/platform/data-coverage", "SEC EDGAR workspace, ownership and insider checks, XBRL financials, IAPD and Form ADV."],
   ["Regulatory Map", "/platform", "AML laws, FATF and EU high-risk lists for 200+ jurisdictions."],
 ];

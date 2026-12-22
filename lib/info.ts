@@ -22,12 +22,16 @@ export type Info = {
   h1: string;
   lead: string;
   cta: { label: string; href: string };
+  cta2?: { label: string; href: string };
   panel?: Panel;
   sections: Section[];
   related: string[]; // paths of other pages
 };
 
+// Contact links carry a topic, so the form opens with the right subject already selected (see components/ContactForm.tsx).
 const contact = "/contact/";
+const ask = (topic: string) => `/contact/?topic=${topic}`;
+const SAMPLE = "/platform/reports/sample/";
 
 export const INFO: Info[] = [
   // ---------------- Platform ----------------
@@ -39,7 +43,8 @@ export const INFO: Info[] = [
     eyebrow: "How it works",
     h1: "From a name to a reviewed report in five steps.",
     lead: "Claire handles the searching, reading and drafting. Your analyst handles identity, judgement and sign-off.",
-    cta: { label: "See the workflow live", href: contact },
+    cta: { label: "Request a live demo", href: ask("demo") },
+    cta2: { label: "See a sample report", href: SAMPLE },
     sections: [
       {
         type: "steps",
@@ -78,7 +83,7 @@ export const INFO: Info[] = [
         ],
       },
     ],
-    related: ["/platform", "/platform/data-coverage", "/platform/reports", "/resources/methodology"],
+    related: ["/solutions", "/resources/case-scenarios", "/platform/data-coverage", "/platform/reports", "/resources/methodology"],
   },
   {
     path: "/platform/data-coverage",
@@ -88,7 +93,7 @@ export const INFO: Info[] = [
     eyebrow: "Data & coverage",
     h1: "Know where your intelligence comes from.",
     lead: "Due diligence is only as good as the sources behind it. Claire combines direct database queries with AI-assisted open-source research, and every report says which sources were used.",
-    cta: { label: "Discuss your coverage requirements", href: contact },
+    cta: { label: "Ask about your countries", href: ask("coverage") },
     panel: {
       title: "Selected sources",
       rows: [
@@ -127,13 +132,14 @@ export const INFO: Info[] = [
   },
   {
     path: "/platform/reports",
-    menu: "Reports & sample",
-    title: "Due Diligence Reports & Sample Report | Clarytas",
-    description: "Structured PDF and Word reports with citations on every material finding and a clear statement of what was and was not searched. See an illustrative excerpt.",
+    menu: "Reports",
+    title: "Due Diligence Reports: Format and Contents | Clarytas",
+    description: "Structured PDF and Word reports with citations on every material finding and a clear statement of what was and was not searched. Read a full sample.",
     eyebrow: "Reports",
     h1: "Reports your reviewers can actually check.",
     lead: "Claire drafts structured due diligence reports in PDF and Word, with citations on every material finding and a clear statement of what was and was not searched.",
-    cta: { label: "Request a redacted report", href: contact },
+    cta: { label: "Open the sample report", href: SAMPLE },
+    cta2: { label: "Discuss your template", href: ask("demo") },
     panel: {
       title: "Illustrative report excerpt · Example Holdings Ltd. (fictional)",
       rows: [
@@ -173,14 +179,27 @@ export const INFO: Info[] = [
     related: ["/platform/how-it-works", "/resources/methodology", "/resources/clean-report", "/industries/risk-consultancies"],
   },
   {
+    path: "/platform/reports/sample",
+    menu: "Sample report",
+    title: "Sample Due Diligence Report (Fictional) | Clarytas",
+    description: "Read a complete fictional due diligence report: summary, registry data, screening, adverse media, identity basis, sources and stated limitations.",
+    eyebrow: "Sample report",
+    h1: "A sample due diligence report.",
+    lead: "This is a fictional company. It shows how findings, sources, identity checks and limitations are written, so you can judge the format before you talk to us.",
+    cta: { label: "Request a demo", href: ask("demo") },
+    cta2: { label: "Download as PDF", href: "/downloads/clarytas-sample-report.pdf" },
+    sections: [], // the page itself is components/SampleReport.tsx
+    related: ["/platform/reports", "/resources/methodology", "/service-levels", "/solutions/enhanced-due-diligence"],
+  },
+  {
     path: "/platform/security",
     menu: "Security",
     title: "Security & Procurement | Clarytas",
-    description: "How Claire handles access and customer data, and how to request security documentation, data processing terms and hosting details for your vendor assessment.",
+    description: "How Clarytas handles access and customer data, and how to request security documentation, data processing terms and hosting details for your vendor assessment.",
     eyebrow: "Trust & security",
     h1: "Security and procurement.",
-    lead: "Review how Claire handles access and customer data, and request documentation for your vendor assessment.",
-    cta: { label: "Request security documentation", href: contact },
+    lead: "Review how Clarytas handles access and customer data, and request documentation for your vendor assessment.",
+    cta: { label: "Request security documentation", href: ask("security") },
     panel: {
       title: "Vendor assessment pack",
       rows: [
@@ -195,7 +214,7 @@ export const INFO: Info[] = [
         type: "lists",
         items: [
           { title: "Access and encryption", points: ["Single sign-on support", "Encryption in transit and at rest", "Role-based access controls"] },
-          { title: "What you can request", points: ["Current hosting region", "Data processing terms", "Retention and deletion options", "How Claire uses AI service providers", "Incident response and business continuity arrangements"] },
+          { title: "What you can request", points: ["Current hosting region", "Data processing terms", "Retention and deletion options", "How Clarytas uses AI service providers", "Incident response and business continuity arrangements"] },
         ],
       },
     ],
@@ -205,11 +224,12 @@ export const INFO: Info[] = [
     path: "/pricing",
     menu: "Plans & pricing",
     title: "Plans & Pricing: Search Freely, Pay per Report | Clarytas",
-    description: "Claire uses a credit model: searching and reviewing results costs nothing, credits are used when Claire generates a report. Individual, team and enterprise plans.",
+    description: "Clarytas uses a credit model: searching and reviewing results costs nothing, credits are used when a report is generated. Individual, team and enterprise plans.",
     eyebrow: "Plans & pricing",
     h1: "Search freely. Pay when you generate a report.",
-    lead: "Claire uses a credit model. Searching and reviewing results costs nothing; credits are used only when Claire generates a report. Analyst reviews and investigations are scoped separately.",
-    cta: { label: "Request pricing", href: contact },
+    lead: "Clarytas uses a credit model. Searching and reviewing results costs nothing; credits are used only when you generate a report. Analyst reviews and investigations are scoped separately.",
+    cta: { label: "Request pricing", href: ask("pricing") },
+    cta2: { label: "Compare service levels", href: "/service-levels/" },
     panel: {
       title: "Credit model",
       rows: [
@@ -233,7 +253,7 @@ export const INFO: Info[] = [
       },
       {
         type: "text",
-        items: [{ title: "Start with a pilot", text: "Agree a defined evaluation or paid pilot with real subjects, a manual baseline and clear success criteria, so you can judge Claire on your own cases." }],
+        items: [{ title: "Start with a pilot", text: "Agree a defined evaluation or paid pilot with real subjects, a manual baseline and clear success criteria, so you can judge Clarytas on your own cases." }],
       },
     ],
     related: ["/service-levels", "/platform/security", "/resources/faq"],
@@ -246,9 +266,10 @@ export const INFO: Info[] = [
     title: "Enhanced Due Diligence (EDD) Software & Research | Clarytas",
     description: "Bring corporate records, adverse media, litigation and sanctions research together to understand the counterparties behind your decisions, with cited findings.",
     eyebrow: "Enhanced due diligence",
-    h1: "Go beyond the screening hit.",
+    h1: "Enhanced due diligence that goes beyond the screening hit.",
     lead: "Bring corporate records, adverse media, litigation and sanctions research together to understand the counterparties behind your decisions.",
-    cta: { label: "See an EDD workflow", href: contact },
+    cta: { label: "See a sample report", href: SAMPLE },
+    cta2: { label: "Request a demo", href: ask("demo") },
     sections: [
       {
         type: "steps",
@@ -272,6 +293,34 @@ export const INFO: Info[] = [
           { title: "When to escalate", text: "Complex ownership chains, data-scarce jurisdictions and sensitive allegations can move to our analyst-led service without starting over." },
         ],
       },
+      {
+        type: "table",
+        title: "What enhanced due diligence adds",
+        head: ["Question", "Standard check", "Enhanced due diligence"],
+        rows: [
+          ["Who is it?", "Name, registration and identity documents.", "Identity resolved against independent identifiers, including name variants in other scripts."],
+          ["Who controls it?", "Declared beneficial owner.", "Every layer followed to a natural person, with gaps stated."],
+          ["Where does the money come from?", "Usually not asked.", "Source of wealth and source of funds compared with public records."],
+          ["What is their history?", "Current list matches.", "Litigation, insolvency, enforcement and media in the source language."],
+          ["What happens next?", "Pass or fail.", "A reasoned conclusion, approval by the right person and a review date."],
+        ],
+      },
+      {
+        type: "text",
+        items: [
+          { title: "When enhanced due diligence is required", text: "EU anti-money laundering rules require it for politically exposed persons, for relationships that involve high-risk third countries, for cross-border correspondent relationships, and wherever your own risk assessment finds higher risk. Many firms also use it before an investment, an acquisition or a large supplier contract, where the reason is commercial rather than regulatory." },
+          { title: "An example", text: "A screening tool clears a distributor: no sanctions, no PEP. An enhanced review finds that a former director was questioned in a procurement inquiry in 2023, and that no beneficial owner appears in the registry extract. Neither fact decides the matter. Both change the questions you ask before signing. Our sample report works through this case." },
+        ],
+      },
+      {
+        type: "faq",
+        title: "Common questions",
+        items: [
+          { q: "What is the difference between KYC and enhanced due diligence?", a: "KYC confirms who a customer is and gives a first risk rating. Enhanced due diligence goes further for higher-risk cases: ownership, source of wealth, litigation, adverse media and a written conclusion." },
+          { q: "How long does an enhanced due diligence report take?", a: "An automated L1 screening returns results in minutes. L2 adds analyst review. L3 investigations are scoped case by case, because records held offline or in several countries take longer." },
+          { q: "Can enhanced due diligence be fully automated?", a: "The searching, reading and drafting can be. Deciding whether a result is the right person, and whether it matters, should stay with a person." },
+        ],
+      },
     ],
     related: ["/solutions/sanctions-pep-screening", "/solutions/adverse-media", "/platform/reports", "/glossary/enhanced-due-diligence"],
   },
@@ -281,9 +330,10 @@ export const INFO: Info[] = [
     title: "Sanctions & PEP Screening You Can Explain | Clarytas",
     description: "Screen companies and individuals against integrated sanctions and PEP datasets, then review potential matches with the identifying details side by side.",
     eyebrow: "Sanctions & PEP",
-    h1: "Screening results you can explain.",
+    h1: "Sanctions and PEP screening you can explain.",
     lead: "Screen companies and individuals against integrated sanctions and politically exposed person datasets, then review potential matches with the identifying details side by side.",
-    cta: { label: "See screening in Claire", href: contact },
+    cta: { label: "Request a screening demo", href: ask("demo") },
+    cta2: { label: "See a sample report", href: SAMPLE },
     panel: {
       title: "Screening result · Example Holdings Ltd. (fictional)",
       rows: [
@@ -305,6 +355,33 @@ export const INFO: Info[] = [
           { title: "Part of the wider picture", text: "Screening runs alongside corporate, media and litigation research, so a PEP connection or sanctions exposure is read in context rather than as an isolated hit." },
         ],
       },
+      {
+        type: "steps",
+        title: "From a name match to a decision",
+        steps: [
+          { icon: "search", title: "Screen", text: "The subject and the people and companies linked to it." },
+          { icon: "user", title: "Compare", text: "Date of birth, nationality, role and registry number." },
+          { icon: "check", title: "Decide", text: "Confirmed, ruled out or still open, with the reason." },
+          { icon: "doc", title: "Record", text: "The basis stays on file for the next reviewer." },
+        ],
+      },
+      {
+        type: "text",
+        items: [
+          { title: "Why a name match is not a result", text: "Lists contain common names, partial birth dates and several spellings of the same person. A match on the name alone is a lead. It becomes a finding when other identifiers agree, and it is ruled out when they do not. Either way, the reason should be written down." },
+          { title: "Ownership matters as much as the name", text: "A company that is not listed can still be off limits because of who owns it. Under the OFAC 50 Percent Rule, an entity owned 50 percent or more by blocked persons is itself treated as blocked. EU and UK rules also look at ownership and control. Screening only the name of the counterparty misses this." },
+          { title: "PEPs are not a red flag by themselves", text: "A politically exposed person holds, or recently held, a prominent public function. Relatives and close associates count too. The status calls for enhanced due diligence and senior approval, not for an automatic refusal." },
+        ],
+      },
+      {
+        type: "faq",
+        title: "Common questions",
+        items: [
+          { q: "Which sanctions lists should be screened?", a: "At a minimum, those of the jurisdictions you operate in and trade with. For most international firms that means the OFAC, EU, UK and UN lists." },
+          { q: "How are false positives reduced?", a: "By comparing identifiers beyond the name and recording why a match was confirmed or ruled out, so the same alert does not have to be investigated twice." },
+          { q: "How often should customers be re-screened?", a: "Whenever lists change and at each periodic review. Higher-risk relationships are normally reviewed more often." },
+        ],
+      },
     ],
     related: ["/solutions/enhanced-due-diligence", "/platform/data-coverage", "/glossary/sanctions-screening", "/glossary/pep"],
   },
@@ -314,9 +391,10 @@ export const INFO: Info[] = [
     title: "Adverse Media Research in Every Language | Clarytas",
     description: "AI-assisted open-source research that finds and organises reputationally relevant reporting in the languages your subjects work in, with identity checks.",
     eyebrow: "Adverse media",
-    h1: "Find the relevant story behind the results.",
+    h1: "Adverse media screening that finds the relevant story.",
     lead: "AI-assisted open-source research finds and organises reputationally relevant reporting, in the languages your subjects actually work in.",
-    cta: { label: "See adverse media research in Claire", href: contact },
+    cta: { label: "Request a demo", href: ask("demo") },
+    cta2: { label: "See a sample report", href: SAMPLE },
     panel: {
       title: "Adverse media finding (fictional)",
       rows: [
@@ -339,6 +417,33 @@ export const INFO: Info[] = [
           { title: "Evidence, not just summaries", text: "Every finding links to the underlying article. Analysts confirm identity, materiality and context before a finding goes into a report." },
         ],
       },
+      {
+        type: "table",
+        title: "How a report should describe what the media says",
+        head: ["What was published", "What the report should say"],
+        rows: [
+          ["A person was questioned", "Questioned as part of an inquiry, on this date, according to this source. No charge reported."],
+          ["A lawsuit was filed", "Named as a party in a case. Stage and outcome stated, or marked as unknown."],
+          ["A conviction was reported", "Convicted, with the court and date, checked against the court record where one is available."],
+          ["An anonymous blog post", "A lead only. Used to look for a stronger source, not as a finding."],
+        ],
+      },
+      {
+        type: "text",
+        items: [
+          { title: "Why English-only searches miss the story", text: "Most business life is reported locally. A regional newspaper in Romanian or a court notice in Russian will rarely appear in an English search, and the same person can be written as Kovalenko, Коваленко or Kovalenco. A useful search covers the languages the subject works in and says which spellings were used." },
+          { title: "What a clear result really means", text: "“No adverse media found” is only as strong as the search behind it. Every report should state the languages, name variants and period covered, so a reviewer can tell a clean history from a narrow search." },
+        ],
+      },
+      {
+        type: "faq",
+        title: "Common questions",
+        items: [
+          { q: "What counts as adverse media?", a: "Credible reporting that links a person or company to crime, fraud, corruption, sanctions evasion, regulatory action or serious misconduct." },
+          { q: "Is adverse media screening mandatory?", a: "Regulators commonly expect it as part of enhanced due diligence and risk assessment, although the exact wording differs between countries." },
+          { q: "How far back should a search go?", a: "It depends on the risk. Older reports can still matter, especially when they explain how a person built their wealth. The report should state the period covered." },
+        ],
+      },
     ],
     related: ["/resources/identity", "/solutions/enhanced-due-diligence", "/glossary/adverse-media"],
   },
@@ -348,9 +453,10 @@ export const INFO: Info[] = [
     title: "Corporate Investigations & Company Research | Clarytas",
     description: "Research corporate structures, ownership, directors, related entities and public-record risk indicators, with analyst-led research where sources run out.",
     eyebrow: "Corporate investigations",
-    h1: "Understand the company behind the name.",
+    h1: "Corporate investigations: the company behind the name.",
     lead: "Research corporate structures, ownership, directors, related entities and public-record risk indicators.",
-    cta: { label: "Discuss a corporate research case", href: contact },
+    cta: { label: "Discuss a case", href: ask("investigation") },
+    cta2: { label: "See a sample report", href: SAMPLE },
     panel: {
       title: "Claire · live investigation (fictional subject)",
       rows: [
@@ -372,8 +478,35 @@ export const INFO: Info[] = [
         type: "text",
         items: [{ title: "When automated sources reach their limits", text: "For layered ownership structures or records held offline, request analyst-led research. Our investigators pick up from Claire's findings rather than starting again." }],
       },
+      {
+        type: "steps",
+        title: "How a corporate investigation runs",
+        steps: [
+          { icon: "user", title: "Agree the question", text: "What decision depends on the answer, and by when." },
+          { icon: "search", title: "Collect the records", text: "Registries, filings, courts and media." },
+          { icon: "link", title: "Connect them", text: "Shared directors, addresses and owners." },
+          { icon: "check", title: "Test the picture", text: "What confirms it, what contradicts it, what is missing." },
+          { icon: "doc", title: "Report", text: "Findings, sources and limits in writing." },
+        ],
+      },
+      {
+        type: "text",
+        items: [
+          { title: "When companies ask for one", text: "Before an acquisition or a joint venture. When a supplier cannot explain who owns it. When a dispute depends on assets or connections that the other side has not disclosed. When an automated check returns conflicting facts." },
+          { title: "What investigators look for", text: "Directors who appear in several dissolved companies. Addresses shared by unrelated businesses. Shareholders who changed just before a contract. Accounts that do not match the size of the deals. Each can have an innocent explanation, so each is checked before it is reported." },
+        ],
+      },
+      {
+        type: "faq",
+        title: "Common questions",
+        items: [
+          { q: "What is a corporate investigation?", a: "A structured search for facts about a company, its owners, its directors and its history, using lawful public and commercial sources, that ends in a written report." },
+          { q: "Is the subject told about it?", a: "Research in public records does not normally involve contacting the subject. We agree the scope and the legal basis with you before work starts." },
+          { q: "What does it cost?", a: "Investigations are scoped per engagement, depending on the countries, the records and the depth you need." },
+        ],
+      },
     ],
-    related: ["/solutions/ownership-intelligence", "/service-levels", "/regional-expertise"],
+    related: ["/solutions/ownership-intelligence", "/service-levels", "/resources/case-scenarios"],
   },
   {
     path: "/solutions/ownership-intelligence",
@@ -381,9 +514,9 @@ export const INFO: Info[] = [
     title: "Ownership Intelligence: Map Who Controls a Company | Clarytas",
     description: "Trace holding companies, shareholders and indirect owners, and see the evidence behind every link. An interactive, fictional example.",
     eyebrow: "Ownership intelligence",
-    h1: "See what others miss.",
+    h1: "Beneficial ownership: see who really controls a company.",
     lead: "One holding company separates this supplier from its controlling shareholder. Select a node to inspect the evidence.",
-    cta: { label: "Discuss an ownership case", href: contact },
+    cta: { label: "Discuss an ownership case", href: ask("investigation") },
     sections: [
       { type: "widget", name: "ownership" },
       {
@@ -393,18 +526,35 @@ export const INFO: Info[] = [
           { title: "What you get", points: ["An ownership map with a source for every link", "Potential name matches flagged, not assumed", "Gaps and unavailable registers stated in writing"] },
         ],
       },
+      {
+        type: "text",
+        items: [
+          { title: "Why the register is only the start", text: "Beneficial ownership registers hold what companies declare. Entries can be late, incomplete or missing, and since a 2022 ruling of the EU Court of Justice several countries have limited public access. A sound review compares the declared owner with shareholders, directors, filings and media." },
+          { title: "How control hides", text: "Through a chain of holding companies in several countries. Through nominees who hold shares for someone else. Through agreements that give control without shares. Through relatives who each hold just under the reporting threshold." },
+          { title: "What to do when the trail stops", text: "Say so. Record which register was consulted, what was missing and what was asked of the counterparty. An honest gap is more useful to a reviewer than a confident guess." },
+        ],
+      },
+      {
+        type: "faq",
+        title: "Common questions",
+        items: [
+          { q: "What is an ultimate beneficial owner (UBO)?", a: "The natural person who ultimately owns or controls a company, directly or through other companies. EU rules generally use a threshold of 25 percent, together with control by other means." },
+          { q: "Are UBO registers public?", a: "It depends on the country. Some remain open, and others now ask for a legitimate interest. Our guide to registers in Central and Eastern Europe describes four of them." },
+          { q: "What if no beneficial owner can be identified?", a: "AML rules generally allow the senior managing official to be recorded as a last resort, after all other means have been exhausted and the steps documented." },
+        ],
+      },
     ],
-    related: ["/solutions/corporate-investigations", "/glossary/ubo", "/regional-expertise"],
+    related: ["/solutions/corporate-investigations", "/glossary/ubo", "/resources/company-registers-cee"],
   },
   {
     path: "/solutions/monitoring",
     menu: "Re-screening & monitoring",
     title: "Re-screening & Ongoing Monitoring | Clarytas",
     description: "Re-run research on existing relationships and see what changed since the last review: directors, adverse media, litigation, sanctions and PEP status.",
-    eyebrow: "Re-screening",
-    h1: "Due diligence should not end with the first report.",
+    eyebrow: "Monitoring and re-screening",
+    h1: "Ongoing monitoring: due diligence after the first report.",
     lead: "Re-run research on existing relationships and see what has changed since the last review.",
-    cta: { label: "Discuss monitoring requirements", href: contact },
+    cta: { label: "Discuss monitoring", href: ask("demo") },
     panel: {
       title: "Re-screening update (fictional)",
       rows: [
@@ -427,8 +577,35 @@ export const INFO: Info[] = [
           { title: "Set to your review cycle", text: "Agree frequency, subject lists and alert routing with our team to match your risk-based review policy." },
         ],
       },
+      {
+        type: "table",
+        title: "What to watch, and why",
+        head: ["Change", "Why it matters"],
+        rows: [
+          ["New sanctions listing", "Dealings may have to stop at once, including with companies the listed person owns."],
+          ["New director or shareholder", "The person you approved may no longer be the person in control."],
+          ["New litigation or insolvency", "Can affect the ability to deliver or to pay."],
+          ["New adverse media", "Often the first public sign of a problem."],
+          ["Country added to a high-risk list", "Existing customers may now need enhanced due diligence."],
+        ],
+      },
+      {
+        type: "text",
+        items: [
+          { title: "Set the rhythm by risk", text: "A common approach is to review high-risk relationships every year, medium-risk ones less often and low-risk ones at longer intervals, with list changes checked continuously. Your own policy and regulator decide the exact cycle." },
+        ],
+      },
+      {
+        type: "faq",
+        title: "Common questions",
+        items: [
+          { q: "What is ongoing monitoring?", a: "Keeping customer and partner information current and re-checking it when something changes, instead of only at onboarding." },
+          { q: "Is it a legal requirement?", a: "For firms covered by anti-money laundering law, ongoing monitoring of the business relationship is part of customer due diligence." },
+          { q: "Can I monitor a whole supplier list?", a: "Yes. You can upload a list, screen it in bulk and keep the subjects under monitoring." },
+        ],
+      },
     ],
-    related: ["/industries/banks", "/industries/corporates", "/glossary/ongoing-monitoring"],
+    related: ["/solutions", "/industries/banks", "/industries/corporates", "/glossary/ongoing-monitoring"],
   },
 
   // ---------------- Resources ----------------
@@ -440,7 +617,7 @@ export const INFO: Info[] = [
     eyebrow: "Methodology",
     h1: "How we decide what a finding means.",
     lead: "The same principles guide Claire's design and our analysts' work, so reports read consistently whoever produced them.",
-    cta: { label: "Discuss our methodology", href: contact },
+    cta: { label: "See it applied in a sample report", href: SAMPLE },
     panel: {
       title: "Source hierarchy",
       rows: [
@@ -476,56 +653,38 @@ export const INFO: Info[] = [
   {
     path: "/resources/toolkit",
     menu: "AI diligence toolkit",
-    title: "AI Due Diligence Toolkit: Reviewer Checklist | Clarytas",
-    description: "A practical checklist for reviewing AI-assisted due diligence output: identity, coverage, evidence and escalation. Printable, free to use with any tool.",
+    title: "Free AI Due Diligence Toolkit: Prompts & Checklist | Clarytas",
+    description: "Five annotated EDD prompts, a comparison of AI tool types, a 20-point verification checklist and a gap analysis framework. Free, no form.",
     eyebrow: "Toolkit",
-    h1: "A practical checklist for AI-assisted due diligence.",
-    lead: "Use this checklist when assessing an automated research output, whether you use Claire or another tool. It helps reviewers tell an absence of evidence from an absence of risk.",
-    cta: { label: "Talk to us about your review process", href: contact },
-    panel: {
-      title: "Reviewer checklist",
-      rows: [
-        ["Identity", "Match confirmed?"],
-        ["Data coverage", "Search completed?"],
-        ["Evidence", "Citation supports claim?"],
-        ["Escalation", "Unresolved issues documented?"],
-      ],
-      note: "Print this page or save it as PDF from your browser.",
-    },
-    sections: [
-      {
-        type: "lists",
-        items: [
-          { title: "Before the search", points: ["Define the subject and confirm available identifiers.", "Specify the relevant countries, languages and name variants.", "Agree the source categories, level of research and materiality thresholds."] },
-          { title: "During review", points: ["Confirm that the sources were actually queried and returned a usable result.", "Verify the identity behind each match against independent identifiers.", "Distinguish allegations, proceedings and outcomes.", "Open the primary source and compare it with the report wording."] },
-          { title: "Before sign-off", points: ["Record unavailable sources and limitations.", "Check citations correspond to the claims they support.", "Escalate unresolved material findings to a qualified reviewer.", "Record who reviewed the report and the basis for the decision."] },
-        ],
-      },
-    ],
+    h1: "The AI Due Diligence Toolkit.",
+    lead: "Prompts, a checklist and a gap analysis for reviewing AI-assisted research. It works with any tool, and it is free to use without leaving your details.",
+    cta: { label: "Download as PDF", href: "/downloads/clarytas-ai-due-diligence-toolkit.pdf" },
+    sections: [], // the page itself is components/Toolkit.tsx
     related: ["/resources/methodology", "/platform/reports", "/resources/what-ai-cannot-see"],
   },
   {
     path: "/resources/faq",
     menu: "FAQs",
-    title: "Frequently Asked Questions about Claire | Clarytas",
-    description: "What Claire is, which sources and languages it covers, how pricing works, report formats, data handling, human-led research and training.",
+    title: "Frequently Asked Questions about Clarytas | Clarytas",
+    description: "What Clarytas and Claire are, which sources and languages it covers, how pricing works, report formats, data handling, human-led research and training.",
     eyebrow: "FAQ",
     h1: "Frequently asked questions.",
-    lead: "What to know before evaluating Claire.",
+    lead: "What to know before evaluating Clarytas.",
     cta: { label: "Ask the team", href: contact },
     sections: [
       {
         type: "faq",
         title: "Questions",
         items: [
-          { q: "What is Claire?", a: "Claire is an AI-powered due diligence research and reporting platform developed by Clarytas. It searches integrated databases and open sources, organises the findings and drafts a cited report." },
+          { q: "What is Claire?", a: "Claire is the AI agent inside the Clarytas due diligence platform. It searches integrated databases and open sources, organises the findings and drafts a cited report. Clarytas is the platform and the team; Claire is the AI that does the research." },
           { q: "Does Claire replace analysts?", a: "No. Claire handles searching, reading and drafting. Analysts confirm identity, judge materiality and sign off on the final assessment." },
           { q: "What sources are available?", a: "Corporate records, sanctions and PEP datasets, US federal litigation and securities filings, beneficial ownership registers where access is permitted, and multilingual open-source research." },
-          { q: "Which languages does Claire search?", a: "Open-source research covers local-language media, including Romanian and Russian, and common transliterations of names. Ask us about specific languages for your jurisdictions." },
+          { q: "Which languages does Clarytas search?", a: "Open-source research covers local-language media, including Romanian and Russian, and common transliterations of names. Ask us about specific languages for your jurisdictions." },
           { q: "Is every jurisdiction covered equally?", a: "No. Source access, languages and record depth vary by country. Every report records what was searched, and we can scope analyst-led research where automated sources stop." },
-          { q: "How is pricing structured?", a: "Searching and reviewing results is free; credits are used when Claire generates a report. Ask the team to confirm current terms and volume options." },
-          { q: "Can we evaluate Claire first?", a: "Yes. We agree a defined evaluation or paid pilot with real subjects, a manual baseline and clear success criteria." },
+          { q: "How is pricing structured?", a: "Searching and reviewing results is free; credits are used when you generate a report. Ask the team to confirm current terms and volume options." },
+          { q: "Can we evaluate Clarytas first?", a: "Yes. We agree a defined evaluation or paid pilot with real subjects, a manual baseline and clear success criteria." },
           { q: "Can I use my own report template?", a: "Yes. Consultancies and in-house teams can use their own structure, headings and risk scale. We configure templates during onboarding." },
+          { q: "Can I see a sample report?", a: "Yes. A complete fictional report is open on this site, with findings, sources, identity checks and limitations." },
           { q: "What formats do reports come in?", a: "PDF and Word, so analysts can edit the draft before delivery." },
           { q: "How is customer data handled?", a: "Request our security documentation, data processing terms and hosting details through the Security page." },
           { q: "Does Clarytas provide human-led research?", a: "Yes. Analyst-reviewed research and full investigations are available, scoped per engagement." },
@@ -538,12 +697,13 @@ export const INFO: Info[] = [
   {
     path: "/resources/case-scenarios",
     menu: "Typical engagements",
-    title: "How Teams Use Claire: Typical Due Diligence Engagements | Clarytas",
+    title: "How Teams Use Clarytas: Typical Due Diligence Engagements | Clarytas",
     description: "Seven typical engagements, from API integrations to founder diligence to supplier onboarding in Moldova, showing where Claire does the groundwork and where people make the call.",
     eyebrow: "Typical engagements",
-    h1: "How teams use Claire.",
+    h1: "How teams use Clarytas.",
     lead: "Seven typical engagements, showing where Claire does the groundwork and where people make the call.",
-    cta: { label: "Bring a real case to a demo", href: contact },
+    cta: { label: "Bring your own case to a demo", href: ask("demo") },
+    cta2: { label: "See a sample report", href: SAMPLE },
     sections: [
       {
         type: "cases",
@@ -571,7 +731,8 @@ export const INFO: Info[] = [
     eyebrow: "Regional expertise",
     h1: "International diligence. Local context.",
     lead: "Based in Bucharest, Clarytas combines technology with practical experience researching Central and Eastern European markets.",
-    cta: { label: "Discuss regional research", href: contact },
+    cta: { label: "Discuss regional research", href: ask("investigation") },
+    cta2: { label: "Read the register guide", href: "/resources/company-registers-cee/" },
     panel: {
       title: "Regional focus",
       rows: [
@@ -595,7 +756,7 @@ export const INFO: Info[] = [
         items: [{ title: "Coverage tailored to the question", text: "Access to registries, courts and historical records differs by country. Tell us your jurisdictions and we will set out what Claire covers and what needs manual research." }],
       },
     ],
-    related: ["/platform/data-coverage", "/service-levels", "/resources/what-ai-cannot-see"],
+    related: ["/resources/company-registers-cee", "/solutions/corporate-investigations", "/platform/data-coverage", "/resources/what-ai-cannot-see"],
   },
   {
     path: "/academy",
@@ -605,7 +766,7 @@ export const INFO: Info[] = [
     eyebrow: "Academy & training",
     h1: "Learn to think like an investigator.",
     lead: "Practical open-source intelligence and compliance training, taught by people who do the work.",
-    cta: { label: "Ask about training", href: contact },
+    cta: { label: "Ask about training", href: ask("training") },
     panel: {
       title: "Learning path",
       rows: [
@@ -651,10 +812,11 @@ export const MENU: { label: string; href: string; groups?: { href: string; label
     label: "Platform",
     href: "/platform",
     groups: [
-      { href: "/platform", label: "Claire platform", note: "One workspace for research and reports" },
+      { href: "/platform", label: "Platform overview", note: "One workspace for research and reports" },
       { href: "/platform/how-it-works", label: "How it works", note: "From a name to a reviewed report" },
       { href: "/platform/data-coverage", label: "Data & coverage", note: "Where findings come from" },
-      { href: "/platform/reports", label: "Reports & sample", note: "Cited, reviewable reports" },
+      { href: "/platform/reports", label: "Reports", note: "What a report contains" },
+      { href: "/platform/reports/sample", label: "Sample report", note: "Read a full example, no form" },
       { href: "/integrations", label: "Integrations & MCP", note: "Use Clarytas from your tools" },
       { href: "/platform/security", label: "Security", note: "Procurement and vendor review" },
       { href: "/pricing", label: "Plans & pricing", note: "Search freely, pay per report" },
@@ -664,6 +826,7 @@ export const MENU: { label: string; href: string; groups?: { href: string; label
     label: "Solutions",
     href: "/solutions",
     groups: [
+      { href: "/solutions", label: "All solutions", note: "Find the right check" },
       { href: "/solutions/enhanced-due-diligence", label: "Enhanced due diligence", note: "Beyond the screening hit" },
       { href: "/solutions/sanctions-pep-screening", label: "Sanctions & PEP screening", note: "Results you can explain" },
       { href: "/solutions/adverse-media", label: "Adverse media", note: "In the subject's languages" },
@@ -679,11 +842,12 @@ export const MENU: { label: string; href: string; groups?: { href: string; label
     href: "/resources",
     groups: [
       { href: "/resources", label: "Insights", note: "Articles from practitioners" },
-      { href: "/resources/case-scenarios", label: "Typical engagements", note: "How teams use Claire" },
+      { href: "/resources/case-scenarios", label: "Typical engagements", note: "How teams use Clarytas" },
       { href: "/resources/methodology", label: "Research methodology", note: "How we weigh a finding" },
-      { href: "/resources/toolkit", label: "AI diligence toolkit", note: "Reviewer checklist" },
+      { href: "/resources/toolkit", label: "AI diligence toolkit", note: "Prompts, checklist, gap analysis" },
+      { href: "/resources/company-registers-cee", label: "Company registers in CEE", note: "Romania, Moldova, Poland, Czechia" },
       { href: "/glossary", label: "Glossary", note: "Due diligence terms explained" },
-      { href: "/resources/faq", label: "FAQs", note: "Before you evaluate Claire" },
+      { href: "/resources/faq", label: "FAQs", note: "Before you evaluate Clarytas" },
     ],
   },
   {

@@ -6,7 +6,7 @@ export const SITE = {
   appUrl: "https://next.app.clarytas.com",
   tagline: "AI-powered due diligence and compliance screening, backed by certified analysts.",
   description:
-    "Clarytas screens companies and people against sanctions, PEP, adverse media, litigation, corporate registry and UBO data in one run. Every finding is sourced and verified by certified analysts.",
+    "Clarytas screens companies and people against sanctions, PEP, adverse media, litigation, corporate registry and UBO data in one run. Every finding links to its source, and certified analysts verify results from level L2.",
   city: "Bucharest",
   country: "Romania",
   legalName: "Clarytas LLC",
@@ -31,7 +31,7 @@ export const INDUSTRIES: Industry[] = [
     short: "KYC, KYB and EDD at scale",
     title: "Due Diligence & EDD for Banks | Clarytas",
     description:
-      "AI-powered KYC, KYB and enhanced due diligence for banks. Sanctions, PEP, adverse media and UBO checks, verified by certified analysts.",
+      "AI-powered KYC, KYB and enhanced due diligence for banks. Sanctions, PEP, adverse media and UBO checks, with analyst review.",
   },
   {
     slug: "private-equity",
@@ -47,7 +47,7 @@ export const INDUSTRIES: Industry[] = [
     short: "Client intake and counterparties",
     title: "Client Due Diligence for Law Firms | Clarytas",
     description:
-      "AML client intake, UBO checks, source of funds and litigation support for law firms. Audit-ready reports, verified by analysts.",
+      "AML client intake, UBO checks, source of funds and litigation support for law firms. Audit-ready reports, with analyst review.",
   },
   {
     slug: "corporates",

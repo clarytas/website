@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { FALLBACK, HELLO, QA } from "@/lib/assistant";
+import { FALLBACK, HELLO, QA, STARTERS, findAnswer } from "@/lib/assistant";
 
 type Msg = { you?: boolean; text: string; link?: string; href?: string };
 
@@ -62,8 +62,7 @@ export default function Assistant() {
   }, [open]);
 
   const ask = (q: string, fixed?: number) => {
-    const t = q.toLowerCase();
-    let k = fixed ?? QA.findIndex((x) => x.keys.some((w) => t.includes(w)));
+    const k = fixed ?? findAnswer(q);
     const ans = k >= 0 ? { text: QA[k].a, link: QA[k].link, href: QA[k].href } : { text: FALLBACK.a, link: FALLBACK.link, href: FALLBACK.href };
     setLog((l) => [...l, { you: true, text: q }, ans]);
     setText("");
@@ -72,7 +71,7 @@ export default function Assistant() {
   const msgs: Msg[] = [{ text: HELLO }, ...log];
 
   return (
-    <div style={{ position: "fixed", right: "24px", bottom: "24px", zIndex: 50, display: "flex", flexDirection: "column", alignItems: "flex-end", gap: "12px" }}>
+    <div className="as-root">
       {open && (
         <div
           role="dialog"
@@ -97,7 +96,7 @@ export default function Assistant() {
             </span>
             <span style={{ display: "flex", flexDirection: "column", lineHeight: 1.25 }}>
               <b style={{ fontSize: "14.5px", fontWeight: 600 }}>Ask Clarytas</b>
-              <span style={{ fontSize: "12px", color: "#64748B" }}>Instant answers · a person follows up</span>
+              <span style={{ fontSize: "12px", color: "#64748B" }}>Preset answers · for anything else, write to us</span>
             </span>
             <button
               onClick={() => setOpen(false)}
@@ -119,7 +118,7 @@ export default function Assistant() {
               </div>
             ))}
             <div style={{ display: "flex", flexWrap: "wrap", gap: "6px", paddingTop: "4px" }}>
-              {QA.map((x, i) => (
+              {QA.slice(0, STARTERS).map((x, i) => (
                 <button key={x.q} onClick={() => ask(x.q, i)} style={chip}>
                   {x.q}
                 </button>
@@ -150,6 +149,7 @@ export default function Assistant() {
       )}
       <button
         ref={toggle}
+        className="as-btn"
         onClick={() => setOpen((o) => !o)}
         aria-label={open ? "Close the Clarytas assistant" : "Open the Clarytas assistant"}
         aria-expanded={open}
@@ -171,7 +171,7 @@ export default function Assistant() {
         <span style={{ width: "36px", height: "36px", borderRadius: "50%", background: "rgba(36,87,232,.25)", display: "flex", alignItems: "center", justifyContent: "center" }}>
           <img src="/brand/clarytas-mark.png" alt="" width={22} height={22} />
         </span>
-        Ask Clarytas
+        <span className="as-t">Ask Clarytas</span>
       </button>
     </div>
   );

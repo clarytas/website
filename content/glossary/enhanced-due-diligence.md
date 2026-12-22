@@ -8,7 +8,7 @@ faq:
   - q: When is enhanced due diligence mandatory?
     a: Under EU rules EDD is required for politically exposed persons, for relationships involving high-risk third countries identified by the European Commission, for cross-border correspondent relationships and wherever the firm's own risk assessment finds higher risk.
   - q: Can EDD be automated?
-    a: The research can be largely automated, but EDD normally needs human judgement and senior management approval. Clarytas automates the research and has a certified analyst verify the findings.
+    a: The research can be largely automated, but EDD normally needs human judgement and senior management approval. Clarytas automates the research, and from service level L2 a certified analyst verifies the findings.
 ---
 
 **Enhanced due diligence (EDD) is the more thorough form of customer due diligence that firms must apply when a customer, product, country or transaction carries a higher risk of money laundering or terrorist financing.**

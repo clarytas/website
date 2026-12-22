@@ -1,6 +1,6 @@
 ---
 title: "How AI Is Changing Compliance Screening in 2026"
-description: "Not long ago, the prevailing attitude toward AI in compliance and due diligence was cautious skepticism."
+description: "How compliance teams use AI for screening in 2026, where it saves time, where it still fails, and why human review remains part of the process."
 date: 2026-08-31
 updated: 2026-08-31
 category: "AI in Due Diligence"

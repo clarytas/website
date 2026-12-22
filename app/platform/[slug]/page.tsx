@@ -3,7 +3,7 @@ import InfoPage from "@/components/InfoPage";
 import { INFO } from "@/lib/info";
 import { pageMeta } from "@/lib/seo";
 
-const PAGES = INFO.filter((i) => i.path.startsWith("/platform/"));
+const PAGES = INFO.filter((i) => i.path.startsWith("/platform/") && i.path.split("/").length === 3);
 export const dynamicParams = false;
 export function generateStaticParams() {
   return PAGES.map((p) => ({ slug: p.path.split("/").pop()! }));

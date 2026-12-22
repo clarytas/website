@@ -27,8 +27,12 @@ Formularul de contact merge doar pe server (are nevoie de PHP); local afișează
 | Culori și stiluri comune | `app/globals.css` |
 | Politica de confidențialitate | `content/pages/privacy.md` |
 | Adresa la care ajung mesajele din formular | `public/contact.php` (`$TO`, `$FROM`) |
+| Raportul exemplu și toolkit-ul (pagina și PDF-ul) | `components/SampleReport.tsx`, `components/Toolkit.tsx`; PDF-urile se refac cu `npm run build && node scripts/pdf.mjs && npm run build` |
+| Subiectele din formular și linkurile de tip `/contact/?topic=pricing` | `components/ContactForm.tsx` (`TOPICS`) |
+| Paginile Platform, Solutions, FAQ, Pricing, Security și meniul | `lib/info.ts` |
+| Cardurile de pe homepage | `components/Modules.tsx` |
 | Redirect-uri de pe site-ul vechi | `public/.htaccess` |
-| Fișierul pentru asistenți AI | `public/llms.txt` |
+| Fișierul pentru asistenți AI | `app/llms.txt/route.ts` (generat la build) |
 
 Textele paginilor au fost convertite automat din mockup-ul aprobat, de aceea stilurile sunt scrise direct în cod (`style={{ ... }}`). Textul dintre taguri se poate edita liber.
 
@@ -59,3 +63,7 @@ Atenție: pe `clarytas.com` rulează încă WordPress. Înainte de mutare se fac
 - `/sitemap.xml`, `/robots.txt`, `/llms.txt` răspund.
 - `/insights` duce la `/resources/`.
 - Formularul de contact trimite un email la adresa din `contact.php`.
+
+## Important: scripturile vechi din `scripts/`
+
+Din 22 decembrie 2026, varianta albă se editează direct în acest repo. `build_light.sh`, `lighten.py` și `refine_*.py` au generat prima versiune și **nu mai trebuie rulate**, pentru că ar suprascrie modificările făcute de atunci.

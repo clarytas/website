@@ -4,7 +4,7 @@ import Faq from "@/components/Faq";
 export default function IndCryptoContent() {
   return (
     <>
-      <section style={{ position: "relative", paddingTop: "72px", paddingBottom: "96px" }}>
+      <section style={{ position: "relative", paddingTop: "clamp(42px, 5.8vw, 72px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}>
         <div className="gridbg" style={{ position: "absolute", inset: "0", zIndex: "-1" }} aria-hidden="true"></div>
         <div
           className="orb"
@@ -24,7 +24,7 @@ export default function IndCryptoContent() {
               style={{
                 margin: "0",
                 fontWeight: "300",
-                fontSize: "54px",
+                fontSize: "clamp(36px, 7.7vw, 54px)",
                 lineHeight: "1.06",
                 letterSpacing: "-0.03em",
                 color: "#0B1736",
@@ -48,7 +48,7 @@ export default function IndCryptoContent() {
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
               <a
-                href="/contact"
+                href="/contact/"
                 style={{
                   background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
                   color: "#FFFFFF",
@@ -361,7 +361,7 @@ export default function IndCryptoContent() {
                   color: "#475569",
                 }}
               >
-                <span>Verified by a certified analyst</span>
+                <span>Analyst verification from</span>
                 <span style={{ color: "#2457E8" }}>L2</span>
               </div>
             </div>
@@ -371,13 +371,13 @@ export default function IndCryptoContent() {
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "40px",
+                fontSize: "clamp(30px, 5.7vw, 40px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -388,7 +388,7 @@ export default function IndCryptoContent() {
               What makes due diligence hard in crypto
             </h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "16px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 300px), 1fr))", gap: "16px" }}>
             <div
               className="card"
               style={{
@@ -452,13 +452,13 @@ export default function IndCryptoContent() {
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "40px",
+                fontSize: "clamp(30px, 5.7vw, 40px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -469,7 +469,7 @@ export default function IndCryptoContent() {
               AI does the searching. Analysts confirm what matters.
             </h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "16px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", gap: "16px" }}>
             <div
               className="card"
               style={{
@@ -552,13 +552,13 @@ export default function IndCryptoContent() {
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "40px",
+                fontSize: "clamp(30px, 5.7vw, 40px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -648,13 +648,13 @@ export default function IndCryptoContent() {
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "40px",
+                fontSize: "clamp(30px, 5.7vw, 40px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -673,13 +673,13 @@ export default function IndCryptoContent() {
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "40px",
+                fontSize: "clamp(30px, 5.7vw, 40px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -690,7 +690,7 @@ export default function IndCryptoContent() {
               Other industries
             </h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "12px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", gap: "12px" }}>
             <a
               href="/industries/banks"
               className="card"
@@ -766,8 +766,8 @@ export default function IndCryptoContent() {
         style={{
           position: "relative",
           borderTop: "1px solid rgba(27,58,107,.08)",
-          paddingTop: "110px",
-          paddingBottom: "110px",
+          paddingTop: "clamp(64px, 8.8vw, 110px)",
+          paddingBottom: "clamp(64px, 8.8vw, 110px)",
         }}
       >
         <div
@@ -790,7 +790,7 @@ export default function IndCryptoContent() {
           <h2
             style={{
               margin: "0",
-              fontSize: "46px",
+              fontSize: "clamp(30px, 6.6vw, 46px)",
               lineHeight: "1.08",
               fontWeight: "300",
               letterSpacing: "-0.03em",
@@ -814,7 +814,7 @@ export default function IndCryptoContent() {
           </p>
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center" }}>
             <a
-              href="/contact"
+              href="/contact/"
               style={{
                 background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
                 color: "#FFFFFF",
@@ -828,7 +828,7 @@ export default function IndCryptoContent() {
               Request a demo
             </a>
             <a
-              href="/contact"
+              href="/contact/"
               style={{
                 border: "1px solid rgba(27,58,107,.25)",
                 color: "#0B1736",

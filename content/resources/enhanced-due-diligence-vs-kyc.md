@@ -1,6 +1,6 @@
 ---
 title: "Enhanced Due Diligence vs. KYC: What Basic Screening Actually Misses"
-description: "There’s a quiet assumption embedded in most compliance workflows that KYC and due diligence are roughly the same thing. Run the name through the database, check the sanctions lists, verify the ID."
+description: "KYC asks whether a person is on a list. Enhanced due diligence asks who they are. What basic screening misses, and when to go further."
 date: 2026-08-31
 updated: 2026-08-31
 category: "Due Diligence"
@@ -11,7 +11,7 @@ There’s a quiet assumption embedded in most compliance workflows that KYC and 
 
 After nearly a decade running due diligence operations across Europe and Eurasia, and reviewing thousands of reports across jurisdictions ranging from Western Europe to the former Soviet periphery, I can tell you that assumption carries real risk. Not theoretical risk. The kind that surfaces in a bad investment, a regulatory inquiry, or a reputational incident that nobody saw coming because nobody actually looked.
 
-KYC was designed for onboarding velocity. It answers a narrow question: is this person on a list? Enhanced due diligence asks a different question entirely: who is this person, and what does their history actually tell us about the risk they represent?The gap between those two questions is where most problems live.
+KYC was designed for onboarding velocity. It answers a narrow question: is this person on a list? Enhanced due diligence asks a different question entirely: who is this person, and what does their history actually tell us about the risk they represent? The gap between those two questions is where most problems live.
 
 ## Corporate affiliations and employment history
 

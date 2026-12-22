@@ -1,6 +1,6 @@
 "use client";
 // Canvas animations on the homepage: the fingerprint scan in the hero and the two globes
-// (small globe in the sample report, big globe in "Regulatory Map & Watch").
+// (small globe in the platform tour, big globe in "Regulatory Map & Watch").
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
 import { REG_STEPS, BASE_RISK } from "./regwatch";
 import { startScene } from "./heroScene";
@@ -120,6 +120,38 @@ function drawGlobe(c: HTMLCanvasElement, world: Country[], lon0: number, lat0: n
   }
 }
 
+const loadWorld = (): Promise<Country[]> =>
+  fetch("/data/world-110m.json")
+    .then((r) => r.json())
+    .then((raw: [string, number[][]][]) => raw.map(([n, rings]) => ({ n, rings: rings.map((r) => Float32Array.from(r, (x) => x * D)) })));
+
+// Slowly turning globe inside the platform tour.
+export function useSmallGlobe() {
+  const ref = useRef<HTMLCanvasElement | null>(null);
+  useEffect(() => {
+    const reduce = !!window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    let alive = true, timer = 0, lon = 20;
+    loadWorld()
+      .then((world) => {
+        if (!alive) return;
+        const draw = () => ref.current && drawGlobe(ref.current, world, lon, 18, { pulse: 0 });
+        draw();
+        if (!reduce)
+          timer = window.setInterval(() => {
+            if (document.hidden) return;
+            lon -= 0.35;
+            draw();
+          }, 33);
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+      window.clearInterval(timer);
+    };
+  }, []);
+  return ref;
+}
+
 const stepBase: CSSProperties = {
   display: "flex",
   flexDirection: "column",
@@ -141,7 +173,6 @@ export function useHomeAnimations() {
   const [rwStep, setRwStep] = useState(0);
   const fp = useRef<HTMLCanvasElement | null>(null);
   const rgBig = useRef<HTMLCanvasElement | null>(null);
-  const rgSmall = useRef<HTMLCanvasElement | null>(null);
   const st = useRef({ fpPaused: false, rwPaused: false, rwStep: 0, rwT0: 0, reduce: false });
   st.current.fpPaused = fpPaused;
   st.current.rwPaused = rwPaused;
@@ -157,13 +188,10 @@ export function useHomeAnimations() {
     const scene = fp.current ? startScene(fp.current, reduce) : null;
     let world: Country[] | null = null;
     const view = { lon: REG_STEPS[0].lon, lat: REG_STEPS[0].lat };
-    let smallLon = 20;
     let alive = true;
-    fetch("/data/world-110m.json")
-      .then((r) => r.json())
-      .then((raw: [string, number[][]][]) => {
-        if (!alive) return;
-        world = raw.map(([n, rings]) => ({ n, rings: rings.map((r) => Float32Array.from(r, (x) => x * D)) }));
+    loadWorld()
+      .then((w) => {
+        if (alive) world = w;
       })
       .catch(() => {});
     const timer = window.setInterval(() => {
@@ -187,9 +215,8 @@ export function useHomeAnimations() {
       const pulse = (now % 1800) / 1800;
       const hi: Record<string, string> = {};
       cur.hi.forEach((n) => (hi[n] = cur.col));
-      if (rgBig.current) drawGlobe(rgBig.current, world, view.lon, view.lat, { hi, pins: cur.pins, col: cur.col, pulse: s.reduce ? 0.3 : pulse });
-      if (!s.reduce) smallLon -= 0.35;
-      if (rgSmall.current) drawGlobe(rgSmall.current, world, smallLon, 18, { pulse: 0 });
+      const box = rgBig.current?.getBoundingClientRect();
+      if (rgBig.current && box && box.bottom > 0 && box.top < window.innerHeight) drawGlobe(rgBig.current, world, view.lon, view.lat, { hi, pins: cur.pins, col: cur.col, pulse: s.reduce ? 0.3 : pulse });
     }, 33);
     return () => {
       alive = false;
@@ -207,7 +234,6 @@ export function useHomeAnimations() {
   return {
     fpRef: fp,
     rgBigRef: rgBig,
-    rgSmallRef: rgSmall,
     toggleFp: () => setFpPaused((p) => !p),
     fpIcon: fpPaused ? "▶" : "Ⅱ",
     fpLabel: fpPaused ? "Play fingerprint animation" : "Pause fingerprint animation",

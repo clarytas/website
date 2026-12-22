@@ -12,7 +12,7 @@ const name = (href: string) => {
   const hit = INFO.find((i) => i.path === href.replace(/\/$/, ""));
   if (hit) return hit.menu;
   const known: Record<string, string> = {
-    "/platform": "Claire platform", "/integrations": "Integrations & MCP", "/service-levels": "Service levels", "/partners": "Partners",
+    "/platform": "Platform overview", "/solutions": "All solutions", "/resources/company-registers-cee": "Company registers in CEE", "/integrations": "Integrations & MCP", "/service-levels": "Service levels", "/partners": "Partners",
     "/about": "About Clarytas", "/resources/what-ai-cannot-see": "What AI cannot see", "/resources/clean-report": "A clean report is not a complete report",
     "/resources/identity": "Is this the same person?", "/resources/sources": "Ranking sources in a report",
   };
@@ -23,6 +23,10 @@ const name = (href: string) => {
   const label = last.replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
   return href.startsWith("/glossary/") ? label + " (glossary)" : label;
 };
+
+function Cta({ href, label, className }: { href: string; label: string; className: string }) {
+  return href.endsWith(".pdf") ? <a href={href} className={className} download>{label}</a> : <Link href={href} className={className}>{label}</Link>;
+}
 
 function Block({ s }: { s: Section }) {
   switch (s.type) {
@@ -93,7 +97,7 @@ function Block({ s }: { s: Section }) {
               <thead><tr>{s.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
               <tbody>
                 {s.rows.map((r) => (
-                  <tr key={r[0]}>{r.map((c, i) => (i === 0 ? <th key={i} scope="row">{c}</th> : <td key={i}>{c}</td>))}</tr>
+                  <tr key={r[0]}>{r.map((c, i) => (i === 0 ? <th key={i} scope="row">{c}</th> : <td key={i} data-l={s.head[i]}>{c}</td>))}</tr>
                 ))}
               </tbody>
             </table>
@@ -103,6 +107,7 @@ function Block({ s }: { s: Section }) {
     case "faq":
       return (
         <div className="ip-block">
+          {s.title !== "Questions" && <h2 className="ip-h2" style={{ marginBottom: "20px" }}>{s.title}</h2>}
           <div className="ip-faq">
             {s.items.map((f) => (
               <details key={f.q} className="faq">
@@ -143,17 +148,17 @@ function Block({ s }: { s: Section }) {
   }
 }
 
-export default function InfoPage({ page }: { page: Info }) {
+export default function InfoPage({ page, children }: { page: Info; children?: React.ReactNode }) {
   const crumbs = [{ name: "Home", path: "/" }];
   const parts = page.path.split("/").filter(Boolean);
   if (parts.length > 1) crumbs.push({ name: name("/" + parts[0]), path: "/" + parts[0] });
   crumbs.push({ name: page.menu, path: page.path });
   const ld: object[] = [breadcrumbs(crumbs)];
-  if (page.path.startsWith("/solutions/") || page.path.startsWith("/platform/"))
+  if (page.path.startsWith("/solutions/") || (page.path.startsWith("/platform/") && page.path !== "/platform/reports/sample"))
     ld.push({
       "@context": "https://schema.org",
       "@type": "Service",
-      name: page.h1.replace(/\.$/, ""),
+      name: page.menu,
       description: page.description,
       serviceType: page.menu,
       provider: { "@type": "Organization", name: "Clarytas", url: "https://clarytas.com" },
@@ -177,8 +182,9 @@ export default function InfoPage({ page }: { page: Info }) {
             <span className="eyebrow">{page.eyebrow}</span>
             <h1>{page.h1}</h1>
             <p>{page.lead}</p>
-            <div className="ip-actions">
-              <Link href={page.cta.href} className="btn-primary">{page.cta.label} ↗</Link>
+            <div className="ip-actions noprint">
+              <Cta href={page.cta.href} className="btn-primary" label={page.cta.label} />
+              {page.cta2 && <Cta href={page.cta2.href} className="btn-ghost" label={page.cta2.label} />}
             </div>
           </div>
           {page.panel && (
@@ -196,6 +202,7 @@ export default function InfoPage({ page }: { page: Info }) {
         </div>
       </section>
       <div className="wrap ip-body">
+        {children}
         {page.sections.map((s, i) => <Block key={i} s={s} />)}
         {page.related.length > 0 && (
           <nav className="ip-related" aria-label="Related pages">
@@ -213,7 +220,7 @@ export default function InfoPage({ page }: { page: Info }) {
           <h2>See Clarytas on <b>your own subject.</b></h2>
           <p>A live walkthrough with our team.</p>
           <div className="ip-actions" style={{ justifyContent: "center" }}>
-            <Link href="/contact/" className="btn-primary">Request a demo ↗</Link>
+            <Link href="/contact/" className="btn-primary">Request a demo</Link>
             <Link href="/service-levels/" className="btn-ghost">Compare service levels</Link>
           </div>
         </div>

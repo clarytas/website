@@ -14,7 +14,7 @@ export default function DocPage({ doc, kind }: { doc: Doc; kind: "article" | "te
       const ind = INDUSTRIES.find((i) => `/industries/${i.slug}` === href.replace(/\/$/, ""));
       if (ind) return { href, label: ind.name };
       const parts = href.replace(/^\/|\/$/g, "").split("/");
-      const ACR: Record<string, string> = { ubo: "UBO", pep: "PEP", kyc: "KYC", kyb: "KYB", aml: "AML", edd: "EDD", osint: "OSINT" };
+      const ACR: Record<string, string> = { ubo: "UBO", pep: "PEP", kyc: "KYC", kyb: "KYB", aml: "AML", edd: "EDD", osint: "OSINT", ai: "AI", cee: "CEE" };
       const words = parts[parts.length - 1].split("-").map((w) => ACR[w] || w);
       let label = words.join(" ");
       label = label.charAt(0).toUpperCase() + label.slice(1);
@@ -35,7 +35,7 @@ export default function DocPage({ doc, kind }: { doc: Doc; kind: "article" | "te
           description: doc.description,
           datePublished: doc.date,
           dateModified: doc.updated || doc.date,
-          author: doc.author ? { "@type": "Person", name: doc.author } : { "@id": `${SITE.url}/#organization` },
+          author: doc.author && doc.author !== "Clarytas team" ? { "@type": "Person", name: doc.author, url: `${SITE.url}/about/` } : { "@id": `${SITE.url}/#organization` },
           publisher: { "@id": `${SITE.url}/#organization` },
           image: doc.image ? `${SITE.url}${doc.image}` : `${SITE.url}/og.png`,
           mainEntityOfPage: url,

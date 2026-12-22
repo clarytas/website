@@ -3,13 +3,14 @@ import { useHomeAnimations } from "@/lib/home/useHomeAnimations";
 import Workflow from "@/components/Workflow";
 import LogoMarquee from "@/components/LogoMarquee";
 import Pillars from "@/components/Pillars";
+import Modules, { HomeResources } from "@/components/Modules";
 /* Generated from the approved mockup (Main.html); edit freely. */
 
 export default function MainContent() {
   const v = useHomeAnimations();
   return (
     <>
-      <section style={{ position: "relative", paddingTop: "110px", paddingBottom: "120px" }}>
+      <section style={{ position: "relative", paddingTop: "clamp(64px, 8.8vw, 110px)", paddingBottom: "clamp(70px, 9.6vw, 120px)" }}>
         <div className="gridbg" style={{ position: "absolute", inset: "0" }} aria-hidden="true"></div>
         <div
           className="orb"
@@ -36,7 +37,7 @@ export default function MainContent() {
                 {
                   margin: "0",
                   fontWeight: "300",
-                  fontSize: "68px",
+                  fontSize: "clamp(38px, 9.7vw, 68px)",
                   lineHeight: "1.04",
                   letterSpacing: "-0.035em",
                   color: "#0B1736",
@@ -67,14 +68,14 @@ export default function MainContent() {
               }
             >
               Investigate people and companies before you do business with them. Our AI queries litigation, corporate,
-              sanctions and regulatory records directly, then certified analysts verify what matters.
+              sanctions and regulatory records directly. Certified analysts verify the findings from service level L2 up.
             </p>
             <div
               className="rise"
               style={{ display: "flex", gap: "12px", flexWrap: "wrap", "--d": ".3s" } as React.CSSProperties}
             >
               <a
-                href="/contact"
+                href="/contact/"
                 style={{
                   background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
                   color: "#FFFFFF",
@@ -88,7 +89,7 @@ export default function MainContent() {
                 Request a demo
               </a>
               <a
-                href="/platform"
+                href="/platform/reports/sample/"
                 style={{
                   border: "1px solid rgba(27,58,107,.25)",
                   color: "#0B1736",
@@ -98,15 +99,16 @@ export default function MainContent() {
                   borderRadius: "999px",
                 }}
               >
-                See the platform
+                See a sample report
               </a>
             </div>
           </div>
           <div
-            className="rise"
+            className="rise fp-wrap"
             style={{ flex: "1 1 440px", position: "relative", height: "560px", "--d": ".25s" } as React.CSSProperties}
           >
             <div
+              className="fp-box"
               style={{
                 position: "absolute",
                 left: "50%",
@@ -130,6 +132,7 @@ export default function MainContent() {
         <div className="wrap" style={{ marginTop: "36px" }}>
           <div className="rise" style={{ maxWidth: "1000px", margin: "0 auto", "--d": ".35s" } as React.CSSProperties}>
             <div
+              className="kx-app"
               style={{
                 position: "relative",
                 margin: "0",
@@ -204,6 +207,7 @@ export default function MainContent() {
               </div>
               <div style={{ flex: "1", display: "flex", minHeight: "0" }}>
                 <div
+                  className="kx-side"
                   style={{
                     width: "46px",
                     flexShrink: "0",
@@ -596,6 +600,7 @@ export default function MainContent() {
                           </span>
                         </div>
                         <div
+                          className="kx-card"
                           style={{
                             display: "flex",
                             gap: "10px",
@@ -1020,7 +1025,7 @@ export default function MainContent() {
                               Registry
                             </span>
                           </div>
-                          <div style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column" }}>
+                          <div className="kx-res" style={{ flex: "1", minWidth: "0", display: "flex", flexDirection: "column" }}>
                             <div
                               style={{
                                 display: "flex",
@@ -1459,1148 +1464,11 @@ export default function MainContent() {
       <LogoMarquee />
       <section className="wf-sec" aria-label="How a Clarytas check works">
         <div className="wrap" style={{ paddingTop: "64px", paddingBottom: "64px" }}>
-          <Workflow label="How a Clarytas check works" steps={[{"icon": "search", "title": "Query the records", "text": "Litigation, sanctions, PEP and corporate registries, not just web mentions."}, {"icon": "link", "title": "Connect the findings", "text": "Claire links people, companies and events into one subject file."}, {"icon": "check", "title": "Verify with an analyst", "text": "Compliance professionals review findings before they reach you."}, {"icon": "doc", "title": "Deliver a sourced report", "text": "Numbered footnotes link every claim to its source."}]} />
+          <Workflow label="How a Clarytas check works" steps={[{"icon": "search", "title": "Query the records", "text": "Litigation, sanctions, PEP and corporate registries, not just web mentions."}, {"icon": "link", "title": "Connect the findings", "text": "Claire links people, companies and events into one subject file."}, {"icon": "check", "title": "Verify with an analyst", "text": "From level L2, certified analysts check the findings before you receive them."}, {"icon": "doc", "title": "Deliver a sourced report", "text": "Numbered footnotes link every claim to its source."}]} />
         </div>
       </section>
-      <section id="platform" style={{ position: "relative", paddingTop: "120px", paddingBottom: "120px" }}>
-        <div
-          className="orb"
-          style={{ width: "600px", height: "600px", left: "30%", top: "10%", background: "rgba(31,91,255,.16)" }}
-          aria-hidden="true"
-        ></div>
-        <div className="wrap" style={{ display: "flex", flexDirection: "column", gap: "48px" }}>
-          <div style={{ display: "flex", flexDirection: "column", gap: "16px", maxWidth: "720px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "46px",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-              }}
-            >
-              One workspace, from first screen <span style={{ color: "#1F5BFF" }}>to final report.</span>
-            </h2>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "14px" }}>
-            <div
-              className="card"
-              style={{
-                background: "rgba(255,255,255,.85)",
-                border: "1px solid rgba(27,58,107,.12)",
-                borderRadius: "16px",
-                padding: "26px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "12px",
-              }}
-            >
-              <svg
-                width="28"
-                height="28"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="#22B8D6"
-                strokeWidth="1.4"
-                aria-hidden="true"
-              >
-                <circle cx="11" cy="11" r="7"></circle>
-                <path d="M21 21l-4.5-4.5"></path>
-              </svg>
-              <span style={{ fontSize: "18px", fontWeight: "500", color: "#0B1736" }}>AI Screening</span>
-              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-                Adverse media, sanctions, PEP, litigation and corporate records in one run.
-              </span>
-            </div>
-            <div
-              className="card"
-              style={{
-                background: "rgba(255,255,255,.85)",
-                border: "1px solid rgba(27,58,107,.12)",
-                borderRadius: "16px",
-                padding: "26px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "12px",
-              }}
-            >
-              <svg
-                width="28"
-                height="28"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="#22B8D6"
-                strokeWidth="1.4"
-                aria-hidden="true"
-              >
-                <path d="M3 12h4l3-7 4 14 3-7h4"></path>
-              </svg>
-              <span style={{ fontSize: "18px", fontWeight: "500", color: "#0B1736" }}>Monitoring</span>
-              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-                Ongoing re-screening of your counterparties, with alerts when something changes.
-              </span>
-            </div>
-            <div
-              className="card"
-              style={{
-                background: "rgba(255,255,255,.85)",
-                border: "1px solid rgba(27,58,107,.12)",
-                borderRadius: "16px",
-                padding: "26px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "12px",
-              }}
-            >
-              <svg
-                width="28"
-                height="28"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="#22B8D6"
-                strokeWidth="1.4"
-                aria-hidden="true"
-              >
-                <rect x="3" y="4" width="18" height="4" rx="1"></rect>
-                <rect x="3" y="10" width="18" height="4" rx="1"></rect>
-                <rect x="3" y="16" width="18" height="4" rx="1"></rect>
-              </svg>
-              <span style={{ fontSize: "18px", fontWeight: "500", color: "#0B1736" }}>Bulk Screening</span>
-              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-                Upload a list and screen your whole portfolio or supplier base at once.
-              </span>
-            </div>
-            <div
-              className="card"
-              style={{
-                background: "rgba(255,255,255,.85)",
-                border: "1px solid rgba(27,58,107,.12)",
-                borderRadius: "16px",
-                padding: "26px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "12px",
-              }}
-            >
-              <svg
-                width="28"
-                height="28"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="#22B8D6"
-                strokeWidth="1.4"
-                aria-hidden="true"
-              >
-                <path d="M4 6h16v12H4z"></path>
-                <path d="M4 10h16M9 14h6"></path>
-              </svg>
-              <span style={{ fontSize: "18px", fontWeight: "500", color: "#0B1736" }}>Case Management</span>
-              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-                Assign, review and document decisions with a full audit trail.
-              </span>
-            </div>
-            <div
-              className="card"
-              style={{
-                background: "rgba(255,255,255,.85)",
-                border: "1px solid rgba(27,58,107,.12)",
-                borderRadius: "16px",
-                padding: "26px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "12px",
-              }}
-            >
-              <svg
-                width="28"
-                height="28"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="#22B8D6"
-                strokeWidth="1.4"
-                aria-hidden="true"
-              >
-                <circle cx="12" cy="12" r="9"></circle>
-                <path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"></path>
-              </svg>
-              <span style={{ fontSize: "18px", fontWeight: "500", color: "#0B1736" }}>Regulatory Map &amp; Watch</span>
-              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-                Regulatory registers across the US, UK, EU, Switzerland, Australia and Canada, tracked as rules change.
-              </span>
-            </div>
-            <div
-              className="card"
-              style={{
-                background: "rgba(255,255,255,.85)",
-                border: "1px solid rgba(27,58,107,.12)",
-                borderRadius: "16px",
-                padding: "26px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "12px",
-              }}
-            >
-              <svg
-                width="28"
-                height="28"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="#22B8D6"
-                strokeWidth="1.4"
-                aria-hidden="true"
-              >
-                <path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"></path>
-              </svg>
-              <span style={{ fontSize: "18px", fontWeight: "500", color: "#0B1736" }}>Claire AI</span>
-              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-                Your research assistant: ask about a subject and get sourced answers.
-              </span>
-            </div>
-          </div>
-        </div>
-      </section>
+      <Modules />
       <Pillars />
-      <section id="report" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
-        <div
-          className="wrap"
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            gap: "64px",
-            alignItems: "center",
-            paddingTop: "110px",
-            paddingBottom: "110px",
-          }}
-        >
-          <div
-            style={{
-              flex: "1 1 560px",
-              background: "#EEF3FB",
-              borderRadius: "16px",
-              overflow: "hidden",
-              display: "flex",
-              flexDirection: "column",
-              boxShadow: "0 0 0 1px rgba(27,58,107,.22), 0 30px 90px rgba(31,91,255,.28), 0 20px 60px rgba(15,30,70,.12)",
-              fontFamily: "var(--font-inter), system-ui, sans-serif",
-              color: "#0B1736",
-              aspectRatio: "16 / 10.5",
-            }}
-            role="img"
-            aria-label="Animated tour of the Clarytas platform: Search, Monitoring and Regulatory Map"
-          >
-            <div
-              style={{
-                height: "38px",
-                flexShrink: "0",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "space-between",
-                borderBottom: "1px solid rgba(27,58,107,.16)",
-                background: "#EEF3FB",
-                padding: "0 12px",
-              }}
-            >
-              <img src="/brand/clarytas-logo-dark.png" alt="Clarytas" style={{ height: "15px", width: "auto" }} />
-              <span style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-                <svg
-                  width="13"
-                  height="13"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="#334155"
-                  strokeWidth="1.8"
-                  aria-hidden="true"
-                >
-                  <path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"></path>
-                </svg>
-                <span
-                  style={{
-                    width: "22px",
-                    height: "22px",
-                    borderRadius: "50%",
-                    border: "2px solid rgba(27,58,107,.16)",
-                    fontSize: "8px",
-                    color: "#334155",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                  }}
-                >
-                  991
-                </span>
-                <span
-                  style={{
-                    width: "22px",
-                    height: "22px",
-                    borderRadius: "50%",
-                    background: "#2457E8",
-                    color: "#FFFFFF",
-                    fontSize: "10px",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                  }}
-                >
-                  A
-                </span>
-              </span>
-            </div>
-            <div style={{ flex: "1", display: "flex", minHeight: "0" }}>
-              <div
-                style={{
-                  width: "138px",
-                  flexShrink: "0",
-                  borderRight: "1px solid rgba(27,58,107,.16)",
-                  background: "#EEF3FB",
-                  padding: "8px 6px",
-                  position: "relative",
-                  display: "flex",
-                  flexDirection: "column",
-                }}
-              >
-                <div
-                  style={{
-                    position: "absolute",
-                    left: "6px",
-                    right: "6px",
-                    top: "8px",
-                    height: "28px",
-                    borderRadius: "7px",
-                    background: "rgba(36,87,232,.28)",
-                    boxShadow: "inset 0 0 0 1.5px #2457E8",
-                    animation: "sHl 18s cubic-bezier(.6,0,.2,1) infinite",
-                  }}
-                ></div>
-                <div style={{ position: "relative", display: "flex", flexDirection: "column" }}>
-                  <div
-                    style={{
-                      height: "28px",
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "8px",
-                      padding: "0 10px",
-                      borderRadius: "7px",
-                      color: "#334155",
-                      fontSize: "10.5px",
-                      position: "relative",
-                    }}
-                  >
-                    <svg
-                      width="12"
-                      height="12"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      aria-hidden="true"
-                    >
-                      <rect x="3" y="4" width="18" height="12" rx="2"></rect>
-                      <path d="M8 20h8M12 16v4"></path>
-                    </svg>
-                    <span style={{ whiteSpace: "nowrap" }}>Dashboard</span>
-                  </div>
-                  <div
-                    style={{
-                      height: "28px",
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "8px",
-                      padding: "0 10px",
-                      borderRadius: "7px",
-                      color: "#334155",
-                      fontSize: "10.5px",
-                      position: "relative",
-                    }}
-                  >
-                    <svg
-                      width="12"
-                      height="12"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      aria-hidden="true"
-                    >
-                      <circle cx="11" cy="11" r="7"></circle>
-                      <path d="M21 21l-4.5-4.5"></path>
-                    </svg>
-                    <span style={{ whiteSpace: "nowrap" }}>Search</span>
-                  </div>
-                  <div
-                    style={{
-                      height: "28px",
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "8px",
-                      padding: "0 10px",
-                      borderRadius: "7px",
-                      color: "#334155",
-                      fontSize: "10.5px",
-                      position: "relative",
-                    }}
-                  >
-                    <svg
-                      width="12"
-                      height="12"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      aria-hidden="true"
-                    >
-                      <circle cx="12" cy="12" r="9"></circle>
-                      <path d="M12 3v4M12 17v4M3 12h4M17 12h4"></path>
-                    </svg>
-                    <span style={{ whiteSpace: "nowrap" }}>OSINT Search</span>
-                  </div>
-                  <div
-                    style={{
-                      height: "28px",
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "8px",
-                      padding: "0 10px",
-                      borderRadius: "7px",
-                      color: "#334155",
-                      fontSize: "10.5px",
-                      position: "relative",
-                    }}
-                  >
-                    <svg
-                      width="12"
-                      height="12"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      aria-hidden="true"
-                    >
-                      <path d="M12 15V3M7 8l5-5 5 5M4 15v5h16v-5"></path>
-                    </svg>
-                    <span style={{ whiteSpace: "nowrap" }}>Bulk Screening</span>
-                  </div>
-                  <div
-                    style={{
-                      height: "28px",
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "8px",
-                      padding: "0 10px",
-                      borderRadius: "7px",
-                      color: "#334155",
-                      fontSize: "10.5px",
-                      position: "relative",
-                    }}
-                  >
-                    <svg
-                      width="12"
-                      height="12"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      aria-hidden="true"
-                    >
-                      <path d="M3 6h6l2 2h10v11H3z"></path>
-                    </svg>
-                    <span style={{ whiteSpace: "nowrap" }}>Case Management</span>
-                  </div>
-                  <div
-                    style={{
-                      height: "28px",
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "8px",
-                      padding: "0 10px",
-                      borderRadius: "7px",
-                      color: "#334155",
-                      fontSize: "10.5px",
-                      position: "relative",
-                    }}
-                  >
-                    <svg
-                      width="12"
-                      height="12"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      aria-hidden="true"
-                    >
-                      <path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"></path>
-                      <path d="M10 21h4"></path>
-                    </svg>
-                    <span style={{ whiteSpace: "nowrap" }}>Monitoring</span>
-                    <span
-                      style={{
-                        marginLeft: "auto",
-                        width: "14px",
-                        height: "14px",
-                        borderRadius: "50%",
-                        background: "#E5484D",
-                        color: "#FFFFFF",
-                        fontSize: "8px",
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                      }}
-                    >
-                      3
-                    </span>
-                  </div>
-                  <div
-                    style={{
-                      height: "28px",
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "8px",
-                      padding: "0 10px",
-                      borderRadius: "7px",
-                      color: "#334155",
-                      fontSize: "10.5px",
-                      position: "relative",
-                    }}
-                  >
-                    <svg
-                      width="12"
-                      height="12"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      aria-hidden="true"
-                    >
-                      <path d="M6 3h9l4 4v14H6z"></path>
-                      <path d="M9 12h7M9 16h7"></path>
-                    </svg>
-                    <span style={{ whiteSpace: "nowrap" }}>Reports</span>
-                  </div>
-                  <div
-                    style={{
-                      height: "28px",
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "8px",
-                      padding: "0 10px",
-                      borderRadius: "7px",
-                      color: "#334155",
-                      fontSize: "10.5px",
-                      position: "relative",
-                    }}
-                  >
-                    <svg
-                      width="12"
-                      height="12"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      aria-hidden="true"
-                    >
-                      <circle cx="12" cy="12" r="9"></circle>
-                      <path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"></path>
-                    </svg>
-                    <span style={{ whiteSpace: "nowrap" }}>Regulatory Map</span>
-                  </div>
-                  <div
-                    style={{
-                      height: "28px",
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "8px",
-                      padding: "0 10px",
-                      borderRadius: "7px",
-                      color: "#334155",
-                      fontSize: "10.5px",
-                      position: "relative",
-                    }}
-                  >
-                    <svg
-                      width="12"
-                      height="12"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      aria-hidden="true"
-                    >
-                      <path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"></path>
-                    </svg>
-                    <span style={{ whiteSpace: "nowrap" }}>Claire AI</span>
-                  </div>
-                </div>
-              </div>
-              <div style={{ flex: "1", minWidth: "0", position: "relative" }}>
-                <div
-                  style={{
-                    position: "absolute",
-                    inset: "0",
-                    background: "#FFFFFF",
-                    backgroundImage: "radial-gradient(circle, rgba(27,58,107,.07) 1px, transparent 1.4px)",
-                    backgroundSize: "9px 9px",
-                    display: "flex",
-                    flexDirection: "column",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    gap: "22px",
-                    padding: "20px",
-                    animation: "sA 18s linear infinite",
-                  }}
-                >
-                  <div
-                    style={{
-                      fontSize: "22px",
-                      lineHeight: "1.2",
-                      fontWeight: "700",
-                      letterSpacing: "-0.02em",
-                      textAlign: "center",
-                      color: "#0B1736",
-                    }}
-                  >
-                    <span style={{ color: "#64748B", fontWeight: "600" }}>Identify</span> Financial Crime
-                    <br />
-                    <span style={{ color: "#64748B", fontWeight: "600" }}>Risks for</span> Individuals{" "}
-                    <span style={{ color: "#64748B", fontWeight: "600" }}>and</span> Organizations
-                  </div>
-                  <div style={{ width: "86%", display: "flex", flexDirection: "column", gap: "10px" }}>
-                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                      <span style={{ display: "flex" }}>
-                        <span
-                          style={{
-                            background: "#2457E8",
-                            color: "#FFFFFF",
-                            fontSize: "10.5px",
-                            padding: "7px 16px",
-                            borderRadius: "4px 0 0 4px",
-                          }}
-                        >
-                          Company
-                        </span>
-                        <span
-                          style={{
-                            background: "rgba(36,87,232,.22)",
-                            color: "#1F5BFF",
-                            fontSize: "10.5px",
-                            padding: "7px 16px",
-                            borderRadius: "0 4px 4px 0",
-                          }}
-                        >
-                          Person
-                        </span>
-                      </span>
-                      <span style={{ fontSize: "10.5px", color: "#2457E8" }}>Advanced filter</span>
-                    </div>
-                    <div
-                      style={{
-                        background: "#EEF3FB",
-                        border: "1px solid rgba(27,58,107,.28)",
-                        borderRadius: "4px",
-                        padding: "9px 12px",
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "space-between",
-                      }}
-                    >
-                      <span style={{ display: "flex", alignItems: "center" }}>
-                        <span
-                          style={{
-                            fontSize: "11px",
-                            color: "#0B1736",
-                            display: "inline-block",
-                            overflow: "hidden",
-                            whiteSpace: "nowrap",
-                            width: "19ch",
-                            animation: "sType 18s steps(19) infinite",
-                          }}
-                        >
-                          Rosneft Oil Company
-                        </span>
-                        <span
-                          style={{
-                            width: "1px",
-                            height: "13px",
-                            background: "#111827",
-                            animation: "blink 1s steps(1) infinite",
-                          }}
-                        ></span>
-                      </span>
-                      <svg
-                        width="13"
-                        height="13"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="#64748B"
-                        strokeWidth="1.8"
-                        aria-hidden="true"
-                      >
-                        <circle cx="11" cy="11" r="7"></circle>
-                        <path d="M21 21l-4.5-4.5"></path>
-                      </svg>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  style={{
-                    position: "absolute",
-                    inset: "0",
-                    background: "#FFFFFF",
-                    padding: "16px",
-                    display: "flex",
-                    flexDirection: "column",
-                    gap: "12px",
-                    animation: "sB 18s linear infinite",
-                  }}
-                >
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
-                    <div style={{ display: "flex", flexDirection: "column", gap: "3px" }}>
-                      <span style={{ fontSize: "18px", fontWeight: "700", letterSpacing: "-0.02em" }}>Monitoring</span>
-                      <span style={{ fontSize: "10px", color: "#64748B" }}>
-                        Subjects re-screened automatically against official lists
-                      </span>
-                    </div>
-                    <span
-                      style={{
-                        display: "flex",
-                        border: "1px solid rgba(27,58,107,.16)",
-                        borderRadius: "6px",
-                        overflow: "hidden",
-                        fontSize: "9px",
-                      }}
-                    >
-                      <span style={{ background: "#2457E8", color: "#FFFFFF", padding: "6px 10px" }}>
-                        Monitored subjects 5
-                      </span>
-                      <span style={{ background: "#EEF3FB", color: "#334155", padding: "6px 10px" }}>Alerts 3</span>
-                    </span>
-                  </div>
-                  <div
-                    style={{
-                      background: "#EEF3FB",
-                      border: "1px solid rgba(27,58,107,.16)",
-                      borderRadius: "8px",
-                      overflow: "hidden",
-                      position: "relative",
-                    }}
-                  >
-                    <span
-                      className="pend"
-                      aria-hidden="true"
-                      style={{
-                        position: "absolute",
-                        top: "0",
-                        bottom: "0",
-                        width: "30%",
-                        background: "linear-gradient(90deg, rgba(36,87,232,0), rgba(36,87,232,.08), rgba(36,87,232,0))",
-                        animation: "mScan 18s linear infinite",
-                      }}
-                    ></span>
-                    <div
-                      style={{
-                        display: "grid",
-                        gridTemplateColumns: "1.35fr 1.3fr 1.45fr .62fr",
-                        gap: "8px",
-                        padding: "8px 12px",
-                      }}
-                    >
-                      <span style={{ fontSize: "8px", letterSpacing: ".08em", color: "#475569", fontWeight: "600" }}>
-                        SUBJECT
-                      </span>
-                      <span style={{ fontSize: "8px", letterSpacing: ".08em", color: "#475569", fontWeight: "600" }}>
-                        CATEGORIES
-                      </span>
-                      <span style={{ fontSize: "8px", letterSpacing: ".08em", color: "#475569", fontWeight: "600" }}>
-                        LATEST ALERT
-                      </span>
-                      <span style={{ fontSize: "8px", letterSpacing: ".08em", color: "#475569", fontWeight: "600" }}>
-                        STATUS
-                      </span>
-                    </div>
-                    <div
-                      style={{
-                        display: "grid",
-                        gridTemplateColumns: "1.35fr 1.3fr 1.45fr .62fr",
-                        gap: "8px",
-                        padding: "7px 12px",
-                        alignItems: "center",
-                        fontSize: "9.5px",
-                        borderTop: "1px solid #DCE5F3",
-                        animation: "mr0 18s ease-out infinite",
-                      }}
-                    >
-                      <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.2" }}>
-                        <b>Rosneft Oil Company</b>
-                        <span style={{ color: "#64748B", fontSize: "8.5px" }}>Company</span>
-                      </span>
-                      <span style={{ color: "#334155" }}>Sanctions, Adverse media</span>
-                      <span>
-                        <span
-                          style={{
-                            background: "rgba(229,72,77,.16)",
-                            color: "#DC2626",
-                            borderRadius: "999px",
-                            padding: "2px 7px",
-                            fontSize: "8.5px",
-                            whiteSpace: "nowrap",
-                            animation: "ma0 18s ease-out infinite",
-                          }}
-                        >
-                          ● OFAC SDN · 22 Oct 2025
-                        </span>
-                      </span>
-                      <span>
-                        <span
-                          style={{
-                            background: "rgba(34,197,94,.14)",
-                            color: "#15803D",
-                            borderRadius: "999px",
-                            padding: "2px 7px",
-                            fontSize: "8.5px",
-                          }}
-                        >
-                          Active
-                        </span>
-                      </span>
-                    </div>
-                    <div
-                      style={{
-                        display: "grid",
-                        gridTemplateColumns: "1.35fr 1.3fr 1.45fr .62fr",
-                        gap: "8px",
-                        padding: "7px 12px",
-                        alignItems: "center",
-                        fontSize: "9.5px",
-                        borderTop: "1px solid #DCE5F3",
-                        animation: "mr1 18s ease-out infinite",
-                      }}
-                    >
-                      <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.2" }}>
-                        <b>Lukoil</b>
-                        <span style={{ color: "#64748B", fontSize: "8.5px" }}>Company</span>
-                      </span>
-                      <span style={{ color: "#334155" }}>Sanctions</span>
-                      <span>
-                        <span
-                          style={{
-                            background: "rgba(229,72,77,.16)",
-                            color: "#DC2626",
-                            borderRadius: "999px",
-                            padding: "2px 7px",
-                            fontSize: "8.5px",
-                            whiteSpace: "nowrap",
-                            animation: "ma1 18s ease-out infinite",
-                          }}
-                        >
-                          ● OFAC SDN · 22 Oct 2025
-                        </span>
-                      </span>
-                      <span>
-                        <span
-                          style={{
-                            background: "rgba(34,197,94,.14)",
-                            color: "#15803D",
-                            borderRadius: "999px",
-                            padding: "2px 7px",
-                            fontSize: "8.5px",
-                          }}
-                        >
-                          Active
-                        </span>
-                      </span>
-                    </div>
-                    <div
-                      style={{
-                        display: "grid",
-                        gridTemplateColumns: "1.35fr 1.3fr 1.45fr .62fr",
-                        gap: "8px",
-                        padding: "7px 12px",
-                        alignItems: "center",
-                        fontSize: "9.5px",
-                        borderTop: "1px solid #DCE5F3",
-                        animation: "mr2 18s ease-out infinite",
-                      }}
-                    >
-                      <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.2" }}>
-                        <b>Grinex</b>
-                        <span style={{ color: "#64748B", fontSize: "8.5px" }}>Company</span>
-                      </span>
-                      <span style={{ color: "#334155" }}>Sanctions, Crypto</span>
-                      <span>
-                        <span
-                          style={{
-                            background: "rgba(229,72,77,.16)",
-                            color: "#DC2626",
-                            borderRadius: "999px",
-                            padding: "2px 7px",
-                            fontSize: "8.5px",
-                            whiteSpace: "nowrap",
-                            animation: "ma2 18s ease-out infinite",
-                          }}
-                        >
-                          ● OFAC SDN · 14 Aug 2025
-                        </span>
-                      </span>
-                      <span>
-                        <span
-                          style={{
-                            background: "rgba(34,197,94,.14)",
-                            color: "#15803D",
-                            borderRadius: "999px",
-                            padding: "2px 7px",
-                            fontSize: "8.5px",
-                          }}
-                        >
-                          Active
-                        </span>
-                      </span>
-                    </div>
-                    <div
-                      style={{
-                        display: "grid",
-                        gridTemplateColumns: "1.35fr 1.3fr 1.45fr .62fr",
-                        gap: "8px",
-                        padding: "7px 12px",
-                        alignItems: "center",
-                        fontSize: "9.5px",
-                        borderTop: "1px solid #DCE5F3",
-                        animation: "mr3 18s ease-out infinite",
-                      }}
-                    >
-                      <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.2" }}>
-                        <b>Igor Sechin</b>
-                        <span style={{ color: "#64748B", fontSize: "8.5px" }}>Person</span>
-                      </span>
-                      <span style={{ color: "#334155" }}>Sanctions, PEP</span>
-                      <span>
-                        <span style={{ color: "#64748B", fontSize: "8.5px" }}>No new alerts</span>
-                      </span>
-                      <span>
-                        <span
-                          style={{
-                            background: "rgba(34,197,94,.14)",
-                            color: "#15803D",
-                            borderRadius: "999px",
-                            padding: "2px 7px",
-                            fontSize: "8.5px",
-                          }}
-                        >
-                          Active
-                        </span>
-                      </span>
-                    </div>
-                    <div
-                      style={{
-                        display: "grid",
-                        gridTemplateColumns: "1.35fr 1.3fr 1.45fr .62fr",
-                        gap: "8px",
-                        padding: "7px 12px",
-                        alignItems: "center",
-                        fontSize: "9.5px",
-                        borderTop: "1px solid #DCE5F3",
-                        animation: "mr4 18s ease-out infinite",
-                      }}
-                    >
-                      <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.2" }}>
-                        <b>Sovcomflot</b>
-                        <span style={{ color: "#64748B", fontSize: "8.5px" }}>Company</span>
-                      </span>
-                      <span style={{ color: "#334155" }}>Sanctions, Vessels</span>
-                      <span>
-                        <span style={{ color: "#64748B", fontSize: "8.5px" }}>No new alerts</span>
-                      </span>
-                      <span>
-                        <span
-                          style={{
-                            background: "rgba(34,197,94,.14)",
-                            color: "#15803D",
-                            borderRadius: "999px",
-                            padding: "2px 7px",
-                            fontSize: "8.5px",
-                          }}
-                        >
-                          Active
-                        </span>
-                      </span>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  style={{
-                    position: "absolute",
-                    inset: "0",
-                    background: "#FFFFFF",
-                    padding: "14px",
-                    display: "flex",
-                    flexDirection: "column",
-                    gap: "8px",
-                    animation: "sC 18s linear infinite",
-                  }}
-                >
-                  <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
-                    <span style={{ fontSize: "8px", letterSpacing: ".18em", color: "#3B5BA9" }}>
-                      COMPLIANCE INTELLIGENCE
-                    </span>
-                    <span style={{ fontSize: "16px", fontWeight: "700", letterSpacing: "-0.02em" }}>
-                      Regulatory Map
-                    </span>
-                  </div>
-                  <div style={{ flex: "1", display: "flex", gap: "10px", minHeight: "0" }}>
-                    <div
-                      style={{
-                        flex: "1.35",
-                        background: "#0E1A3A",
-                        borderRadius: "10px",
-                        position: "relative",
-                        overflow: "hidden",
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                      }}
-                    >
-                      <canvas
-                        ref={v.rgSmallRef}
-                        width="400"
-                        height="400"
-                        style={{ width: "200px", height: "200px", display: "block" }}
-                        aria-hidden="true"
-                      ></canvas>
-                      <div
-                        style={{
-                          position: "absolute",
-                          left: "14px",
-                          bottom: "14px",
-                          width: "150px",
-                          background: "rgba(12,18,40,.95)",
-                          border: "1px solid rgba(255,255,255,.12)",
-                          borderRadius: "8px",
-                          padding: "8px 10px",
-                          display: "flex",
-                          flexDirection: "column",
-                          gap: "4px",
-                          animation: "sTip 18s ease-out infinite",
-                        }}
-                      >
-                        <span style={{ fontSize: "7.5px", letterSpacing: ".12em", color: "#1F5BFF" }}>
-                          EU MEMBER STATE · ES
-                        </span>
-                        <span style={{ fontSize: "11px", color: "#0B1736", fontWeight: "600" }}>Spain</span>
-                        <span style={{ fontSize: "8.5px", color: "#334155" }}>● FIU: SEPBLAC</span>
-                        <span style={{ fontSize: "8.5px", color: "#334155" }}>
-                          <span style={{ color: "#22C55E" }}>●</span> Not on FATF or EU high-risk lists
-                        </span>
-                      </div>
-                    </div>
-                    <div style={{ flex: "1", display: "flex", flexDirection: "column", gap: "6px", minWidth: "0" }}>
-                      <div
-                        style={{
-                          background: "#1E3266",
-                          color: "#FFFFFF",
-                          borderRadius: "8px",
-                          padding: "9px 10px",
-                          display: "flex",
-                          flexDirection: "column",
-                          gap: "2px",
-                        }}
-                      >
-                        <span style={{ fontSize: "7px", letterSpacing: ".18em", color: "#475569" }}>OVERVIEW</span>
-                        <span style={{ fontSize: "12px", fontWeight: "700" }}>Where things stand</span>
-                      </div>
-                      <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "6px" }}>
-                        <div
-                          style={{
-                            border: "1px solid rgba(27,58,107,.16)",
-                            borderLeft: "3px solid #B42318",
-                            borderRadius: "6px",
-                            padding: "7px 9px",
-                            display: "flex",
-                            flexDirection: "column",
-                            background: "#EEF3FB",
-                          }}
-                        >
-                          <span style={{ fontSize: "16px", fontWeight: "700" }}>2</span>
-                          <span style={{ fontSize: "8.5px", color: "#334155" }}>Countermeasures</span>
-                        </div>
-                        <div
-                          style={{
-                            border: "1px solid rgba(27,58,107,.16)",
-                            borderLeft: "3px solid #DC2626",
-                            borderRadius: "6px",
-                            padding: "7px 9px",
-                            display: "flex",
-                            flexDirection: "column",
-                            background: "#EEF3FB",
-                          }}
-                        >
-                          <span style={{ fontSize: "16px", fontWeight: "700" }}>1</span>
-                          <span style={{ fontSize: "8.5px", color: "#334155" }}>FATF black list (EDD)</span>
-                        </div>
-                        <div
-                          style={{
-                            border: "1px solid rgba(27,58,107,.16)",
-                            borderLeft: "3px solid #F0A030",
-                            borderRadius: "6px",
-                            padding: "7px 9px",
-                            display: "flex",
-                            flexDirection: "column",
-                            background: "#EEF3FB",
-                          }}
-                        >
-                          <span style={{ fontSize: "16px", fontWeight: "700" }}>18</span>
-                          <span style={{ fontSize: "8.5px", color: "#334155" }}>FATF grey list</span>
-                        </div>
-                        <div
-                          style={{
-                            border: "1px solid rgba(27,58,107,.16)",
-                            borderLeft: "3px solid #7C3AED",
-                            borderRadius: "6px",
-                            padding: "7px 9px",
-                            display: "flex",
-                            flexDirection: "column",
-                            background: "#EEF3FB",
-                          }}
-                        >
-                          <span style={{ fontSize: "16px", fontWeight: "700" }}>26</span>
-                          <span style={{ fontSize: "8.5px", color: "#334155" }}>EU high-risk list</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div style={{ flex: "1 1 380px", display: "flex", flexDirection: "column", gap: "20px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "40px",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-              }}
-            >
-              From first search to ongoing monitoring.
-            </h2>
-            <div style={{ display: "flex", flexDirection: "column", gap: "12px", fontSize: "15px", color: "#475569" }}>
-              <span style={{ display: "flex", gap: "12px" }}>
-                <span className="mk" aria-hidden="true" />Search any company or person in one field
-              </span>
-              <span style={{ display: "flex", gap: "12px" }}>
-                <span className="mk" aria-hidden="true" />Monitor subjects for sanctions, adverse media and litigation,
-                with alerts
-              </span>
-              <span style={{ display: "flex", gap: "12px" }}>
-                <span className="mk" aria-hidden="true" />Regulatory Map: AML laws, FATF and EU high-risk lists in one
-                view
-              </span>
-              <span style={{ display: "flex", gap: "12px" }}>
-                <span className="mk" aria-hidden="true" />Claire AI answers with the sources behind every finding
-              </span>
-            </div>
-          </div>
-        </div>
-      </section>
       <section id="regwatch" style={{ position: "relative", borderTop: "1px solid rgba(27,58,107,.08)" }}>
         <div
           className="orb"
@@ -2611,8 +1479,8 @@ export default function MainContent() {
           className="wrap"
           style={{
             position: "relative",
-            paddingTop: "110px",
-            paddingBottom: "110px",
+            paddingTop: "clamp(64px, 8.8vw, 110px)",
+            paddingBottom: "clamp(64px, 8.8vw, 110px)",
             display: "flex",
             flexDirection: "column",
             gap: "44px",
@@ -2631,7 +1499,7 @@ export default function MainContent() {
               <h2
                 style={{
                   margin: "0",
-                  fontSize: "44px",
+                  fontSize: "clamp(30px, 6.3vw, 44px)",
                   lineHeight: "1.08",
                   fontWeight: "300",
                   letterSpacing: "-0.03em",
@@ -2690,6 +1558,7 @@ export default function MainContent() {
             }}
           >
             <div
+              className="rw-globe"
               style={{
                 flex: "1 1 520px",
                 position: "relative",
@@ -2703,11 +1572,12 @@ export default function MainContent() {
                 ref={v.rgBigRef}
                 width="1040"
                 height="1040"
-                style={{ width: "520px", height: "520px", maxWidth: "100%", display: "block" }}
+                style={{ width: "520px", maxWidth: "100%", height: "auto", aspectRatio: "1 / 1", display: "block" }}
                 role="img"
                 aria-label="Globe showing the jurisdiction affected by the selected regulatory change"
               ></canvas>
               <div
+                className="rw-head"
                 style={{
                   position: "absolute",
                   left: "0",
@@ -2732,6 +1602,7 @@ export default function MainContent() {
                 </span>
               </div>
               <div
+                className="rw-key"
                 style={{
                   position: "absolute",
                   left: "0",
@@ -3115,13 +1986,13 @@ export default function MainContent() {
       <section id="levels" className="navyband" style={{ background: "#0B1736" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "48px", paddingTop: "110px", paddingBottom: "110px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "48px", paddingTop: "clamp(64px, 8.8vw, 110px)", paddingBottom: "clamp(64px, 8.8vw, 110px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "46px",
+                fontSize: "clamp(30px, 6.6vw, 46px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -3131,8 +2002,9 @@ export default function MainContent() {
               Match the depth to the risk.
             </h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "14px" }}>
-            <div
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 300px), 1fr))", gap: "14px" }}>
+            <a
+              href="/service-levels/"
               className="card"
               style={{
                 border: "1px solid rgba(160,190,255,.12)",
@@ -3157,8 +2029,9 @@ export default function MainContent() {
               <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#8D9DBB" }}>
                 Fully automated. For routine, lower-risk, high-volume checks.
               </span>
-            </div>
-            <div
+            </a>
+            <a
+              href="/service-levels/"
               className="card"
               style={{
                 border: "1px solid rgba(94,227,245,.35)",
@@ -3181,8 +2054,9 @@ export default function MainContent() {
               <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#8D9DBB" }}>
                 AI research checked line by line by a certified analyst. Borderline items resolved by a human.
               </span>
-            </div>
-            <div
+            </a>
+            <a
+              href="/service-levels/"
               className="card"
               style={{
                 border: "1px solid rgba(160,190,255,.12)",
@@ -3199,20 +2073,20 @@ export default function MainContent() {
               <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#8D9DBB" }}>
                 Led by a senior investigator, with manual registry, court and source-language research.
               </span>
-            </div>
+            </a>
           </div>
         </div>
       </section>
       <section id="integrations" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "48px", paddingTop: "110px", paddingBottom: "110px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "48px", paddingTop: "clamp(64px, 8.8vw, 110px)", paddingBottom: "clamp(64px, 8.8vw, 110px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <h2
               style={{
                 margin: "0",
-                fontSize: "46px",
+                fontSize: "clamp(30px, 6.6vw, 46px)",
                 lineHeight: "1.1",
                 fontWeight: "300",
                 letterSpacing: "-0.03em",
@@ -3222,7 +2096,7 @@ export default function MainContent() {
               Works where your team already works.
             </h2>
           </div>
-          <div style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: "0", justifyContent: "center" }}>
+          <div className="conn" style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: "0", justifyContent: "center" }}>
             <div
               className="card"
               style={{
@@ -3288,7 +2162,7 @@ export default function MainContent() {
       <section id="industries" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "28px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "28px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div
             style={{
@@ -3303,7 +2177,7 @@ export default function MainContent() {
               <h2
                 style={{
                   margin: "0",
-                  fontSize: "40px",
+                  fontSize: "clamp(30px, 5.7vw, 40px)",
                   lineHeight: "1.1",
                   fontWeight: "300",
                   letterSpacing: "-0.03em",
@@ -3317,7 +2191,7 @@ export default function MainContent() {
               All industries →
             </a>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))", gap: "12px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 250px), 1fr))", gap: "12px" }}>
             <a
               href="/industries/banks"
               className="card"
@@ -3450,10 +2324,10 @@ export default function MainContent() {
         </div>
       </section>
       <section id="cee" className="alt" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
-        <div className="wrap split2" style={{ paddingTop: "96px", paddingBottom: "96px" }}>
+        <div className="wrap split2" style={{ paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}>
           <div style={{ display: "flex", flexDirection: "column", gap: "18px", alignItems: "flex-start" }}>
             <span className="eyebrow">Central &amp; Eastern Europe</span>
-            <h2 style={{ margin: "0", fontSize: "44px", lineHeight: "1.08", fontWeight: "400", letterSpacing: "-0.035em", color: "#0B1736" }}>
+            <h2 style={{ margin: "0", fontSize: "clamp(30px, 6.3vw, 44px)", lineHeight: "1.08", fontWeight: "400", letterSpacing: "-0.035em", color: "#0B1736" }}>
               Global research.
               <br />
               <span style={{ color: "#2457E8" }}>Regional expertise.</span>
@@ -3462,7 +2336,7 @@ export default function MainContent() {
               Based in Bucharest, our team brings local-language and source knowledge to cross-border due diligence,
               with particular experience in Central and Eastern Europe.
             </p>
-            <a href="/contact/" className="btn-primary">Discuss regional research ↗</a>
+            <a href="/regional-expertise/" className="btn-primary">See our regional expertise</a>
           </div>
           <div className="panel" role="table" aria-label="Regional focus">
             <div className="panel-head">Regional focus</div>
@@ -3481,84 +2355,13 @@ export default function MainContent() {
           </div>
         </div>
       </section>
-      <section id="resources" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
-        <div
-          className="wrap"
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(340px, 1fr))",
-            gap: "14px",
-            paddingTop: "80px",
-            paddingBottom: "80px",
-          }}
-        >
-          <div
-            className="card"
-            style={{
-              border: "1px solid rgba(27,58,107,.12)",
-              borderRadius: "16px",
-              padding: "32px",
-              display: "flex",
-              flexDirection: "column",
-              gap: "12px",
-            }}
-          >
-            <span
-              style={{
-                fontFamily: "var(--font-mono), monospace",
-                fontSize: "12px",
-                letterSpacing: ".14em",
-                color: "#64748B",
-              }}
-            >
-              FREE TOOLKIT
-            </span>
-            <span style={{ fontSize: "24px", fontWeight: "400", color: "#0B1736" }}>The AI Due Diligence Toolkit</span>
-            <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-              Five annotated EDD prompts, an AI tool comparison, a 20-point verification checklist and a gap analysis
-              framework.
-            </span>
-            <a href="#" style={{ fontWeight: "500", marginTop: "6px" }}>
-              Download the toolkit →
-            </a>
-          </div>
-          <div
-            className="card"
-            style={{
-              border: "1px solid rgba(27,58,107,.12)",
-              borderRadius: "16px",
-              padding: "32px",
-              display: "flex",
-              flexDirection: "column",
-              gap: "12px",
-            }}
-          >
-            <span
-              style={{
-                fontFamily: "var(--font-mono), monospace",
-                fontSize: "12px",
-                letterSpacing: ".14em",
-                color: "#64748B",
-              }}
-            >
-              ACADEMY
-            </span>
-            <span style={{ fontSize: "24px", fontWeight: "400", color: "#0B1736" }}>Train your investigators</span>
-            <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-              Investigator training built on the same process behind our reports.
-            </span>
-            <a href="https://academiaosint.ro" style={{ fontWeight: "500", marginTop: "6px" }}>
-              Visit Academia OSINT →
-            </a>
-          </div>
-        </div>
-      </section>
+      <HomeResources />
       <section
         style={{
           position: "relative",
           borderTop: "1px solid rgba(27,58,107,.08)",
-          paddingTop: "130px",
-          paddingBottom: "130px",
+          paddingTop: "clamp(75px, 10.4vw, 130px)",
+          paddingBottom: "clamp(75px, 10.4vw, 130px)",
         }}
       >
         <div className="gridbg" style={{ position: "absolute", inset: "0" }} aria-hidden="true"></div>
@@ -3580,7 +2383,7 @@ export default function MainContent() {
           <h2
             style={{
               margin: "0",
-              fontSize: "56px",
+              fontSize: "clamp(36px, 8.0vw, 56px)",
               lineHeight: "1.05",
               fontWeight: "300",
               letterSpacing: "-0.035em",
@@ -3597,7 +2400,7 @@ export default function MainContent() {
           </span>
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center", marginTop: "8px" }}>
             <a
-              href="/contact"
+              href="/contact/"
               style={{
                 background: "#0B1736",
                 color: "#FFFFFF",
@@ -3621,7 +2424,7 @@ export default function MainContent() {
                 borderRadius: "999px",
               }}
             >
-              Contact us
+              Email us
             </a>
           </div>
         </div>

@@ -2,7 +2,7 @@ const SOURCES = ["SEC EDGAR", "IAPD", "Sanctions", "Courts", "Registries", "Medi
 
 export default function Pillars() {
   return (
-    <section className="pl" aria-labelledby="pl-h">
+    <section className="pillars" aria-labelledby="pl-h">
       <div className="wrap">
         <span className="eyebrow">Under the hood</span>
         <h2 id="pl-h" className="pl-h">One AI behind every check.</h2>
