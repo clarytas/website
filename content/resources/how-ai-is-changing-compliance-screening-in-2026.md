@@ -4,6 +4,8 @@ description: "How compliance teams use AI for screening in 2026, where it saves 
 date: 2026-08-31
 updated: 2026-08-31
 category: "AI in Due Diligence"
+image: "/blog/ai-screening.jpg"
+imageAlt: "Data on several screens, seen through a pair of glasses"
 related: ["/platform", "/service-levels", "/glossary/sanctions-screening"]
 # Migrated from https://clarytas.com/how-ai-is-changing-compliance-screening-in-2026/
 ---

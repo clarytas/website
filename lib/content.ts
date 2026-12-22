@@ -15,6 +15,7 @@ export type Doc = {
   author?: string;
   category?: string;
   image?: string;
+  imageAlt?: string;
   tags: string[];
   related?: string[]; // links like "/industries/banks"
   faq?: { q: string; a: string }[];
@@ -43,6 +44,7 @@ function readDir(dir: string): Doc[] {
         author: data.author ? String(data.author) : undefined,
         category: data.category ? String(data.category) : undefined,
         image: data.image ? String(data.image) : undefined,
+        imageAlt: data.imageAlt ? String(data.imageAlt) : undefined,
         tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
         related: Array.isArray(data.related) ? data.related.map(String) : undefined,
         faq: Array.isArray(data.faq) ? data.faq : undefined,

@@ -5,6 +5,8 @@ date: 2026-12-21
 updated: 2026-12-22
 author: "Clarytas team"
 category: "AI in Due Diligence"
+image: "/blog/economics.jpg"
+imageAlt: "A person marking printed charts on a desk beside a screen"
 related: ["/pricing", "/industries/risk-consultancies", "/platform/how-it-works"]
 ---
 Automation can cut repetitive research and report assembly. Whether it saves money depends on what happens around it.

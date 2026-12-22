@@ -5,6 +5,8 @@ date: 2026-12-21
 updated: 2026-12-22
 author: "Clarytas team"
 category: "Methodology"
+image: "/blog/sources.jpg"
+imageAlt: "Newspapers stacked side by side, one open at the business section"
 related: ["/resources/methodology", "/platform/data-coverage", "/glossary/due-diligence"]
 ---
 Not all sources deserve the same confidence. A clear hierarchy makes reports easier to review and harder to challenge.

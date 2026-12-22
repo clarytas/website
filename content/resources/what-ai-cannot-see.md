@@ -5,6 +5,8 @@ date: 2026-12-15
 updated: 2026-12-15
 author: "Bryan Rosenthal"
 category: "AI in Due Diligence"
+image: "/blog/what-ai-cannot-see.jpg"
+imageAlt: "Rows of old labelled drawers in an archive"
 related: ["/glossary/source-of-wealth", "/industries/family-offices", "/platform"]
 # Migrated from https://clarytas.com/what-ai-cannot-see/
 ---

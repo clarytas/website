@@ -4,6 +4,8 @@ description: "KYC asks whether a person is on a list. Enhanced due diligence ask
 date: 2026-08-31
 updated: 2026-08-31
 category: "Due Diligence"
+image: "/blog/edd-vs-kyc.jpg"
+imageAlt: "A magnifying glass over printed pages"
 related: ["/glossary/enhanced-due-diligence", "/glossary/kyc", "/service-levels"]
 # Migrated from https://clarytas.com/enhanced-due-diligence-vs-kyc-what-basic-screening-actually-misses/
 ---

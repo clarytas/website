@@ -5,6 +5,8 @@ date: 2026-12-21
 updated: 2026-12-22
 author: "Clarytas team"
 category: "Methodology"
+image: "/blog/identity.jpg"
+imageAlt: "Silhouettes of people crossing a city walkway"
 related: ["/solutions/adverse-media", "/glossary/adverse-media", "/global-research"]
 ---
 The most common error in adverse media research is not missing a story. It is attaching the wrong story to the subject.

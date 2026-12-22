@@ -6,6 +6,7 @@ updated: 2026-12-22
 author: "Clarytas team"
 category: "Methodology"
 image: "/blog/bryan-studio.jpg"
+imageAlt: "Bryan Rosenthal, CEO of Clarytas, in a recording studio"
 related: ["/resources/methodology", "/resources/toolkit", "/glossary/adverse-media"]
 ---
 A report with no adverse findings is reassuring to read. It is only meaningful if the reader knows what was checked.

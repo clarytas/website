@@ -76,7 +76,7 @@ export default function DocPage({ doc, kind }: { doc: Doc; kind: "article" | "te
         {kind === "term" && doc.updated && (
           <p style={{ margin: "22px 0 0", fontFamily: "var(--font-mono), monospace", fontSize: "12.5px", color: "#64748B" }}>LAST REVIEWED {formatDate(doc.updated)}</p>
         )}
-        {doc.image && <img src={doc.image} alt="" style={{ width: "100%", borderRadius: "18px", marginTop: "36px", display: "block" }} />}
+        {doc.image && <img src={doc.image} alt={doc.imageAlt || ""} style={{ width: "100%", borderRadius: "18px", marginTop: "36px", display: "block" }} />}
         <div className="prose" style={{ marginTop: "40px" }} dangerouslySetInnerHTML={{ __html: doc.html }} />
         {doc.faq?.length ? (
           <section style={{ marginTop: "48px" }}>
