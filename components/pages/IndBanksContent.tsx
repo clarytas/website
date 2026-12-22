@@ -44,8 +44,7 @@ export default function IndBanksContent() {
             >
               Clarytas helps banks, lenders and other obliged entities run KYC, KYB and enhanced due diligence on
               customers, owners and counterparties. Our AI screens sanctions, PEP, adverse media, litigation and
-              corporate registries in one pass, and from level L2 certified analysts confirm the findings before they
-              land in the file.
+              corporate registries in one pass, and certified analysts can confirm the findings before they land in the file.
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
               <a
@@ -96,7 +95,7 @@ export default function IndBanksContent() {
               <div style={{ display: "flex", alignItems: "center", gap: "12px", paddingBottom: "14px" }}>
                 <img src="/brand/clarytas-mark.png" alt="" style={{ width: "30px", height: "30px" }} />
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#0B1736" }}>One run, every source</b>
+                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#0B1736" }}>One run, many sources</b>
                   <span style={{ fontSize: "13px", color: "#64748B" }}>KYC, KYB and EDD at scale</span>
                 </span>
               </div>
@@ -337,7 +336,7 @@ export default function IndBanksContent() {
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
                   <span style={{ fontSize: "15px", color: "#0B1736" }}>Regulatory</span>
-                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licences</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licenses</span>
                 </span>
                 <span
                   className="dot"
@@ -362,8 +361,8 @@ export default function IndBanksContent() {
                   color: "#475569",
                 }}
               >
-                <span>Analyst verification from</span>
-                <span style={{ color: "#2457E8" }}>L2</span>
+                <span>Certified analyst review</span>
+                <span style={{ color: "#2457E8" }}>Available</span>
               </div>
             </div>
           </div>
@@ -489,8 +488,7 @@ export default function IndBanksContent() {
                 AI Screening
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Sanctions, PEP, adverse media, litigation and registry checks in one run, with sources linked to every
-                finding.
+                Sanctions, PEP, adverse media, litigation and registry checks in one run, with sources linked to the findings.
               </p>
             </div>
             <div
@@ -632,7 +630,7 @@ export default function IndBanksContent() {
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
                   <span className="mk" aria-hidden="true" />
-                  <span>EU AML Regulation (EU) 2024/1624, applying from 10 July 2027</span>
+                  <span>EU AML Regulation (EU) 2024/1624, applying from July 10, 2027</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
                   <span className="mk" aria-hidden="true" />

@@ -8,7 +8,7 @@ updated: 2026-12-21
 related: ["/solutions/sanctions-pep-screening", "/industries/banks", "/industries/crypto", "/industries/law-firms"]
 faq:
   - q: What changes with the EU AML Regulation?
-    a: Regulation (EU) 2024/1624 replaces many national variations with one directly applicable rulebook for customer due diligence, beneficial ownership and reporting. It applies from 10 July 2027, and the new EU Anti-Money Laundering Authority (AMLA) in Frankfurt will supervise the riskiest firms directly.
+    a: Regulation (EU) 2024/1624 replaces many national variations with one directly applicable rulebook for customer due diligence, beneficial ownership and reporting. It applies from July 10, 2027, and the new EU Anti-Money Laundering Authority (AMLA) in Frankfurt will supervise the riskiest firms directly.
   - q: Which law applies in the United States?
     a: Mainly the Bank Secrecy Act, as amended by the USA PATRIOT Act and the Anti-Money Laundering Act of 2020. The Financial Crimes Enforcement Network (FinCEN) administers it, together with the federal banking and securities regulators.
 ---
@@ -21,7 +21,7 @@ faq:
 - **European Union:** the AML Regulation (EU) 2024/1624, the AML directives, and Regulation (EU) 2024/1620 creating the Anti-Money Laundering Authority (AMLA).
 - **National laws:** for example the US Bank Secrecy Act with the FinCEN Customer Due Diligence rule and the UK Money Laundering Regulations 2017.
 
-## The building blocks of a programme
+## The building blocks of a program
 
 1. A business-wide **risk assessment**.
 2. **[Customer due diligence](/glossary/customer-due-diligence/)**, with [enhanced due diligence](/glossary/enhanced-due-diligence/) for higher risk.

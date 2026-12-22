@@ -335,7 +335,7 @@ export default function IndustriesContent() {
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
                   <span style={{ fontSize: "15px", color: "#0B1736" }}>Regulatory</span>
-                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licences</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licenses</span>
                 </span>
                 <span
                   className="dot"
@@ -360,8 +360,8 @@ export default function IndustriesContent() {
                   color: "#475569",
                 }}
               >
-                <span>Analyst verification from</span>
-                <span style={{ color: "#2457E8" }}>L2</span>
+                <span>Certified analyst review</span>
+                <span style={{ color: "#2457E8" }}>Available</span>
               </div>
             </div>
           </div>
@@ -630,11 +630,11 @@ export default function IndustriesContent() {
           >
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
               <span className="mk" aria-hidden="true" />
-              <span>Every finding links to its source, so reports stand up to audit</span>
+              <span>Material findings link to their sources, so reviewers can check them</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
               <span className="mk" aria-hidden="true" />
-              <span>Certified analysts verify results at L2 and investigate at L3</span>
+              <span>Certified analysts can verify results or lead a full investigation</span>
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
               <span className="mk" aria-hidden="true" />

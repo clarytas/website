@@ -19,11 +19,11 @@ faq:
 
 - **Anti-bribery:** under the UK Bribery Act 2010 (section 7) and the US Foreign Corrupt Practices Act, companies can be liable for bribes paid by intermediaries.
 - **Sanctions and export controls:** a supplier owned by a sanctioned person is a sanctions risk for you.
-- **Fraud:** the UK failure to prevent fraud offence (Economic Crime and Corporate Transparency Act 2023) applies to large organisations from 1 September 2025.
-- **Forced labor:** under the US Uyghur Forced Labor Prevention Act, goods made wholly or partly in Xinjiang are presumed to involve forced labor unless the importer proves otherwise ([CBP guidance for importers](https://www.cbp.gov/sites/default/files/2026-06/fld_importer_guidance_final_06092026_0.pdf)). The [EU Forced Labour Regulation](https://single-market-economy.ec.europa.eu/single-market/goods/forced-labour-regulation_en) applies from 14 December 2027.
-- **Human rights and environment:** Germany's Supply Chain Act, for companies with at least 1,000 employees there, and the EU Corporate Sustainability Due Diligence Directive, which applies from 26 July 2029 to EU companies with more than 5,000 employees and over €1.5 billion turnover.
+- **Fraud:** the UK failure to prevent fraud offense (Economic Crime and Corporate Transparency Act 2023) applies to large organizations from September 1, 2025.
+- **Forced labor:** under the US Uyghur Forced Labor Prevention Act, goods made wholly or partly in Xinjiang are presumed to involve forced labor unless the importer proves otherwise ([CBP guidance for importers](https://www.cbp.gov/sites/default/files/2026-06/fld_importer_guidance_final_06092026_0.pdf)). The [EU Forced Labour Regulation](https://single-market-economy.ec.europa.eu/single-market/goods/forced-labour-regulation_en) applies from December 14, 2027.
+- **Human rights and environment:** Germany's Supply Chain Act, for companies with at least 1,000 employees there, and the EU Corporate Sustainability Due Diligence Directive, which applies from July 26, 2029 to EU companies with more than 5,000 employees and over €1.5 billion turnover.
 
-## What a good programme looks like
+## What a good program looks like
 
 1. **Inventory and risk-rate** all third parties.
 2. **Screen everyone** for sanctions, ownership, PEP links and adverse media.

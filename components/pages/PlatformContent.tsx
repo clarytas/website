@@ -44,8 +44,7 @@ export default function PlatformContent() {
                 fontWeight: "300",
               }}
             >
-              Clarytas brings screening, investigation, monitoring and regulatory intelligence into one platform, with
-              AI doing the searching and, from level L2, certified analysts verifying the findings.
+              Clarytas brings screening, investigation, monitoring and regulatory intelligence into one platform, with AI doing the searching and certified analysts available to verify the findings.
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
               <a
@@ -337,7 +336,7 @@ export default function PlatformContent() {
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
                   <span style={{ fontSize: "15px", color: "#0B1736" }}>Regulatory</span>
-                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licences</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licenses</span>
                 </span>
                 <span
                   className="dot"
@@ -362,8 +361,8 @@ export default function PlatformContent() {
                   color: "#475569",
                 }}
               >
-                <span>Analyst verification from</span>
-                <span style={{ color: "#2457E8" }}>L2</span>
+                <span>Certified analyst review</span>
+                <span style={{ color: "#2457E8" }}>Available</span>
               </div>
             </div>
           </div>
@@ -389,7 +388,7 @@ export default function PlatformContent() {
               Five steps, one subject file
             </h2>
           </div>
-          <Workflow label="Five steps, one subject file" steps={[{"icon": "search", "title": "Search", "text": "Enter a company or person"}, {"icon": "link", "title": "Cross-check", "text": "AI queries every source in parallel"}, {"icon": "check", "title": "Verify", "text": "From L2, a certified analyst confirms findings"}, {"icon": "doc", "title": "Report", "text": "Sourced report, ready to file"}, {"icon": "bell", "title": "Monitor", "text": "Alerts when anything changes"}]} />
+          <Workflow label="Five steps, one subject file" steps={[{"icon": "search", "title": "Search", "text": "Enter a company or person"}, {"icon": "link", "title": "Cross-check", "text": "AI queries several sources in parallel"}, {"icon": "check", "title": "Verify", "text": "A certified analyst can confirm findings"}, {"icon": "doc", "title": "Report", "text": "Sourced report, ready to file"}, {"icon": "bell", "title": "Monitor", "text": "Alerts when anything changes"}]} />
         </div>
       </section>
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
@@ -429,8 +428,7 @@ export default function PlatformContent() {
                 AI Screening
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Adverse media, sanctions, PEP, litigation and corporate records in one run. Every finding is numbered
-                and linked to its source.
+                Adverse media, sanctions, PEP, litigation and corporate records in one run. Material findings are numbered and linked to their sources.
               </p>
             </div>
             <div
@@ -550,7 +548,7 @@ export default function PlatformContent() {
                 maxWidth: "820px",
               }}
             >
-              What every check covers
+              What a check covers
             </h2>
           </div>
           <ul
@@ -585,7 +583,7 @@ export default function PlatformContent() {
             </li>
             <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
               <span className="mk" aria-hidden="true" />
-              <span>Regulators’ enforcement actions and licences</span>
+              <span>Regulators’ enforcement actions and licenses</span>
             </li>
           </ul>
         </div>

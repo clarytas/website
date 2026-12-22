@@ -23,7 +23,7 @@ Sanctions and PEP lists only show what governments have formally decided. Advers
 
 - Searches **in the subject's own language** and in the countries where they operate.
 - Filters out **false positives** such as namesakes.
-- Classifies findings by **risk category** (fraud, bribery, money laundering, organised crime, sanctions, environmental or human rights abuses).
+- Classifies findings by **risk category** (fraud, bribery, money laundering, organized crime, sanctions, environmental or human rights abuses).
 - Weighs **source credibility and date**.
 - Links each finding to its **original source**.
 

@@ -68,5 +68,5 @@ export const getTerm = (slug: string) => getTerms().find((p) => p.slug === slug)
 
 export function formatDate(d: string) {
   const dt = new Date(d + "T00:00:00Z");
-  return dt.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+  return dt.toLocaleDateString("en-US", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 }

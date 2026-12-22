@@ -90,10 +90,10 @@ export const INFO: Info[] = [
     path: "/platform/data-coverage",
     menu: "Data & coverage",
     title: "Due Diligence Data Sources & Coverage | Clarytas",
-    description: "Corporate registries, sanctions and PEP data, US litigation and filings, UBO registers and multilingual open sources. Every report says what was searched.",
+    description: "Corporate registries, sanctions and PEP data, US litigation, UBO registers and multilingual open sources. Every report says what was searched.",
     eyebrow: "Data & coverage",
     h1: "Know where your intelligence comes from.",
-    lead: "Due diligence is only as good as the sources behind it. Claire combines direct database queries with AI-assisted open-source research, and every report says which sources were used.",
+    lead: "Due diligence is only as good as the sources behind it. Claire combines database queries with AI-assisted open-source research, and every report says which sources were used.",
     cta: { label: "Ask about your countries", href: ask("coverage") },
     panel: {
       title: "Selected sources",
@@ -101,7 +101,6 @@ export const INFO: Info[] = [
         ["Corporate records", "OpenCorporates"],
         ["Sanctions and PEP", "Integrated datasets"],
         ["US litigation", "PACER / CourtListener"],
-        ["US filings", "SEC EDGAR / IAPD"],
         ["Beneficial ownership", "Where access is permitted"],
       ],
       note: "Coverage varies by jurisdiction and record type.",
@@ -111,15 +110,8 @@ export const INFO: Info[] = [
       {
         type: "lists",
         items: [
-          { title: "Source categories", points: ["Corporate registries and company data", "Sanctions and politically exposed persons", "Public litigation records", "Open web and news, in multiple languages", "Regulatory and securities filings", "Beneficial ownership records"] },
-          { title: "Selected integrations", points: ["OpenCorporates for company records", "Integrated sanctions and PEP datasets", "US federal court records", "US securities and investment adviser filings", "Beneficial ownership registers, where access is permitted", "Multilingual open-source web and news research"] },
-        ],
-      },
-      {
-        type: "text",
-        items: [
-          { title: "US filings in one workspace", text: "For any SEC registrant, Claire opens an EDGAR workspace: filings on one timeline with press, litigation and sanctions results, holders from Schedules 13D/13G and insiders from Forms 3, 4 and 5 screened against sanctions and PEP lists, subsidiaries from Exhibit 21 and five years of XBRL financials." },
-          { title: "Investment advisers", text: "The Regulatory tab adds SEC investment adviser records (IAPD). Each adviser profile is read from the latest Form ADV, with assets, clients, ownership and disclosures, and red flags raised for disciplinary answers." },
+          { title: "Source categories", points: ["Corporate registries and company data", "Sanctions and politically exposed persons", "Public litigation records", "Open web and news, in multiple languages", "Regulatory and enforcement records", "Beneficial ownership records"] },
+          { title: "Selected integrations", points: ["OpenCorporates for company records", "Integrated sanctions and PEP datasets", "US federal court records", "Beneficial ownership registers, where access is permitted", "Multilingual open-source web and news research"] },
         ],
       },
       {
@@ -308,7 +300,7 @@ export const INFO: Info[] = [
         title: "Common questions",
         items: [
           { q: "What is the difference between KYC and enhanced due diligence?", a: "KYC confirms who a customer is and gives a first risk rating. Enhanced due diligence goes further for higher-risk cases: ownership, source of wealth, litigation, adverse media and a written conclusion." },
-          { q: "How long does an enhanced due diligence report take?", a: "An automated L1 screening returns results in minutes. L2 adds analyst review. L3 investigations are scoped case by case, because records held offline or in several countries take longer." },
+          { q: "How long does an enhanced due diligence report take?", a: "An automated screening returns results in minutes. Analyst review takes longer. Full investigations are scoped case by case, because records held offline or in several countries take longer." },
           { q: "Can enhanced due diligence be fully automated?", a: "The searching, reading and drafting can be. Deciding whether a result is the right person, and whether it matters, should stay with a person." },
         ],
       },
@@ -407,7 +399,7 @@ export const INFO: Info[] = [
         type: "text",
         items: [
           { title: "Multilingual by default", text: "Searches cover local-language media and common transliterations of names, to reduce the chance of missing relevant history that was never reported in English." },
-          { title: "Evidence, not just summaries", text: "Every finding links to the underlying article. Analysts confirm identity, materiality and context before a finding goes into a report." },
+          { title: "Evidence, not just summaries", text: "Findings link to the underlying articles. Analysts confirm identity, materiality and context before a finding goes into a report." },
         ],
       },
       {
@@ -506,7 +498,7 @@ export const INFO: Info[] = [
     path: "/solutions/ownership-intelligence",
     menu: "Ownership intelligence",
     title: "Beneficial Ownership & UBO Checks | Clarytas",
-    description: "Trace beneficial owners through holding companies, nominees and indirect shareholders, with a source for every link. Try the interactive example.",
+    description: "Trace beneficial owners through holding companies, nominees and indirect shareholders, with the source behind each link. Try the interactive example.",
     eyebrow: "Ownership intelligence",
     h1: "Beneficial ownership: see who really controls a company.",
     lead: "The name on the contract is rarely the whole story. In this example, one holding company separates a supplier from the person who controls it. Select a node to inspect the evidence.",
@@ -518,7 +510,7 @@ export const INFO: Info[] = [
         type: "lists",
         items: [
           { title: "What we trace", points: ["Direct and indirect shareholders", "Holding companies and intermediate entities", "Nominees, trusts and shared officers", "Beneficial owners, where registers allow"] },
-          { title: "What you get", points: ["An ownership map with a source for every link", "Potential name matches flagged, not assumed", "Gaps and unavailable registers stated in writing"] },
+          { title: "What you get", points: ["An ownership map with the source behind each link", "Potential name matches flagged, not assumed", "Gaps and unavailable registers stated in writing"] },
         ],
       },
       {
@@ -608,7 +600,7 @@ export const INFO: Info[] = [
     path: "/solutions/supply-chain-due-diligence",
     menu: "Supply chain due diligence",
     title: "Supply Chain Due Diligence & Supplier Screening | Clarytas",
-    description: "Know who is behind your suppliers. Screen your whole supplier list in one batch, look closer where it matters and keep a source for every finding.",
+    description: "Know who is behind your suppliers. Screen your whole supplier list in one batch, look closer where it matters and keep the sources on file.",
     eyebrow: "Supply chain",
     h1: "Supply chain due diligence: know who is behind your suppliers.",
     lead: "One wrong supplier can stop a shipment or a contract. Screen your whole list at once and look closer only where it matters.",
@@ -640,7 +632,7 @@ export const INFO: Info[] = [
       {
         type: "lists",
         items: [
-          { title: "What you get", points: ["A risk ranking for the whole list", "A source for every finding", "A record you can show an auditor or a customer"] },
+          { title: "What you get", points: ["A risk ranking for the whole list", "The sources behind the findings", "A record you can show an auditor or a customer"] },
         ],
       },
       {
@@ -724,9 +716,9 @@ export const INFO: Info[] = [
         type: "faq",
         title: "Questions",
         items: [
-          { q: "What is Claire?", a: "Claire is the AI agent inside the Clarytas due diligence platform. It searches integrated databases and open sources, organises the findings and drafts a cited report. Clarytas is the platform and the team; Claire is the AI that does the research." },
+          { q: "What is Claire?", a: "Claire is the AI agent inside the Clarytas due diligence platform. It searches integrated databases and open sources, organizes the findings and drafts a cited report. Clarytas is the platform and the team; Claire is the AI that does the research." },
           { q: "Does Claire replace analysts?", a: "No. Claire handles searching, reading and drafting. Analysts confirm identity, judge materiality and sign off on the final assessment." },
-          { q: "What sources are available?", a: "Corporate records, sanctions and PEP datasets, US federal litigation and securities filings, beneficial ownership registers where access is permitted, and multilingual open-source research." },
+          { q: "What sources are available?", a: "Corporate records, sanctions and PEP datasets, US federal litigation, beneficial ownership registers where access is permitted, and multilingual open-source research." },
           { q: "Which languages does Clarytas search?", a: "Open-source research covers local-language media and common transliterations of names. For analyst-led work, our collaborators cover more than 50 languages." },
           { q: "Is every jurisdiction covered equally?", a: "No. Source access, languages and record depth vary by country. Every report records what was searched, and we can scope analyst-led research where automated sources stop." },
           { q: "How is pricing structured?", a: "Searching and reviewing results is free; credits are used when you generate a report. Ask the team to confirm current terms and volume options." },
@@ -746,25 +738,26 @@ export const INFO: Info[] = [
   {
     path: "/resources/case-scenarios",
     menu: "Typical engagements",
-    title: "Due Diligence Examples: How Teams Use Clarytas",
-    description: "Seven due diligence examples: API onboarding, bank AML screening, founder checks, supplier onboarding and more, with what Claire did and what people decided.",
+    title: "Due Diligence Examples: How Teams Can Use Clarytas",
+    description: "Seven illustrative due diligence examples, from API onboarding and bank AML screening to founder and supplier checks, with what Claire does and what people decide.",
     eyebrow: "Typical engagements",
-    h1: "How teams use Clarytas.",
-    lead: "Seven typical engagements, showing where Claire does the groundwork and where people make the call.",
+    h1: "How teams can use Clarytas.",
+    lead: "Seven illustrative examples, showing where Claire does the groundwork and where people make the call.",
     cta: { label: "Bring your own case to a demo", href: ask("demo") },
     cta2: { label: "Request a redacted report", href: ask("report") },
     sections: [
       {
         type: "cases",
         title: "Typical engagements",
+        note: "These examples are illustrative. They show typical uses of the platform, not results from specific clients.",
         items: [
-          { tag: "API integration · Real estate", title: "Client onboarding for a real estate business", challenge: "A real estate company had to check buyers and sellers before each transaction, without slowing deals down.", help: "We connected its onboarding system to the Clarytas API. Every new client is screened for sanctions, PEP status and adverse media as soon as it is created, and borderline cases go to an analyst.", outcome: "Checks run automatically at onboarding, with a sourced record on file for every client." },
-          { tag: "API integration · Banking", title: "AML screening inside a bank's own systems", challenge: "A bank wanted AML screening and re-screening to run inside its existing tools, not in a separate portal.", help: "The bank's systems call the Clarytas API for new customers and for periodic reviews. Results come back as structured data with risk flags and source links, ready for the compliance team.", outcome: "AML checks became part of the bank's normal workflow, with a full audit trail." },
-          { tag: "API integration · Corporate", title: "Vendor analysis at scale", challenge: "A corporation needed to assess hundreds of suppliers and keep the assessment current.", help: "Its procurement platform sends each vendor to the Clarytas API. Claire checks ownership, sanctions, litigation and media, and keeps monitoring approved vendors for changes.", outcome: "Procurement sees a risk view for every vendor without leaving its own platform." },
-          { tag: "Private equity & VC", title: "Founder diligence before a term sheet", challenge: "A fund needed a view on a founder with prior companies in two countries, within days.", help: "Claire mapped past directorships and media coverage. One dissolved company with related litigation was flagged; an analyst confirmed the match against registry identifiers.", outcome: "The deal team raised the litigation with the founder before signing, with the source records in hand." },
-          { tag: "Corporate compliance", title: "Onboarding a supplier in a new market", challenge: "A compliance team had to assess a new distributor whose coverage was almost entirely in local languages.", help: "Claire searched local-language media and transliterated name variants. Ownership records held offline were escalated to analyst-led retrieval.", outcome: "The supplier was onboarded with a documented ownership picture and a stated research limitation for one historical record." },
-          { tag: "Law firms", title: "Client acceptance with a PEP hit", challenge: "A law firm's screening returned a potential PEP match for a prospective client's director.", help: "Claire compared dates of birth and career history, showing the match was a different person with the same name.", outcome: "The firm cleared the director and kept the documented basis on file." },
-          { tag: "Risk consultancies", title: "A seasonal spike in report volume", challenge: "A due diligence firm faced more EDD requests than its analysts could take on in one quarter.", help: "Claire produced first-pass research and drafts in the firm's house template; analysts reviewed and validated every material finding.", outcome: "The firm kept its methodology and quality checks while handling the higher volume." },
+          { tag: "API integration · Real estate", title: "Client onboarding for a real estate business", challenge: "A real estate company has to check buyers and sellers before each transaction, without slowing deals down.", help: "The onboarding system calls the Clarytas API. Each new client is screened for sanctions, PEP status and adverse media, and borderline cases can go to an analyst.", outcome: "Checks that run at onboarding, with a sourced record on file." },
+          { tag: "API integration · Banking", title: "AML screening inside a bank's own systems", challenge: "A bank wants AML screening and re-screening to run inside its existing tools, not in a separate portal.", help: "The bank's systems call the Clarytas API for new customers and periodic reviews. Results come back as structured data with risk flags and source links, ready for the compliance team.", outcome: "AML checks inside the normal workflow, with an audit trail." },
+          { tag: "API integration · Corporate", title: "Vendor analysis at scale", challenge: "A corporation needs to assess hundreds of suppliers and keep the assessment current.", help: "The procurement platform sends each vendor to the Clarytas API, and approved vendors can stay under monitoring for changes.", outcome: "A risk view for each vendor, without leaving the procurement platform." },
+          { tag: "Private equity & VC", title: "Founder diligence before a term sheet", challenge: "A fund needs a view on a founder with prior companies in two countries, within days.", help: "Claire maps past directorships and media coverage. If a dissolved company with related litigation appears, an analyst can confirm the match against registry identifiers.", outcome: "Questions to raise with the founder before signing, with the source records in hand." },
+          { tag: "Corporate compliance", title: "Onboarding a supplier in a new market", challenge: "A compliance team has to assess a new distributor whose coverage is almost entirely in local languages.", help: "Claire searches local-language media and transliterated name variants. Ownership records held offline can go to analyst-led retrieval.", outcome: "A documented ownership picture, with any research limitation stated in writing." },
+          { tag: "Law firms", title: "Client acceptance with a PEP hit", challenge: "Screening returns a potential PEP match for a prospective client's director.", help: "Claire compares dates of birth and career history, to show whether the match is the same person or only the same name.", outcome: "A documented basis for clearing or escalating the match." },
+          { tag: "Risk consultancies", title: "A seasonal spike in report volume", challenge: "A due diligence firm receives more EDD requests than its analysts can take on in one quarter.", help: "Claire produces first-pass research and drafts in the firm's house template. The firm's analysts review and validate the material findings.", outcome: "More research capacity, with the firm's own methodology and quality checks." },
         ],
       },
     ],
@@ -776,16 +769,16 @@ export const INFO: Info[] = [
     path: "/global-research",
     menu: "Global research",
     title: "Global Due Diligence Research in 50+ Languages | Clarytas",
-    description: "Clarytas is based in the United States and works with a large international network of collaborators who research in more than 50 languages.",
+    description: "Clarytas is US-registered (Delaware) and works with a large international network of collaborators who research in more than 50 languages.",
     eyebrow: "Global research",
     h1: "International diligence. Local context.",
-    lead: "Clarytas is based in the United States. Our AI searches worldwide, and a large network of collaborators brings local knowledge in more than 50 languages.",
+    lead: "Clarytas is US-registered (Delaware). Our AI searches worldwide, and a large network of collaborators brings local knowledge in more than 50 languages.",
     cta: { label: "Discuss a case", href: ask("investigation") },
     cta2: { label: "See data coverage", href: "/platform/data-coverage/" },
     panel: {
       title: "Research network",
       rows: [
-        ["Based in", "United States"],
+        ["Registered in", "Delaware, US"],
         ["Languages", "More than 50"],
         ["Reach", "International"],
         ["Local research", "Collaborators who know the sources"],
@@ -807,7 +800,7 @@ export const INFO: Info[] = [
         type: "lists",
         items: [
           { title: "Where local context matters", points: ["Suppliers and partners in new markets", "Ownership that crosses several countries", "Subjects whose history was reported in another language", "Records that exist only offline or in archives"] },
-          { title: "Where language skills help", points: ["Reading registry extracts and court records in the original", "Recognising one name across different alphabets", "Telling an allegation from an outcome in local reporting", "Knowing which local sources carry weight"] },
+          { title: "Where language skills help", points: ["Reading registry extracts and court records in the original", "Recognizing one name across different alphabets", "Telling an allegation from an outcome in local reporting", "Knowing which local sources carry weight"] },
         ],
       },
       {
@@ -821,7 +814,7 @@ export const INFO: Info[] = [
         type: "faq",
         title: "Common questions",
         items: [
-          { q: "Where is Clarytas based?", a: "In the United States. We work with clients and collaborators internationally." },
+          { q: "Where is Clarytas based?", a: "Clarytas is registered in Delaware, US. We work with clients and collaborators internationally." },
           { q: "Which languages can you research in?", a: "Our collaborators cover more than 50 languages. Tell us which ones your case needs and we will confirm availability." },
           { q: "Can you work in a country with few public records?", a: "Often, yes, with analyst-led research. We say before starting what is likely to be available, and the report states what could not be confirmed." },
         ],
@@ -855,7 +848,7 @@ export const INFO: Info[] = [
           { icon: "search", title: "Free mini-course", text: "An introduction to open-source intelligence." },
           { icon: "user", title: "Live webinars", text: "Methodology and tools, with Q&A." },
           { icon: "check", title: "Certification", text: "For compliance and OSINT professionals." },
-          { icon: "gear", title: "Team training", text: "In-house programmes, including Maltego." },
+          { icon: "gear", title: "Team training", text: "In-house programs, including Maltego." },
         ],
       },
       {
@@ -904,7 +897,7 @@ export const MENU: { label: string; href: string; groups?: { href: string; label
       { href: "/solutions/ownership-intelligence", label: "Ownership intelligence", note: "Who really controls it" },
       { href: "/solutions/supply-chain-due-diligence", label: "Supply chain due diligence", note: "Who is behind your suppliers" },
       { href: "/solutions/monitoring", label: "Re-screening & monitoring", note: "What changed since last time" },
-      { href: "/service-levels", label: "Service levels L1–L3", note: "AI, analyst or investigator" },
+      { href: "/service-levels", label: "Service levels", note: "AI, analyst or investigator" },
     ],
   },
   { label: "Industries", href: "/industries" },

@@ -17,7 +17,7 @@ faq:
 
 ## What the rules require
 
-FATF Recommendation 10 and EU AML law make ongoing monitoring one of the four core [customer due diligence](/glossary/customer-due-diligence/) measures. Firms must scrutinise transactions for consistency with what they know about the customer and keep customer information up to date, with frequency based on risk.
+FATF Recommendation 10 and EU AML law make ongoing monitoring one of the four core [customer due diligence](/glossary/customer-due-diligence/) measures. Firms must scrutinize transactions for consistency with what they know about the customer and keep customer information up to date, with frequency based on risk.
 
 ## What to monitor
 

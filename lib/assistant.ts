@@ -10,7 +10,7 @@ export const STARTERS = 6;
 export const QA: QAItem[] = [
   {
     q: "What does Clarytas do?",
-    a: "Clarytas runs due diligence on companies and people. Our AI, Claire, checks sanctions, PEP, adverse media, litigation, corporate and regulatory sources and drafts a cited report. From service level L2, certified analysts verify the findings.",
+    a: "Clarytas runs due diligence on companies and people. Our AI, Claire, checks sanctions, PEP, adverse media, litigation, corporate and regulatory sources and drafts a cited report. You can add a certified analyst who checks the findings.",
     link: "See the platform",
     href: "/platform/",
     keys: ["clarytas do", "what is clarytas", "platform", "about clarytas", "module", "how does it work", "how it works", "what do you do"],
@@ -31,7 +31,7 @@ export const QA: QAItem[] = [
   },
   {
     q: "What are L1, L2 and L3?",
-    a: "L1 is automated AI screening. L2 adds a certified analyst who checks the findings. L3 is a full investigation led by a senior investigator, with registry, court and source-language research.",
+    a: "They are the three service levels. L1, AI Screening, is automated. L2, Analyst Review, adds a certified analyst who checks the findings. L3, Full Investigation, is led by a senior investigator, with registry, court and source-language research.",
     link: "Compare service levels",
     href: "/service-levels/",
     keys: ["l1", "l2", "l3", "level", "analyst", "how long", "turnaround", "how fast", "human", "verified"],
@@ -115,7 +115,7 @@ export const QA: QAItem[] = [
   },
   {
     q: "Where is Clarytas based?",
-    a: "Clarytas is based in the United States and works with collaborators internationally, in more than 50 languages.",
+    a: "Clarytas is US-registered (Delaware) and works with collaborators internationally, in more than 50 languages.",
     link: "About Clarytas",
     href: "/about/",
     keys: ["based", "located", "location", "office", "headquarter", "where are you", "your address"],
@@ -136,8 +136,8 @@ export const QA: QAItem[] = [
   },
   {
     q: "How do I become a partner?",
-    a: "We work with referral partners, resellers, technology partners and training partners. Tell us about your firm and we will propose the right programme.",
-    link: "Partner programmes",
+    a: "We work with referral partners, resellers, technology partners and training partners. Tell us about your firm and we will propose the right program.",
+    link: "Partner programs",
     href: "/partners/",
     keys: ["partner", "resell", "referral", "affiliate"],
   },

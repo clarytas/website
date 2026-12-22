@@ -95,7 +95,7 @@ export default function IndConsultContent() {
               <div style={{ display: "flex", alignItems: "center", gap: "12px", paddingBottom: "14px" }}>
                 <img src="/brand/clarytas-mark.png" alt="" style={{ width: "30px", height: "30px" }} />
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#0B1736" }}>One run, every source</b>
+                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#0B1736" }}>One run, many sources</b>
                   <span style={{ fontSize: "13px", color: "#64748B" }}>Investigations at scale</span>
                 </span>
               </div>
@@ -336,7 +336,7 @@ export default function IndConsultContent() {
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
                   <span style={{ fontSize: "15px", color: "#0B1736" }}>Regulatory</span>
-                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licences</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licenses</span>
                 </span>
                 <span
                   className="dot"
@@ -361,8 +361,8 @@ export default function IndConsultContent() {
                   color: "#475569",
                 }}
               >
-                <span>Analyst verification from</span>
-                <span style={{ color: "#2457E8" }}>L2</span>
+                <span>Certified analyst review</span>
+                <span style={{ color: "#2457E8" }}>Available</span>
               </div>
             </div>
           </div>
@@ -405,7 +405,7 @@ export default function IndConsultContent() {
                 Analyst time is the bottleneck
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Senior investigators spend hours on searches that do not need their judgement.
+                Senior investigators spend hours on searches that do not need their judgment.
               </p>
             </div>
             <div
@@ -502,7 +502,7 @@ export default function IndConsultContent() {
               }}
             >
               <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
-                L2 and L3 capacity
+                Extra analyst capacity
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Our certified analysts and senior investigators extend your team when volume peaks.
@@ -540,7 +540,7 @@ export default function IndConsultContent() {
               }}
             >
               <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
-                Partner programme
+                Partner program
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Resell or white-label Clarytas reports under your own brand.
@@ -595,7 +595,7 @@ export default function IndConsultContent() {
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
                   <span className="mk" aria-hidden="true" />
-                  <span>White-labelled due diligence for your clients</span>
+                  <span>White-labeled due diligence for your clients</span>
                 </li>
               </ul>
             </div>
@@ -630,7 +630,7 @@ export default function IndConsultContent() {
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
                   <span className="mk" aria-hidden="true" />
-                  <span>Sources cited for every finding, ready for client and court scrutiny</span>
+                  <span>Sources cited for material findings, ready for client review</span>
                 </li>
               </ul>
             </div>

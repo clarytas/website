@@ -42,7 +42,7 @@ export default function IntegrationsContent() {
                 fontWeight: "300",
               }}
             >
-              Run Clarytas from your AI assistant, pull filings straight into reports and screen whole lists at once.
+              Run Clarytas from your AI assistant, connect it to your own systems and screen whole lists at once.
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
               <a
@@ -130,10 +130,10 @@ export default function IntegrationsContent() {
               }}
             >
               <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
-                SEC &amp; IAPD
+                API
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Company filings and investment adviser records pulled directly into your reports.
+                Connect onboarding, AML and procurement systems, so checks run where your team already works.
               </p>
             </div>
             <div

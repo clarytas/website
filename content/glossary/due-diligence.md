@@ -28,8 +28,8 @@ faq:
 3. **Politically exposed persons:** whether anyone involved holds or held a prominent public function.
 4. **Adverse media:** news and public sources in the subject's own language.
 5. **Litigation and insolvency:** court records, enforcement actions and regulators' decisions.
-6. **A sourced record:** every finding linked to where it came from, so the decision can be defended later.
+6. **A sourced record:** findings linked to where they came from, so the decision can be defended later.
 
 ## Levels of depth
 
-Due diligence is risk-based. Low-risk relationships may need only automated screening; higher-risk ones need [enhanced due diligence](/glossary/enhanced-due-diligence/) and an analyst's review. See how Clarytas maps this to [L1, L2 and L3 service levels](/service-levels/).
+Due diligence is risk-based. Low-risk relationships may need only automated screening; higher-risk ones need [enhanced due diligence](/glossary/enhanced-due-diligence/) and an analyst's review. See how Clarytas maps this to [three service levels](/service-levels/).

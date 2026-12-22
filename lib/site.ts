@@ -6,8 +6,8 @@ export const SITE = {
   appUrl: "https://next.app.clarytas.com",
   tagline: "AI-powered due diligence and compliance screening, backed by certified analysts.",
   description:
-    "Clarytas screens companies and people against sanctions, PEP, adverse media, litigation, corporate registry and UBO data in one run. Every finding links to its source, and certified analysts verify results from level L2.",
-  country: "United States",
+    "Clarytas screens companies and people against sanctions, PEP, adverse media, litigation, corporate registry and UBO data in one run. Material findings link to their sources, and certified analyst review is available.",
+  country: "US-registered (Delaware)",
   legalName: "Clarytas LLC",
   linkedin: "https://www.linkedin.com/company/clarytas",
   academy: "https://academiaosint.ro",

@@ -95,7 +95,7 @@ export default function IndCryptoContent() {
               <div style={{ display: "flex", alignItems: "center", gap: "12px", paddingBottom: "14px" }}>
                 <img src="/brand/clarytas-mark.png" alt="" style={{ width: "30px", height: "30px" }} />
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#0B1736" }}>One run, every source</b>
+                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#0B1736" }}>One run, many sources</b>
                   <span style={{ fontSize: "13px", color: "#64748B" }}>VASP and counterparty checks</span>
                 </span>
               </div>
@@ -336,7 +336,7 @@ export default function IndCryptoContent() {
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
                   <span style={{ fontSize: "15px", color: "#0B1736" }}>Regulatory</span>
-                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licences</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licenses</span>
                 </span>
                 <span
                   className="dot"
@@ -361,8 +361,8 @@ export default function IndCryptoContent() {
                   color: "#475569",
                 }}
               >
-                <span>Analyst verification from</span>
-                <span style={{ color: "#2457E8" }}>L2</span>
+                <span>Certified analyst review</span>
+                <span style={{ color: "#2457E8" }}>Available</span>
               </div>
             </div>
           </div>
@@ -540,7 +540,7 @@ export default function IndCryptoContent() {
               }}
             >
               <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
-                L3 Full Investigation
+                Full Investigation
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Deep research on token issuers and opaque exchange ownership.

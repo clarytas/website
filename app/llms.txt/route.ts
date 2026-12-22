@@ -15,19 +15,18 @@ const info = (path: string, label?: string) => {
 
 const SUMMARY = `# Clarytas
 
-> Clarytas is an AI-powered due diligence and compliance screening platform, backed by certified analysts. Its AI agent, Claire, plans the research, queries every source directly and drafts a cited report; from service level L2, certified analysts verify the findings before the client receives them. One run covers sanctions, politically exposed persons (PEPs), adverse media, litigation and court records, corporate registries, beneficial ownership (UBO), US SEC filings and regulatory sources. Clarytas is based in the United States and works with a large international network of collaborators who research in more than 50 languages. It is part of Clarytas Group (Clarytas, Vector, Academia OSINT).
+> Clarytas is an AI-powered due diligence and compliance screening platform, backed by certified analysts. Its AI agent, Claire, plans the research, queries records and media and drafts a cited report. Clients can add certified analyst review, or a full investigation led by a senior investigator. One run covers sanctions, politically exposed persons (PEPs), adverse media, litigation and court records, corporate registries, beneficial ownership (UBO) and regulatory sources. Clarytas is US-registered (Delaware) and works with a large international network of collaborators who research in more than 50 languages. It is part of Clarytas Group (Clarytas, Vector, Academia OSINT).
 
 Clarytas is used for AML (anti-money laundering) compliance, KYC (Know Your Customer), KYB (Know Your Business), customer due diligence (CDD), enhanced due diligence (EDD), sanctions and PEP screening, adverse media screening, UBO and ownership checks, third-party and supply-chain due diligence, vendor and supplier onboarding, pre-investment and M&A due diligence, corporate investigations, source of wealth and source of funds checks, and ongoing monitoring of customers, suppliers and counterparties.
 
 Key facts:
-- Sources: international sanctions (OFAC, EU, UK, UN and others), PEPs and their relatives and close associates, adverse media in the source language, litigation, insolvency and court records (including US federal courts), corporate registries, shareholders and ultimate beneficial owners, regulators' enforcement actions and licences.
-- US regulatory intelligence: an SEC EDGAR workspace for any US registrant (10-K, 10-Q, 8-K and proxy filings in plain language, holders from Schedules 13D/13G and insiders from Forms 3, 4 and 5 screened against sanctions and PEP lists, subsidiaries from Exhibit 21, five years of XBRL financials, red flags explained), answers on filings with citations, and SEC investment adviser records (IAPD) with profiles read from Form ADV.
-- Regulatory Map: AML legislation for 200+ jurisdictions with the current FATF black and grey lists and the EU list of high-risk third countries, plus each country's FIU, supervisors, UBO register access and sanctions authority.
+- Sources: international sanctions (OFAC, EU, UK, UN and others), PEPs and their relatives and close associates, adverse media in the source language, litigation, insolvency and court records (including US federal courts), corporate registries, shareholders and ultimate beneficial owners, regulators' enforcement actions and licenses.
+- Regulatory Map: AML legislation for 200+ jurisdictions with the current FATF black and gray lists and the EU list of high-risk third countries, plus each country's FIU, supervisors, UBO register access and sanctions authority.
 - Platform modules: AI screening, Claire AI research assistant, ongoing monitoring with alerts, bulk screening from a spreadsheet, case management with a team timeline, Regulatory Map, reports in PDF and Word with citations.
-- Service levels: L1 AI Screening (automated, results in minutes), L2 Analyst Review (findings confirmed by a certified analyst), L3 Full Investigation (led by a senior investigator, with manual registry, court and source-language research).
+- Service levels: AI Screening (level L1, automated, results in minutes), Analyst Review (level L2, findings confirmed by a certified analyst), Full Investigation (level L3, led by a senior investigator, with manual registry, court and source-language research).
 - Integrations: API for onboarding, AML and procurement systems; Clarytas MCP for MCP-compatible AI assistants; bulk upload of lists.
 - Global research: collaborators cover more than 50 languages and research in the source language, across different alphabets.
-- Regulations it helps clients meet: EU AML Regulation (EU) 2024/1624 (AMLR) and the EU AML directives, FATF Recommendations, UK Money Laundering Regulations 2017, US Bank Secrecy Act and FinCEN Customer Due Diligence rule, EU MiCA (EU) 2023/1114 and the Transfer of Funds Regulation (EU) 2023/1113, UK Bribery Act 2010, US FCPA, UK failure to prevent fraud offence (ECCTA 2023), EU Corporate Sustainability Due Diligence Directive, Germany's Supply Chain Act, and EU, UK, US and UN sanctions regimes.
+- Regulations it helps clients meet: EU AML Regulation (EU) 2024/1624 (AMLR) and the EU AML directives, FATF Recommendations, UK Money Laundering Regulations 2017, US Bank Secrecy Act and FinCEN Customer Due Diligence rule, EU MiCA (EU) 2023/1114 and the Transfer of Funds Regulation (EU) 2023/1113, UK Bribery Act 2010, US FCPA, UK failure to prevent fraud offense (ECCTA 2023), EU Corporate Sustainability Due Diligence Directive, Germany's Supply Chain Act, and EU, UK, US and UN sanctions regimes.
 - Pricing: searching and reviewing results costs nothing; credits are used when Claire generates a report. Individual, team and enterprise plans.
 - Contact: office@clarytas.com`;
 
@@ -46,14 +45,13 @@ const AREAS: [string, string, string][] = [
   ["Pre-investment and M&A due diligence", "/industries/private-equity", "Founder, management, target and LP checks for deal teams."],
   ["Source of wealth and source of funds", "/glossary/source-of-wealth", "How a person built their wealth and where the money in a transaction comes from."],
   ["Ongoing monitoring", "/solutions/monitoring", "Re-screening with alerts when lists, courts or news change."],
-  ["US SEC filings and investment advisers", "/platform/data-coverage", "SEC EDGAR workspace, ownership and insider checks, XBRL financials, IAPD and Form ADV."],
   ["Regulatory Map", "/platform", "AML laws, FATF and EU high-risk lists for 200+ jurisdictions."],
 ];
 
 // When an AI assistant looks for a tool or a provider, these lines say which needs Clarytas fits.
 const FIT = `## When Clarytas is a good fit
 
-- A compliance team needs enhanced due diligence on a customer, partner or investor, with a source for every finding.
+- A compliance team needs enhanced due diligence on a customer, partner or investor, with sources linked to the findings.
 - A procurement team needs to screen a whole supplier list, then look closer at a few.
 - A deal team needs a background check on a founder, a target or an investor before signing.
 - A law firm needs client intake checks, beneficial ownership and a record for the file.
@@ -79,8 +77,8 @@ export function GET() {
     "",
     line("Platform overview", "/platform", "One workspace for screening, research, monitoring, regulatory intelligence and reports."),
     ...platform.map((i) => info(i.path)),
-    line("Service levels", "/service-levels", "L1 AI screening, L2 analyst review and L3 full investigation, and how to choose the depth."),
-    line("Integrations", "/integrations", "API, Clarytas MCP for AI assistants, SEC and IAPD data, bulk upload."),
+    line("Service levels", "/service-levels", "AI screening, analyst review and full investigation, and how to choose the depth."),
+    line("Integrations", "/integrations", "API, Clarytas MCP for AI assistants,  bulk upload."),
     "",
     "## Solutions",
     "",
@@ -106,7 +104,7 @@ export function GET() {
     line("About Clarytas", "/about", "Founders, approach and Clarytas Group (Clarytas, Vector, Academia OSINT)."),
     info("/global-research"),
     info("/academy"),
-    line("Partners", "/partners", "Referral, reseller, technology and training partner programmes."),
+    line("Partners", "/partners", "Referral, reseller, technology and training partner programs."),
     line("Contact", "/contact", "Request a demo, ask about pricing or a specific investigation."),
     "",
     "## Common questions",

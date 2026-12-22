@@ -45,7 +45,7 @@ export default function PartnersContent() {
               }}
             >
               Partner with us to bring AI-powered due diligence to more clients. Refer, resell, integrate or teach: each
-              programme comes with its own terms, support and a named partner manager.
+              program comes with its own terms, support and a named partner manager.
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
               <a
@@ -63,7 +63,7 @@ export default function PartnersContent() {
                 Become a partner
               </a>
               <a
-                href="#programmes"
+                href="#programs"
                 style={{
                   border: "1px solid rgba(27,58,107,.25)",
                   color: "#0B1736",
@@ -73,13 +73,13 @@ export default function PartnersContent() {
                   borderRadius: "999px",
                 }}
               >
-                See the programmes
+                See the programs
               </a>
             </div>
           </div>
         </div>
       </section>
-      <section id="programmes" style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
+      <section id="programs" style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
@@ -261,7 +261,7 @@ export default function PartnersContent() {
               From first call to first client
             </h2>
           </div>
-          <Workflow label="From first call to first client" steps={[{"icon": "user", "title": "Apply", "text": "Tell us about your firm, your clients and the programme that fits."}, {"icon": "gear", "title": "Get set up", "text": "We agree terms, train your team and give you partner access to the platform."}, {"icon": "grow", "title": "Grow together", "text": "Joint pitches, co-branded material and a named partner manager."}]} />
+          <Workflow label="From first call to first client" steps={[{"icon": "user", "title": "Apply", "text": "Tell us about your firm, your clients and the program that fits."}, {"icon": "gear", "title": "Get set up", "text": "We agree terms, train your team and give you partner access to the platform."}, {"icon": "grow", "title": "Grow together", "text": "Joint pitches, co-branded material and a named partner manager."}]} />
         </div>
       </section>
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>

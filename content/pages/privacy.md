@@ -9,7 +9,7 @@ updated: 2026-12-22
 
 ## Who we are
 
-Clarytas LLC, United States ("Clarytas", "we") runs this website and is the controller of the personal data described here.
+Clarytas LLC, a company registered in Delaware, United States ("Clarytas", "we") runs this website and is the controller of the personal data described here.
 
 ## What we collect
 

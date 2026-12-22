@@ -129,8 +129,8 @@ function Block({ s }: { s: Section }) {
                 <h3>{c.title}</h3>
                 <dl>
                   <dt>Challenge</dt><dd>{c.challenge}</dd>
-                  <dt>How Claire helped</dt><dd>{c.help}</dd>
-                  <dt>Outcome</dt><dd>{c.outcome}</dd>
+                  <dt>How Claire helps</dt><dd>{c.help}</dd>
+                  <dt>What the team gets</dt><dd>{c.outcome}</dd>
                 </dl>
               </article>
             ))}

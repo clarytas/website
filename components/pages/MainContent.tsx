@@ -1,6 +1,5 @@
 "use client";
 import { useHomeAnimations } from "@/lib/home/useHomeAnimations";
-import Workflow from "@/components/Workflow";
 import LogoMarquee from "@/components/LogoMarquee";
 import Pillars from "@/components/Pillars";
 import Modules, { HomeResources } from "@/components/Modules";
@@ -68,7 +67,7 @@ export default function MainContent() {
               }
             >
               Investigate people and companies before you do business with them. Our AI queries litigation, corporate,
-              sanctions and regulatory records directly. Certified analysts verify the findings from service level L2 up.
+              sanctions and regulatory records directly. Add certified analyst review when a decision needs it.
             </p>
             <div
               className="rise"
@@ -1266,15 +1265,15 @@ export default function MainContent() {
                                   style={{
                                     fontSize: "8.5px",
                                     fontWeight: "600",
-                                    color: "#15803D",
-                                    background: "rgba(34,197,94,.14)",
+                                    color: "#B45309",
+                                    background: "rgba(245,158,11,.16)",
                                     borderRadius: "999px",
                                     padding: "3px 7px",
                                     whiteSpace: "nowrap",
                                     animation: "kd3 17s ease-out infinite",
                                   }}
                                 >
-                                  Reviewed
+                                  Found · CJEU C-72/15
                                 </span>
                               </span>
                             </div>
@@ -1329,15 +1328,15 @@ export default function MainContent() {
                                   style={{
                                     fontSize: "8.5px",
                                     fontWeight: "600",
-                                    color: "#15803D",
-                                    background: "rgba(34,197,94,.14)",
+                                    color: "#B45309",
+                                    background: "rgba(245,158,11,.16)",
                                     borderRadius: "999px",
                                     padding: "3px 7px",
                                     whiteSpace: "nowrap",
                                     animation: "kd4 17s ease-out infinite",
                                   }}
                                 >
-                                  Reviewed
+                                  EU transaction ban
                                 </span>
                               </span>
                             </div>
@@ -1418,8 +1417,8 @@ export default function MainContent() {
                             animation: "kSum 17s ease-out infinite",
                           }}
                         >
-                          <b style={{ color: "#DC2626" }}>High risk.</b> Rosneft: OFAC SDN since 22 Oct 2025. CEO Igor
-                          Sechin: sanctioned by the US, EU and UK. Every finding links to its source.
+                          <b style={{ color: "#DC2626" }}>High risk.</b> Rosneft: OFAC SDN since Oct 22, 2025. CEO Igor
+                          Sechin: sanctioned by the US, EU and UK. Sources are linked in the report.
                         </div>
                       </div>
                     </div>
@@ -1462,11 +1461,6 @@ export default function MainContent() {
         </div>
       </section>
       <LogoMarquee />
-      <section className="wf-sec" aria-label="How a Clarytas check works">
-        <div className="wrap" style={{ paddingTop: "64px", paddingBottom: "64px" }}>
-          <Workflow label="How a Clarytas check works" steps={[{"icon": "search", "title": "Query the records", "text": "Litigation, sanctions, PEP and corporate registries, not just web mentions."}, {"icon": "link", "title": "Connect the findings", "text": "Claire links people, companies and events into one subject file."}, {"icon": "check", "title": "Verify with an analyst", "text": "From level L2, certified analysts check the findings before you receive them."}, {"icon": "doc", "title": "Deliver a sourced report", "text": "Numbered footnotes link every claim to its source."}]} />
-        </div>
-      </section>
       <Modules />
       <Pillars />
       <section id="regwatch" style={{ position: "relative", borderTop: "1px solid rgba(27,58,107,.08)" }}>
@@ -1506,7 +1500,7 @@ export default function MainContent() {
                   color: "#0B1736",
                 }}
               >
-                Every rule change, the moment it lands.
+                Know when the rules change.
               </h2>
               <p style={{ margin: "0", fontSize: "17px", lineHeight: "1.6", color: "#475569", fontWeight: "300" }}>
                 FATF and EU list updates, new AML legislation and transposition deadlines across 200+ national profiles,
@@ -1624,7 +1618,7 @@ export default function MainContent() {
                 </span>
                 <span style={{ display: "flex", alignItems: "center", gap: "6px" }}>
                   <span style={{ width: "9px", height: "9px", borderRadius: "2px", background: "#F0A030" }}></span>FATF
-                  grey list
+                  gray list
                 </span>
                 <span style={{ display: "flex", alignItems: "center", gap: "6px" }}>
                   <span style={{ width: "9px", height: "9px", borderRadius: "2px", background: "#7C3AED" }}></span>EU
@@ -1660,7 +1654,7 @@ export default function MainContent() {
                     className="dot"
                     style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#22B8D6" }}
                   ></span>
-                  LIVE
+                  AS OF DEC 22, 2026
                 </span>
               </div>
               <button onClick={v.rwGo0} style={v.rwS0}>
@@ -1694,10 +1688,10 @@ export default function MainContent() {
                       whiteSpace: "nowrap",
                     }}
                   >
-                    30 Oct 2026
+                    Oct 30, 2026
                   </span>
                 </span>
-                <span style={{ fontSize: "12.5px", color: "#475569", textAlign: "left" }}>Removed from grey list</span>
+                <span style={{ fontSize: "12.5px", color: "#475569", textAlign: "left" }}>Removed from gray list</span>
                 <span style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
                   <span
                     style={{
@@ -1780,7 +1774,7 @@ export default function MainContent() {
                       whiteSpace: "nowrap",
                     }}
                   >
-                    29 Jan 2026
+                    Jan 29, 2026
                   </span>
                 </span>
                 <span style={{ fontSize: "12.5px", color: "#475569", textAlign: "left" }}>Added to the EU list</span>
@@ -1854,7 +1848,7 @@ export default function MainContent() {
                       whiteSpace: "nowrap",
                     }}
                   >
-                    10 Jul 2027
+                    Jul 10, 2027
                   </span>
                 </span>
                 <span style={{ fontSize: "12.5px", color: "#475569", textAlign: "left" }}>
@@ -1906,7 +1900,7 @@ export default function MainContent() {
                       whiteSpace: "nowrap",
                     }}
                   >
-                    23 Nov 2027
+                    Nov 23, 2026
                   </span>
                 </span>
                 <span style={{ fontSize: "12.5px", color: "#475569", textAlign: "left" }}>
@@ -1923,7 +1917,7 @@ export default function MainContent() {
                       whiteSpace: "nowrap",
                     }}
                   >
-                    27 member states
+                    EU member states
                   </span>
                 </span>
               </button>
@@ -1958,11 +1952,11 @@ export default function MainContent() {
                       whiteSpace: "nowrap",
                     }}
                   >
-                    1 Sep 2025
+                    Sep 1, 2025
                   </span>
                 </span>
                 <span style={{ fontSize: "12.5px", color: "#475569", textAlign: "left" }}>
-                  Failure to prevent fraud offence in force
+                  Failure to prevent fraud offense in force
                 </span>
                 <span style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
                   <span
@@ -2074,88 +2068,6 @@ export default function MainContent() {
                 Led by a senior investigator, with manual registry, court and source-language research.
               </span>
             </a>
-          </div>
-        </div>
-      </section>
-      <section id="integrations" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
-        <div
-          className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "48px", paddingTop: "clamp(64px, 8.8vw, 110px)", paddingBottom: "clamp(64px, 8.8vw, 110px)" }}
-        >
-          <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "clamp(30px, 6.6vw, 46px)",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-              }}
-            >
-              Works where your team already works.
-            </h2>
-          </div>
-          <div className="conn" style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: "0", justifyContent: "center" }}>
-            <div
-              className="card"
-              style={{
-                flex: "1 1 220px",
-                border: "1px solid rgba(27,58,107,.14)",
-                borderRadius: "16px",
-                padding: "24px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "8px",
-              }}
-            >
-              <span style={{ fontSize: "17px", fontWeight: "500", color: "#0B1736" }}>Your AI assistant</span>
-              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-                Run screenings from the tools your team uses.
-              </span>
-            </div>
-            <svg width="90" height="20" viewBox="0 0 90 20" aria-hidden="true">
-              <path className="flow" d="M0 10H90" stroke="#22B8D6" strokeWidth="1.5"></path>
-            </svg>
-            <div
-              className="card"
-              style={{
-                flex: "1 1 220px",
-                border: "1px solid rgba(14,165,200,.4)",
-                background: "rgba(31,91,255,.1)",
-                borderRadius: "16px",
-                padding: "24px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "8px",
-                boxShadow: "0 0 50px rgba(31,91,255,.25)",
-              }}
-            >
-              <span style={{ fontSize: "17px", fontWeight: "500", color: "#0B1736" }}>Clarytas MCP</span>
-              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-                Connect Clarytas to any MCP-compatible AI assistant.
-              </span>
-            </div>
-            <svg width="90" height="20" viewBox="0 0 90 20" aria-hidden="true">
-              <path className="flow" d="M0 10H90" stroke="#22B8D6" strokeWidth="1.5"></path>
-            </svg>
-            <div
-              className="card"
-              style={{
-                flex: "1 1 220px",
-                border: "1px solid rgba(27,58,107,.14)",
-                borderRadius: "16px",
-                padding: "24px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "8px",
-              }}
-            >
-              <span style={{ fontSize: "17px", fontWeight: "500", color: "#0B1736" }}>SEC &amp; IAPD</span>
-              <span style={{ fontSize: "14px", lineHeight: "1.6", color: "#64748B" }}>
-                Filings and adviser records pulled directly into your reports.
-              </span>
-            </div>
           </div>
         </div>
       </section>
@@ -2328,7 +2240,7 @@ export default function MainContent() {
           <div style={{ display: "flex", flexDirection: "column", gap: "18px", alignItems: "flex-start" }}>
             <span className="eyebrow">Global research</span>
             <h2 style={{ margin: "0", fontSize: "clamp(30px, 6.3vw, 44px)", lineHeight: "1.08", fontWeight: "400", letterSpacing: "-0.035em", color: "#0B1736" }}>
-              Based in the United States.
+              US-registered.
               <br />
               <span style={{ color: "#2457E8" }}>Researching worldwide.</span>
             </h2>
@@ -2341,7 +2253,7 @@ export default function MainContent() {
           <div className="panel" role="table" aria-label="Research network">
             <div className="panel-head">Research network</div>
             {[
-              ["Based in", "United States"],
+              ["Registered in", "Delaware, US"],
               ["Languages", "More than 50"],
               ["Reach", "International"],
               ["Local research", "Collaborators who know the sources"],

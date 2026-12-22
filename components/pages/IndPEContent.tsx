@@ -95,7 +95,7 @@ export default function IndPEContent() {
               <div style={{ display: "flex", alignItems: "center", gap: "12px", paddingBottom: "14px" }}>
                 <img src="/brand/clarytas-mark.png" alt="" style={{ width: "30px", height: "30px" }} />
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#0B1736" }}>One run, every source</b>
+                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#0B1736" }}>One run, many sources</b>
                   <span style={{ fontSize: "13px", color: "#64748B" }}>Deal, founder and LP checks</span>
                 </span>
               </div>
@@ -336,7 +336,7 @@ export default function IndPEContent() {
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
                   <span style={{ fontSize: "15px", color: "#0B1736" }}>Regulatory</span>
-                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licences</span>
+                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licenses</span>
                 </span>
                 <span
                   className="dot"
@@ -361,8 +361,8 @@ export default function IndPEContent() {
                   color: "#475569",
                 }}
               >
-                <span>Analyst verification from</span>
-                <span style={{ color: "#2457E8" }}>L2</span>
+                <span>Certified analyst review</span>
+                <span style={{ color: "#2457E8" }}>Available</span>
               </div>
             </div>
           </div>
@@ -487,7 +487,7 @@ export default function IndPEContent() {
                 AI Screening
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Founders, management and targets screened in minutes, with every claim linked to its source.
+                Founders, management and targets screened in minutes, with material findings linked to their sources.
               </p>
             </div>
             <div
@@ -503,7 +503,7 @@ export default function IndPEContent() {
               }}
             >
               <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
-                L3 Full Investigation
+                Full Investigation
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Senior investigators trace ownership, court records and source-language media for complex deals.
@@ -544,7 +544,7 @@ export default function IndPEContent() {
                 Claire AI
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Ask questions about a target in plain English and get answers backed by filings and records.
+                Ask questions about a target in plain English and get answers backed by records.
               </p>
             </div>
           </div>
@@ -635,7 +635,7 @@ export default function IndPEContent() {
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
                   <span className="mk" aria-hidden="true" />
-                  <span>FinCEN AML rule for US investment advisers</span>
+                  <span>FinCEN AML rule for US investment advisers, due to take effect on January 1, 2028</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
                   <span className="mk" aria-hidden="true" />

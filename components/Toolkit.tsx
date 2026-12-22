@@ -39,7 +39,7 @@ Compare the two. Make a table with the columns identifier, subject, result, and 
   {
     t: "Review the draft for gaps",
     use: "Use it on a finished draft, before an analyst signs it.",
-    p: `Review the draft report below as a sceptical compliance reviewer. List:
+    p: `Review the draft report below as a skeptical compliance reviewer. List:
 1. statements without a source
 2. allegations written as facts
 3. conclusions that go further than the evidence
@@ -53,11 +53,11 @@ Quote the sentence for each point. Do not rewrite the report.
 ];
 
 const TOOLS = [
-  ["General AI chat assistants", "Planning, summarising documents you supply, translation, drafting", "May state facts without a source. Coverage of registries and courts is not documented.", "Can I open the source of every statement? What happens to the data I paste in?"],
+  ["General AI chat assistants", "Planning, summarizing documents you supply, translation, drafting", "May state facts without a source. Coverage of registries and courts is not documented.", "Can I open the source of every statement? What happens to the data I paste in?"],
   ["AI search and research tools", "Finding open web pages quickly, with links", "Limited to what is openly online. Many registries and court portals are not.", "Which languages and sites were searched? Does the linked page really say this?"],
   ["Screening databases", "Sanctions, PEP and watchlist checks at volume", "Return names, not explanations. False positives need review.", "How often are the lists updated? Which identifiers are compared?"],
   ["Due diligence platforms", "Combining registry, court, media and list data in one cited report", "Coverage varies by country. The report must say what was missing.", "Can I see coverage by country? Are limitations written in the report?"],
-  ["Human-led investigation", "Offline records, conflicting facts, judgement", "Slower and more expensive. Depends on the investigator.", "What will be searched, and where are the limits of the scope?"],
+  ["Human-led investigation", "Offline records, conflicting facts, judgment", "Slower and more expensive. Depends on the investigator.", "What will be searched, and where are the limits of the scope?"],
 ];
 
 const CHECK = [

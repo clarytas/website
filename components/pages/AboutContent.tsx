@@ -42,8 +42,7 @@ export default function AboutContent() {
                 fontWeight: "300",
               }}
             >
-              Clarytas combines AI research with certified analysts so that every finding in a report can be traced to
-              its source. We are based in the United States, work with collaborators in more than 50 languages, and are part of Clarytas Group.
+              Clarytas combines AI research with certified analysts and links material findings to their sources. We are US-registered (Delaware), with investigators in Bucharest and collaborators who work in more than 50 languages. Clarytas is part of Clarytas Group.
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
               <a

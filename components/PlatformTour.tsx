@@ -590,7 +590,7 @@ export default function PlatformTour() {
                           animation: "ma0 18s ease-out infinite",
                         }}
                       >
-                        ● OFAC SDN · 22 Oct 2025
+                        ● OFAC SDN · Oct 22, 2025
                       </span>
                     </span>
                     <span>
@@ -636,7 +636,7 @@ export default function PlatformTour() {
                           animation: "ma1 18s ease-out infinite",
                         }}
                       >
-                        ● OFAC SDN · 22 Oct 2025
+                        ● OFAC SDN · Oct 22, 2025
                       </span>
                     </span>
                     <span>
@@ -682,7 +682,7 @@ export default function PlatformTour() {
                           animation: "ma2 18s ease-out infinite",
                         }}
                       >
-                        ● OFAC SDN · 14 Aug 2025
+                        ● OFAC SDN · Aug 14, 2025
                       </span>
                     </span>
                     <span>
@@ -891,7 +891,7 @@ export default function PlatformTour() {
                         }}
                       >
                         <span style={{ fontSize: "16px", fontWeight: "700" }}>18</span>
-                        <span style={{ fontSize: "8.5px", color: "#334155" }}>FATF grey list</span>
+                        <span style={{ fontSize: "8.5px", color: "#334155" }}>FATF gray list</span>
                       </div>
                       <div
                         style={{
@@ -940,7 +940,7 @@ export default function PlatformTour() {
               view
             </span>
             <span style={{ display: "flex", gap: "12px" }}>
-              <span className="mk" aria-hidden="true" />Claire AI answers with the sources behind every finding
+              <span className="mk" aria-hidden="true" />Claire AI answers with the sources behind its findings
             </span>
           </div>
         </div>
