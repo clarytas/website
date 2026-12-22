@@ -16,7 +16,7 @@ List the questions we need to answer before making this decision. For each quest
     t: "Generate name variants",
     use: "Use it when the subject’s name can be written in more than one script or spelling.",
     p: `List the spellings under which this name could appear in public records and media: [name].
-Include transliterations from and into [Cyrillic / Romanian / other], versions with and without diacritics, reversed name order, and common shortened forms. Mark which variants are common and which are rare. Do not include information about any real person with this name.`,
+Include transliterations from and into [Arabic / Chinese / Cyrillic / other], versions with and without diacritics, reversed name order, and common shortened forms. Mark which variants are common and which are rare. Do not include information about any real person with this name.`,
     why: "Keep the list in your file. It proves which variants were searched, and it shows the next reviewer what was left out.",
   },
   {

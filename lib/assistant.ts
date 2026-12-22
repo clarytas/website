@@ -38,10 +38,10 @@ export const QA: QAItem[] = [
   },
   {
     q: "Which countries do you cover?",
-    a: "Clarytas searches international sources, with particular depth in Romania, Moldova, Central and Eastern Europe and the Balkans. Access and record depth vary by country, and every report says what was searched.",
+    a: "Clarytas searches international sources, and our collaborators research in more than 50 languages. Access and record depth vary by country, and every report says what was searched.",
     link: "See data coverage",
     href: "/platform/data-coverage/",
-    keys: ["country", "countries", "cover", "coverage", "romania", "moldova", "poland", "balkan", "eastern europe", "europe", "jurisdiction", "region", "source", "registry", "registries", "russia", "ukraine", "serbia", "bulgaria", "hungary"],
+    keys: ["country", "countries", "cover", "coverage", "jurisdiction", "region", "worldwide", "global", "international", "source", "registry", "registries", "asia", "africa", "europe", "latin america", "middle east"],
   },
   {
     q: "Can I talk to a person?",
@@ -66,10 +66,10 @@ export const QA: QAItem[] = [
   },
   {
     q: "Which languages do you search?",
-    a: "Research covers local-language media, including Romanian and Russian, and common transliterations of names. Ask us about specific languages for your jurisdictions.",
-    link: "See regional expertise",
-    href: "/regional-expertise/",
-    keys: ["language", "translat", "russian", "romanian", "cyrillic", "transliterat"],
+    a: "Our collaborators work in more than 50 languages, and searches cover local-language media and common transliterations of names. Tell us which languages your case needs.",
+    link: "See global research",
+    href: "/global-research/",
+    keys: ["language", "translat", "spanish", "arabic", "chinese", "alphabet", "transliterat"],
   },
   {
     q: "Which formats do reports come in?",
@@ -105,6 +105,13 @@ export const QA: QAItem[] = [
     link: "Browse industries",
     href: "/industries/",
     keys: ["industr", "sector", "bank", "law firm", "lawyer", "fintech", "crypto", "private equity", "family office", "consultanc"],
+  },
+  {
+    q: "Where is Clarytas based?",
+    a: "Clarytas is based in the United States and works with collaborators internationally, in more than 50 languages.",
+    link: "About Clarytas",
+    href: "/about/",
+    keys: ["based", "located", "location", "office", "headquarter", "where are you", "your address"],
   },
   {
     q: "What is Claire?",

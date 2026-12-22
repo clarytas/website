@@ -636,7 +636,7 @@ export default function IndBanksContent() {
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
                   <span className="mk" aria-hidden="true" />
-                  <span>EU Anti-Money Laundering Directives and national laws such as Romania’s Law 129/2019</span>
+                  <span>EU AML Regulation (EU) 2024/1624 and the EU Anti-Money Laundering Directives</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
                   <span className="mk" aria-hidden="true" />

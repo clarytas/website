@@ -12,7 +12,7 @@ A report with no adverse findings is reassuring to read. It is only meaningful i
 
 ## No match and no search are different results
 
-"No adverse media identified" might mean a thorough multilingual search found nothing relevant. It might also mean the search covered English-language sources only, for a subject whose business life happened in Romanian or Russian.
+"No adverse media identified" might mean a thorough multilingual search found nothing relevant. It might also mean the search covered English-language sources only, for a subject whose business life happened in Arabic or Portuguese.
 
 ## What reviewers should look for
 
@@ -27,7 +27,7 @@ Compare these two statements about the same company:
 
 > No adverse media was identified.
 
-> No adverse media was identified in English and Romanian sources published between 2016 and 2026. Two spellings of each director's name were searched. Russian-language sources were not searched.
+> No adverse media was identified in English and Spanish sources published between 2016 and 2026. Two spellings of each director's name were searched. Portuguese-language sources were not searched.
 
 The first sounds stronger. The second is stronger, because a reviewer can see its limits and decide whether to extend the search. If a problem comes to light later, the second also shows that the work was done with care.
 

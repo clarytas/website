@@ -2,7 +2,7 @@ import InfoPage from "@/components/InfoPage";
 import { byPath } from "@/lib/info";
 import { pageMeta } from "@/lib/seo";
 
-const page = byPath("/regional-expertise")!;
+const page = byPath("/global-research")!;
 export const metadata = pageMeta(page.path, page.title, page.description);
 
 export default function Page() {

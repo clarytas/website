@@ -100,7 +100,7 @@ export const INFO: Info[] = [
         ["Sanctions and PEP", "Integrated datasets"],
         ["US litigation", "PACER / CourtListener"],
         ["US filings", "SEC EDGAR / IAPD"],
-        ["Romanian beneficial ownership", "Where access is permitted"],
+        ["Beneficial ownership", "Where access is permitted"],
       ],
       note: "Coverage varies by jurisdiction and record type.",
     },
@@ -109,7 +109,7 @@ export const INFO: Info[] = [
         type: "lists",
         items: [
           { title: "Source categories", points: ["Corporate registries and company data", "Sanctions and politically exposed persons", "Public litigation records", "Open web and news, in multiple languages", "Regulatory and securities filings", "Beneficial ownership records"] },
-          { title: "Selected integrations", points: ["OpenCorporates for company records", "Integrated sanctions and PEP datasets", "US federal court records", "US securities and investment adviser filings", "Romanian beneficial ownership register, where access is permitted", "Multilingual open-source web and news research"] },
+          { title: "Selected integrations", points: ["OpenCorporates for company records", "Integrated sanctions and PEP datasets", "US federal court records", "US securities and investment adviser filings", "Beneficial ownership registers, where access is permitted", "Multilingual open-source web and news research"] },
         ],
       },
       {
@@ -122,12 +122,12 @@ export const INFO: Info[] = [
       {
         type: "text",
         items: [
-          { title: "Romania coverage example", text: "For a Romanian company, Claire queries registry information and consults beneficial ownership records where access is permitted. Open-source research adds Romanian-language media. Where filings or historical records need retrieval, Clarytas can scope analyst-led research." },
+          { title: "When the records are in another language", text: "Claire queries registry information and consults beneficial ownership records where access is permitted. Open-source research adds media in the local language, and collaborators cover more than 50 languages. Where filings or historical records need retrieval, Clarytas can scope analyst-led research." },
           { title: "Coverage is not the same as access", text: "Source availability and record depth vary by jurisdiction. A missing result does not establish that no risk exists, which is why every Claire report records what was searched. Ask us about specific countries, languages and record types." },
         ],
       },
     ],
-    related: ["/integrations", "/regional-expertise", "/solutions/sanctions-pep-screening", "/resources/what-ai-cannot-see"],
+    related: ["/integrations", "/global-research", "/solutions/sanctions-pep-screening", "/resources/what-ai-cannot-see"],
   },
   {
     path: "/platform/reports",
@@ -385,7 +385,7 @@ export const INFO: Info[] = [
       title: "Adverse media finding (fictional)",
       rows: [
         ["Article", "Regional news, 2023"],
-        ["Language", "Romanian"],
+        ["Language", "Spanish"],
         ["Identity", "Name, role and company match"],
         ["Status", "Allegation, no outcome reported"],
       ],
@@ -399,7 +399,7 @@ export const INFO: Info[] = [
       {
         type: "text",
         items: [
-          { title: "Multilingual by default", text: "Searches cover local-language media and common transliterations of names, to reduce the chance of missing relevant history in Romanian, Russian or other languages." },
+          { title: "Multilingual by default", text: "Searches cover local-language media and common transliterations of names, to reduce the chance of missing relevant history that was never reported in English." },
           { title: "Evidence, not just summaries", text: "Every finding links to the underlying article. Analysts confirm identity, materiality and context before a finding goes into a report." },
         ],
       },
@@ -417,7 +417,7 @@ export const INFO: Info[] = [
       {
         type: "text",
         items: [
-          { title: "Why English-only searches miss the story", text: "Most business life is reported locally. A regional newspaper in Romanian or a court notice in Russian will rarely appear in an English search, and the same person can be written as Kovalenko, Коваленко or Kovalenco. A useful search covers the languages the subject works in and says which spellings were used." },
+          { title: "Why English-only searches miss the story", text: "Most business life is reported locally. A regional newspaper in Portuguese or a court notice in Arabic will rarely appear in an English search, and the same person can be written as Zhang Wei, Chang Wei or 张伟. A useful search covers the languages the subject works in and says which spellings were used." },
           { title: "What a clear result really means", text: "“No adverse media found” is only as strong as the search behind it. Every report should state the languages, name variants and period covered, so a reviewer can tell a clean history from a narrow search." },
         ],
       },
@@ -450,7 +450,7 @@ export const INFO: Info[] = [
         ["UBO register", "Permitted access"],
         ["Sanctions & PEP", "No match"],
         ["Court records", "No cases found"],
-        ["News · Romanian", "1 article to review"],
+        ["News · Spanish", "1 article to review"],
       ],
       tone: ["", "", "ok", "ok", "warn"],
       note: "10 sources queried · 2 findings for review · 14 citations",
@@ -525,12 +525,12 @@ export const INFO: Info[] = [
         title: "Common questions",
         items: [
           { q: "What is an ultimate beneficial owner (UBO)?", a: "The natural person who ultimately owns or controls a company, directly or through other companies. EU rules generally use a threshold of 25 percent, together with control by other means." },
-          { q: "Are UBO registers public?", a: "It depends on the country. Some remain open, and others now ask for a legitimate interest. Our guide to registers in Central and Eastern Europe describes four of them." },
+          { q: "Are UBO registers public?", a: "It depends on the country. Some remain open, and others now ask for a legitimate interest." },
           { q: "What if no beneficial owner can be identified?", a: "AML rules generally allow the senior managing official to be recorded as a last resort, after all other means have been exhausted and the steps documented." },
         ],
       },
     ],
-    related: ["/solutions/corporate-investigations", "/glossary/ubo", "/resources/company-registers-cee"],
+    related: ["/solutions/corporate-investigations", "/glossary/ubo", "/global-research"],
   },
   {
     path: "/solutions/monitoring",
@@ -665,7 +665,7 @@ export const INFO: Info[] = [
           { q: "What is Claire?", a: "Claire is the AI agent inside the Clarytas due diligence platform. It searches integrated databases and open sources, organises the findings and drafts a cited report. Clarytas is the platform and the team; Claire is the AI that does the research." },
           { q: "Does Claire replace analysts?", a: "No. Claire handles searching, reading and drafting. Analysts confirm identity, judge materiality and sign off on the final assessment." },
           { q: "What sources are available?", a: "Corporate records, sanctions and PEP datasets, US federal litigation and securities filings, beneficial ownership registers where access is permitted, and multilingual open-source research." },
-          { q: "Which languages does Clarytas search?", a: "Open-source research covers local-language media, including Romanian and Russian, and common transliterations of names. Ask us about specific languages for your jurisdictions." },
+          { q: "Which languages does Clarytas search?", a: "Open-source research covers local-language media and common transliterations of names. For analyst-led work, our collaborators cover more than 50 languages." },
           { q: "Is every jurisdiction covered equally?", a: "No. Source access, languages and record depth vary by country. Every report records what was searched, and we can scope analyst-led research where automated sources stop." },
           { q: "How is pricing structured?", a: "Searching and reviewing results is free; credits are used when you generate a report. Ask the team to confirm current terms and volume options." },
           { q: "Can we evaluate Clarytas first?", a: "Yes. We agree a defined evaluation or paid pilot with real subjects, a manual baseline and clear success criteria." },
@@ -684,7 +684,7 @@ export const INFO: Info[] = [
     path: "/resources/case-scenarios",
     menu: "Typical engagements",
     title: "How Teams Use Clarytas: Typical Due Diligence Engagements | Clarytas",
-    description: "Seven typical engagements, from API integrations to founder diligence to supplier onboarding in Moldova, showing where Claire does the groundwork and where people make the call.",
+    description: "Seven typical engagements, from API integrations to founder diligence to supplier onboarding in a new market, showing where Claire does the groundwork and where people make the call.",
     eyebrow: "Typical engagements",
     h1: "How teams use Clarytas.",
     lead: "Seven typical engagements, showing where Claire does the groundwork and where people make the call.",
@@ -699,7 +699,7 @@ export const INFO: Info[] = [
           { tag: "API integration · Banking", title: "AML screening inside a bank's own systems", challenge: "A bank wanted AML screening and re-screening to run inside its existing tools, not in a separate portal.", help: "The bank's systems call the Clarytas API for new customers and for periodic reviews. Results come back as structured data with risk flags and source links, ready for the compliance team.", outcome: "AML checks became part of the bank's normal workflow, with a full audit trail." },
           { tag: "API integration · Corporate", title: "Vendor analysis at scale", challenge: "A corporation needed to assess hundreds of suppliers and keep the assessment current.", help: "Its procurement platform sends each vendor to the Clarytas API. Claire checks ownership, sanctions, litigation and media, and keeps monitoring approved vendors for changes.", outcome: "Procurement sees a risk view for every vendor without leaving its own platform." },
           { tag: "Private equity & VC", title: "Founder diligence before a term sheet", challenge: "A fund needed a view on a founder with prior companies in two countries, within days.", help: "Claire mapped past directorships and media coverage. One dissolved company with related litigation was flagged; an analyst confirmed the match against registry identifiers.", outcome: "The deal team raised the litigation with the founder before signing, with the source records in hand." },
-          { tag: "Corporate compliance", title: "Onboarding a supplier in Moldova", challenge: "A compliance team had to assess a new distributor whose coverage was mostly in Romanian and Russian.", help: "Claire searched local-language media and transliterated name variants. Ownership records held offline were escalated to analyst-led retrieval.", outcome: "The supplier was onboarded with a documented ownership picture and a stated research limitation for one historical record." },
+          { tag: "Corporate compliance", title: "Onboarding a supplier in a new market", challenge: "A compliance team had to assess a new distributor whose coverage was almost entirely in local languages.", help: "Claire searched local-language media and transliterated name variants. Ownership records held offline were escalated to analyst-led retrieval.", outcome: "The supplier was onboarded with a documented ownership picture and a stated research limitation for one historical record." },
           { tag: "Law firms", title: "Client acceptance with a PEP hit", challenge: "A law firm's screening returned a potential PEP match for a prospective client's director.", help: "Claire compared dates of birth and career history, showing the match was a different person with the same name.", outcome: "The firm cleared the director and kept the documented basis on file." },
           { tag: "Risk consultancies", title: "A seasonal spike in report volume", challenge: "A due diligence firm faced more EDD requests than its analysts could take on in one quarter.", help: "Claire produced first-pass research and drafts in the firm's house template; analysts reviewed and validated every material finding.", outcome: "The firm kept its methodology and quality checks while handling the higher volume." },
         ],
@@ -710,39 +710,61 @@ export const INFO: Info[] = [
 
   // ---------------- Company ----------------
   {
-    path: "/regional-expertise",
-    menu: "Central & Eastern Europe",
-    title: "Due Diligence in Central & Eastern Europe | Clarytas",
-    description: "Bucharest-based research team with local-language and source knowledge for Romania, Moldova, Central Europe and the Balkans, including Cyrillic name variants.",
-    eyebrow: "Regional expertise",
+    path: "/global-research",
+    menu: "Global research",
+    title: "Global Due Diligence Research in 50+ Languages | Clarytas",
+    description: "Clarytas is based in the United States and works with a large international network of collaborators who research in more than 50 languages.",
+    eyebrow: "Global research",
     h1: "International diligence. Local context.",
-    lead: "Based in Bucharest, Clarytas combines technology with practical experience researching Central and Eastern European markets.",
-    cta: { label: "Discuss regional research", href: ask("investigation") },
-    cta2: { label: "Read the register guide", href: "/resources/company-registers-cee/" },
+    lead: "Clarytas is based in the United States. Our AI searches worldwide, and a large network of collaborators brings local knowledge in more than 50 languages.",
+    cta: { label: "Discuss a case", href: ask("investigation") },
+    cta2: { label: "See data coverage", href: "/platform/data-coverage/" },
     panel: {
-      title: "Regional focus",
+      title: "Research network",
       rows: [
-        ["Romania", "Home market"],
-        ["Moldova", "Romanian and Russian sources"],
-        ["Central Europe", "Cross-border structures"],
-        ["The Balkans", "Data-scarce jurisdictions"],
+        ["Based in", "United States"],
+        ["Languages", "More than 50"],
+        ["Reach", "International"],
+        ["Local research", "Collaborators who know the sources"],
       ],
       note: "Source availability varies by country and record type.",
     },
     sections: [
       {
+        type: "steps",
+        title: "How a cross-border case runs",
+        steps: [
+          { icon: "search", title: "Search worldwide", text: "Claire queries integrated sources and media." },
+          { icon: "user", title: "Bring in the language", text: "A collaborator who reads the sources joins the case." },
+          { icon: "check", title: "Check identity", text: "Names, dates and records compared across scripts." },
+          { icon: "doc", title: "One report in English", text: "Findings, sources and limits in one file." },
+        ],
+      },
+      {
         type: "lists",
         items: [
-          { title: "Where local context matters", points: ["Romania and Moldova", "Central European markets", "The Balkans", "Cross-border ownership and corporate relationships"] },
-          { title: "Where local knowledge helps", points: ["Reading registry extracts and court portals in local languages", "Recognising names across Latin and Cyrillic transliterations", "Knowing which records exist only offline or in archives"] },
+          { title: "Where local context matters", points: ["Suppliers and partners in new markets", "Ownership that crosses several countries", "Subjects whose history was reported in another language", "Records that exist only offline or in archives"] },
+          { title: "Where language skills help", points: ["Reading registry extracts and court records in the original", "Recognising one name across different alphabets", "Telling an allegation from an outcome in local reporting", "Knowing which local sources carry weight"] },
         ],
       },
       {
         type: "text",
-        items: [{ title: "Coverage tailored to the question", text: "Access to registries, courts and historical records differs by country. Tell us your jurisdictions and we will set out what Claire covers and what needs manual research." }],
+        items: [
+          { title: "Coverage tailored to the question", text: "Access to registries, courts and historical records differs by country. Tell us your jurisdictions and we will set out what Claire covers and what needs manual research." },
+          { title: "Why not machine translation alone?", text: "Translation tools are good at giving the sense of a text. They are weaker on names, legal terms and tone, which is where the meaning of a finding is often decided. For material findings, a person who reads the language checks the original." },
+        ],
+      },
+      {
+        type: "faq",
+        title: "Common questions",
+        items: [
+          { q: "Where is Clarytas based?", a: "In the United States. We work with clients and collaborators internationally." },
+          { q: "Which languages can you research in?", a: "Our collaborators cover more than 50 languages. Tell us which ones your case needs and we will confirm availability." },
+          { q: "Can you work in a country with few public records?", a: "Often, yes, with analyst-led research. We say before starting what is likely to be available, and the report states what could not be confirmed." },
+        ],
       },
     ],
-    related: ["/resources/company-registers-cee", "/solutions/corporate-investigations", "/platform/data-coverage", "/resources/what-ai-cannot-see"],
+    related: ["/solutions/corporate-investigations", "/platform/data-coverage", "/service-levels", "/resources/what-ai-cannot-see"],
   },
   {
     path: "/academy",
@@ -830,7 +852,6 @@ export const MENU: { label: string; href: string; groups?: { href: string; label
       { href: "/resources/case-scenarios", label: "Typical engagements", note: "How teams use Clarytas" },
       { href: "/resources/methodology", label: "Research methodology", note: "How we weigh a finding" },
       { href: "/resources/toolkit", label: "AI diligence toolkit", note: "Prompts, checklist, gap analysis" },
-      { href: "/resources/company-registers-cee", label: "Company registers in CEE", note: "Romania, Moldova, Poland, Czechia" },
       { href: "/glossary", label: "Glossary", note: "Due diligence terms explained" },
       { href: "/resources/faq", label: "FAQs", note: "Before you evaluate Clarytas" },
     ],
@@ -840,7 +861,7 @@ export const MENU: { label: string; href: string; groups?: { href: string; label
     href: "/about",
     groups: [
       { href: "/about", label: "About Clarytas", note: "Built by investigators" },
-      { href: "/regional-expertise", label: "Central & Eastern Europe", note: "Local sources and languages" },
+      { href: "/global-research", label: "Global research", note: "More than 50 languages" },
       { href: "/academy", label: "Academy & training", note: "OSINT, compliance, Maltego" },
       { href: "/partners", label: "Partners", note: "Who we work with" },
       { href: "/contact", label: "Contact", note: "Talk to the team" },

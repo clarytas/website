@@ -2,14 +2,14 @@
 title: Privacy notice
 description: How Clarytas handles the personal data you share through this website.
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 *This notice covers the clarytas.com website only. The Clarytas platform has its own terms and data processing agreement.*
 
 ## Who we are
 
-Clarytas LLC, Bucharest, Romania ("Clarytas", "we") runs this website and is the controller of the personal data described here.
+Clarytas LLC, United States ("Clarytas", "we") runs this website and is the controller of the personal data described here.
 
 ## What we collect
 
@@ -31,4 +31,4 @@ Only with the people at Clarytas who handle your request, and with our hosting a
 
 ## Your rights
 
-You can ask to access, correct or delete your data, to restrict or object to its use, and to receive a copy. Write to us through the [contact form](/contact/). You can also complain to the Romanian data protection authority (ANSPDCP, dataprotection.ro).
+You can ask to access, correct or delete your data, to restrict or object to its use, and to receive a copy. Write to us through the [contact form](/contact/). You can also complain to the data protection authority of the country where you live.

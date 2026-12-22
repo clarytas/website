@@ -626,7 +626,7 @@ export default function IndLegalContent() {
               >
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
                   <span className="mk" aria-hidden="true" />
-                  <span>EU AML Regulation (EU) 2024/1624 and national AML laws, such as Romania’s Law 129/2019</span>
+                  <span>EU AML Regulation (EU) 2024/1624 and national AML laws</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
                   <span className="mk" aria-hidden="true" />

@@ -15,7 +15,7 @@ faq:
 
 ## Who must do it
 
-Banks, payment and e-money institutions, crypto-asset service providers, insurers, investment firms, and professionals such as lawyers, notaries and accountants when they handle certain transactions. The duty comes from the FATF Recommendations (Recommendation 10 on customer due diligence), the EU AML Regulation (EU) 2024/1624 and national laws such as Romania's Law 129/2019, the UK Money Laundering Regulations 2017 and the US Bank Secrecy Act.
+Banks, payment and e-money institutions, crypto-asset service providers, insurers, investment firms, and professionals such as lawyers, notaries and accountants when they handle certain transactions. The duty comes from the FATF Recommendations (Recommendation 10 on customer due diligence), the EU AML Regulation (EU) 2024/1624 the UK Money Laundering Regulations 2017 and the US Bank Secrecy Act.
 
 ## What KYC usually includes
 

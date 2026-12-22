@@ -3,7 +3,7 @@ import { useState } from "react";
 
 // Interactive ownership map with fictional entities. Select a node to see the evidence behind it.
 const NODES = [
-  { id: "subject", name: "Lumen Quay SRL", role: "Supplier under review", x: 50, y: 20, tone: "subject", text: "Two registered shareholders in the trade registry extract. Active, filings up to date.", source: "Trade registry extract (fictional)" },
+  { id: "subject", name: "Lumen Quay LLC", role: "Supplier under review", x: 50, y: 20, tone: "subject", text: "Two registered shareholders in the trade registry extract. Active, filings up to date.", source: "Trade registry extract (fictional)" },
   { id: "minority", name: "Rill Fund", role: "Minority shareholder · 40%", x: 16, y: 50, tone: "ok", text: "Investment fund holding 40% of the supplier. No adverse findings.", source: "Shareholder register (fictional)" },
   { id: "holding", name: "Arcwell Holdings Ltd", role: "Holding company · 60%", x: 50, y: 56, tone: "info", text: "Holds the controlling 60% stake. Registered abroad; its own shareholders are disclosed in a separate register.", source: "Foreign company register (fictional)" },
   { id: "claim", name: "Civil claim", role: "Delivery dispute · withdrawn", x: 84, y: 50, tone: "ok", text: "A delivery dispute filed against the supplier was withdrawn. No judgment recorded.", source: "Court portal (fictional)" },

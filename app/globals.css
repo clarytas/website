@@ -423,3 +423,4 @@ html,body,main,.ip-hero,.ip-body,body>div,body *:has(>.ip-body){background:#FFFF
 h2,h3,.ip-intro{break-after:avoid}
 }
 .cover span{color:#C7D7F5!important}
+section[id]{scroll-margin-top:72px}

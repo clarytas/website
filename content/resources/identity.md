@@ -5,7 +5,7 @@ date: 2026-12-21
 updated: 2026-12-22
 author: "Clarytas team"
 category: "Methodology"
-related: ["/solutions/adverse-media", "/glossary/adverse-media", "/regional-expertise"]
+related: ["/solutions/adverse-media", "/glossary/adverse-media", "/global-research"]
 ---
 The most common error in adverse media research is not missing a story. It is attaching the wrong story to the subject.
 
@@ -26,7 +26,7 @@ Some identifiers carry more weight than others:
 
 ## Watch for transliteration
 
-The same person can appear as Kovalenko, Коваленко or Kovalenco depending on the source language. Searches should cover the variants, and the report should say which were used.
+The same person can appear as Zhang Wei, Chang Wei or 张伟 depending on the source language. Searches should cover the variants, and the report should say which were used.
 
 ## Record the basis
 
@@ -38,7 +38,7 @@ A report of an investigation is not a conviction, and a lawsuit is not a judgmen
 
 ## A short example
 
-An article says that “Ion Popescu, 52, a businessman from Cluj” was questioned about a public contract. Your subject is Ion Popescu, born in 1974, director of a construction company in Cluj.
+An article says that “John Miller, 52, a businessman from Denver” was questioned about a public contract. Your subject is John Miller, born in 1974, director of a construction company in Denver.
 
 The name is very common. The age fits, but only roughly. The city fits. None of that is enough. If the article also names the company and the registry lists your subject as its director on that date, the attribution becomes solid. If it does not, the honest wording is: “An article refers to a person of the same name, age and city. We could not confirm that this is the subject.”
 

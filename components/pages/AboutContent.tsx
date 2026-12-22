@@ -43,7 +43,7 @@ export default function AboutContent() {
               }}
             >
               Clarytas combines AI research with certified analysts so that every finding in a report can be traced to
-              its source. We are based in Bucharest and part of Clarytas Group.
+              its source. We are based in the United States, work with collaborators in more than 50 languages, and are part of Clarytas Group.
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
               <a

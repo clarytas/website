@@ -12,7 +12,7 @@ const name = (href: string) => {
   const hit = INFO.find((i) => i.path === href.replace(/\/$/, ""));
   if (hit) return hit.menu;
   const known: Record<string, string> = {
-    "/platform": "Platform overview", "/solutions": "All solutions", "/resources/company-registers-cee": "Company registers in CEE", "/integrations": "Integrations & MCP", "/service-levels": "Service levels", "/partners": "Partners",
+    "/platform": "Platform overview", "/solutions": "All solutions", "/integrations": "Integrations & MCP", "/service-levels": "Service levels", "/partners": "Partners",
     "/about": "About Clarytas", "/resources/what-ai-cannot-see": "What AI cannot see", "/resources/clean-report": "A clean report is not a complete report",
     "/resources/identity": "Is this the same person?", "/resources/sources": "Ranking sources in a report",
   };
@@ -162,7 +162,7 @@ export default function InfoPage({ page, children }: { page: Info; children?: Re
       description: page.description,
       serviceType: page.menu,
       provider: { "@type": "Organization", name: "Clarytas", url: "https://clarytas.com" },
-      areaServed: ["Europe", "United States", "Worldwide"],
+      areaServed: ["United States", "Worldwide"],
       url: `https://clarytas.com${page.path}/`,
     });
   for (const s of page.sections)

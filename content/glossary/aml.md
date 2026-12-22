@@ -7,8 +7,8 @@ related: ["/industries/banks", "/industries/crypto", "/industries/law-firms"]
 faq:
   - q: What changes with the EU AML Regulation?
     a: Regulation (EU) 2024/1624 replaces many national variations with one directly applicable rulebook for customer due diligence, beneficial ownership and reporting. It applies from 10 July 2027, and the new EU Anti-Money Laundering Authority (AMLA) in Frankfurt will supervise the riskiest firms directly.
-  - q: Which law applies in Romania?
-    a: Law 129/2019 on preventing and combating money laundering and terrorist financing, supervised by the National Office for Prevention and Control of Money Laundering (ONPCSB) and sector regulators, until the EU Regulation applies.
+  - q: Which law applies in the United States?
+    a: Mainly the Bank Secrecy Act, as amended by the USA PATRIOT Act and the Anti-Money Laundering Act of 2020. The Financial Crimes Enforcement Network (FinCEN) administers it, together with the federal banking and securities regulators.
 ---
 
 **AML (anti-money laundering) compliance is the set of laws, policies, controls and checks that businesses use to stop criminals from disguising illegal money as legitimate, and to prevent the financing of terrorism.**
@@ -17,7 +17,7 @@ faq:
 
 - **International standard:** the FATF Recommendations.
 - **European Union:** the AML Regulation (EU) 2024/1624, the AML directives, and Regulation (EU) 2024/1620 creating the Anti-Money Laundering Authority (AMLA).
-- **National laws:** for example Romania's Law 129/2019, the UK Money Laundering Regulations 2017 and the US Bank Secrecy Act with the FinCEN Customer Due Diligence rule.
+- **National laws:** for example the US Bank Secrecy Act with the FinCEN Customer Due Diligence rule and the UK Money Laundering Regulations 2017.
 
 ## The building blocks of a programme
 

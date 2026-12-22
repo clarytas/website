@@ -9,7 +9,7 @@ related: ["/glossary/enhanced-due-diligence", "/glossary/kyc", "/service-levels"
 ---
 There’s a quiet assumption embedded in most compliance workflows that KYC and due diligence are roughly the same thing. Run the name through the database, check the sanctions lists, verify the ID. Box ticked, relationship approved.
 
-After nearly a decade running due diligence operations across Europe and Eurasia, and reviewing thousands of reports across jurisdictions ranging from Western Europe to the former Soviet periphery, I can tell you that assumption carries real risk. Not theoretical risk. The kind that surfaces in a bad investment, a regulatory inquiry, or a reputational incident that nobody saw coming because nobody actually looked.
+After nearly a decade running due diligence operations and reviewing thousands of reports across jurisdictions, I can tell you that assumption carries real risk. Not theoretical risk. The kind that surfaces in a bad investment, a regulatory inquiry, or a reputational incident that nobody saw coming because nobody actually looked.
 
 KYC was designed for onboarding velocity. It answers a narrow question: is this person on a list? Enhanced due diligence asks a different question entirely: who is this person, and what does their history actually tell us about the risk they represent? The gap between those two questions is where most problems live.
 
@@ -27,7 +27,7 @@ Sanctions lists capture a narrow slice of legal and regulatory history. Civil li
 
 ## Non-indexed databases and local sources
 
-Most KYC processes are, at their core, sophisticated searches of English-language, Google-indexed sources with database overlays. That works reasonably well for subjects with significant Western presence. It misses almost everything else. Corporate registry filings in Romania, court records in Turkey, local business press in Arabic: these sources require language capability, jurisdictional knowledge, and direct access to databases that don’t surface through standard search. If it’s not indexed and in English, standard KYC treats it as if it doesn’t exist.
+Most KYC processes are, at their core, sophisticated searches of English-language, Google-indexed sources with database overlays. That works reasonably well for subjects with significant Western presence. It misses almost everything else. Corporate registry filings in Portuguese, court records in Turkish, local business press in Arabic: these sources require language capability, jurisdictional knowledge, and direct access to databases that don’t surface through standard search. If it’s not indexed and in English, standard KYC treats it as if it doesn’t exist.
 
 None of this is an argument against KYC. It’s a necessary baseline, and for lower-risk onboarding it does exactly what it’s supposed to do. The problem is when organizations treat it as a substitute for actual due diligence on higher-risk counterparties, transactions, or markets.
 

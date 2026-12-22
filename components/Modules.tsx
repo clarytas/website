@@ -38,8 +38,8 @@ export default function Modules() {
 
 const RES = [
   { t: "AI Due Diligence Toolkit", d: "Five annotated EDD prompts, a comparison of AI tool types, a 20-point verification checklist and a gap analysis framework.", a: "Get the free toolkit", h: "/resources/toolkit/" },
-  { t: "Typical engagements", d: "Seven examples, from API onboarding for a bank to checking a supplier in Moldova.", a: "See how teams use Clarytas", h: "/resources/case-scenarios/" },
-  { t: "Company registers in CEE", d: "What you can check online in Romania, Moldova, Poland and Czechia, and who can still see beneficial owners.", a: "Read the guide", h: "/resources/company-registers-cee/" },
+  { t: "Typical engagements", d: "Seven examples, from API onboarding for a bank to checking a supplier in a new market.", a: "See how teams use Clarytas", h: "/resources/case-scenarios/" },
+  { t: "Research methodology", d: "How we rank sources, confirm identity and decide what a finding means.", a: "Read the methodology", h: "/resources/methodology/" },
 ];
 
 export function HomeResources() {

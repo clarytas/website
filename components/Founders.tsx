@@ -4,13 +4,13 @@ const FOUNDERS = [
     name: "Bryan Rosenthal",
     role: "CEO & Co-founder",
     photo: "/team/bryan-rosenthal.jpg",
-    bio: "Bryan has spent about nine years in due diligence and investigations. He has built and led compliance and investigation teams in Bucharest before co-founding Clarytas.",
+    bio: "Bryan has spent about nine years in due diligence and investigations. He has built and led compliance and investigation teams before co-founding Clarytas.",
   },
   {
     name: "Adrian Dorogan, CAMS",
     role: "Managing Director & Co-founder",
     photo: "/team/adrian-dorogan.jpg",
-    bio: "Adrian co-built the Bucharest operation with Bryan and leads investigations and training at Clarytas.",
+    bio: "Adrian co-founded Clarytas with Bryan and leads investigations and training at Clarytas.",
   },
 ];
 const BELIEFS = ["Evidence over scores", "Analysts stay in control", "Coverage is stated honestly", "Escalate when automation reaches its limits"];

@@ -2323,28 +2323,28 @@ export default function MainContent() {
           </div>
         </div>
       </section>
-      <section id="cee" className="alt" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
+      <section id="global" className="alt" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
         <div className="wrap split2" style={{ paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}>
           <div style={{ display: "flex", flexDirection: "column", gap: "18px", alignItems: "flex-start" }}>
-            <span className="eyebrow">Central &amp; Eastern Europe</span>
+            <span className="eyebrow">Global research</span>
             <h2 style={{ margin: "0", fontSize: "clamp(30px, 6.3vw, 44px)", lineHeight: "1.08", fontWeight: "400", letterSpacing: "-0.035em", color: "#0B1736" }}>
-              Global research.
+              Based in the United States.
               <br />
-              <span style={{ color: "#2457E8" }}>Regional expertise.</span>
+              <span style={{ color: "#2457E8" }}>Researching worldwide.</span>
             </h2>
             <p style={{ margin: "0", fontSize: "17px", lineHeight: "1.65", color: "#475569", maxWidth: "520px" }}>
-              Based in Bucharest, our team brings local-language and source knowledge to cross-border due diligence,
-              with particular experience in Central and Eastern Europe.
+              Our AI searches international sources, and a large network of collaborators brings local knowledge in more
+              than 50 languages.
             </p>
-            <a href="/regional-expertise/" className="btn-primary">See our regional expertise</a>
+            <a href="/global-research/" className="btn-primary">See how we research worldwide</a>
           </div>
-          <div className="panel" role="table" aria-label="Regional focus">
-            <div className="panel-head">Regional focus</div>
+          <div className="panel" role="table" aria-label="Research network">
+            <div className="panel-head">Research network</div>
             {[
-              ["Romania", "Home market"],
-              ["Moldova", "Romanian and Russian sources"],
-              ["Central Europe", "Cross-border structures"],
-              ["The Balkans", "Data-scarce jurisdictions"],
+              ["Based in", "United States"],
+              ["Languages", "More than 50"],
+              ["Reach", "International"],
+              ["Local research", "Collaborators who know the sources"],
             ].map(([a, b]) => (
               <div key={a} className="panel-row" role="row">
                 <strong role="cell">{a}</strong>

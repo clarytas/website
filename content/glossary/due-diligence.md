@@ -15,7 +15,7 @@ faq:
 
 ## Who does it
 
-- **Regulated firms** such as banks, payment and e-money institutions, crypto-asset service providers, law firms, notaries and accountants, which must apply customer due diligence under anti-money laundering rules (in the EU, Regulation (EU) 2024/1624 and the national laws that transpose the AML directives, such as Romania's Law 129/2019).
+- **Regulated firms** such as banks, payment and e-money institutions, crypto-asset service providers, law firms, notaries and accountants, which must apply customer due diligence under anti-money laundering rules (in the EU, Regulation (EU) 2024/1624 and the national laws that transpose the AML directives).
 - **Investors** before buying a company or backing founders, and when onboarding limited partners.
 - **Companies** vetting suppliers, distributors, agents and joint-venture partners for sanctions, bribery and supply-chain risk.
 

@@ -14,7 +14,7 @@ export default function DocPage({ doc, kind }: { doc: Doc; kind: "article" | "te
       const ind = INDUSTRIES.find((i) => `/industries/${i.slug}` === href.replace(/\/$/, ""));
       if (ind) return { href, label: ind.name };
       const parts = href.replace(/^\/|\/$/g, "").split("/");
-      const ACR: Record<string, string> = { ubo: "UBO", pep: "PEP", kyc: "KYC", kyb: "KYB", aml: "AML", edd: "EDD", osint: "OSINT", ai: "AI", cee: "CEE" };
+      const ACR: Record<string, string> = { ubo: "UBO", pep: "PEP", kyc: "KYC", kyb: "KYB", aml: "AML", edd: "EDD", osint: "OSINT", ai: "AI" };
       const words = parts[parts.length - 1].split("-").map((w) => ACR[w] || w);
       let label = words.join(" ");
       label = label.charAt(0).toUpperCase() + label.slice(1);

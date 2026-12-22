@@ -29,7 +29,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="wrap ft-bar">
-        <span>© {new Date().getFullYear()} {SITE.legalName} · {SITE.city}, {SITE.country}</span>
+        <span>© {new Date().getFullYear()} {SITE.legalName} · {SITE.country}</span>
         <span><Link href="/privacy/">Privacy</Link></span>
       </div>
     </footer>
