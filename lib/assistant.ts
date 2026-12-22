@@ -94,10 +94,10 @@ export const QA: QAItem[] = [
   },
   {
     q: "Can you check our suppliers?",
-    a: "Yes. Upload your supplier list and Clarytas screens every company and its owners for sanctions, corruption, litigation and labor or environmental reporting, ranked by risk. The few that need it can go to an analyst, and the rest stay under monitoring.",
+    a: "Yes. Upload your supplier list and Clarytas screens every company and its owners for sanctions, corruption and litigation, ranked by risk. An analyst can look closer at the few that need it.",
     link: "See supply chain due diligence",
     href: "/solutions/supply-chain-due-diligence/",
-    keys: ["supply chain", "supply-chain", "supplier", "vendor", "procurement", "third party", "third-party", "distributor", "subcontractor", "forced labor", "forced labour", "uflpa", "csddd", "human rights", "esg", "lksg"],
+    keys: ["supply chain", "supply-chain", "supplier", "vendor", "procurement", "third party", "third-party", "distributor", "subcontractor"],
   },
   {
     q: "Do you offer ongoing monitoring?",

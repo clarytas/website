@@ -34,7 +34,7 @@ export default function Modules() {
         <Link href="/solutions/supply-chain-due-diligence/" className="mod-wide card">
           <span>
             <b>Supply chain due diligence</b>
-            Upload your supplier list. Every company and its owners are screened for sanctions, corruption, litigation, labor and environmental reporting, and the few that need it go to an analyst.
+            Upload your supplier list. Every company and its owners are screened at once, and the few that need it go to an analyst.
           </span>
           <em>Check your suppliers →</em>
         </Link>
