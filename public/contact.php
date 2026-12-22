@@ -3,12 +3,12 @@
 // Receives the form from /contact/ and emails it to the Clarytas team with PHP mail().
 //
 // SETTINGS: change the addresses below if needed.
-//   $TO   = the inbox that receives the messages
-//   $TO_PARTNERS = the inbox for partner applications from /partners/ (can be the same)
+//   $TO   = the inboxes that receive the messages, separated by commas
+//   $TO_PARTNERS = the inboxes for partner applications from /partners/ (the same by default)
 //   $FROM = an address on the clarytas.com domain (so the email passes SPF/DKIM on this server)
 
-$TO   = 'office@clarytas.com';
-$TO_PARTNERS = 'office@clarytas.com';
+$TO   = 'office@clarytas.com, adrian.dorogan@clarytas.com, bryan.rosenthal@clarytas.com';
+$TO_PARTNERS = $TO;
 $FROM = 'website@clarytas.com';
 
 header('Content-Type: application/json; charset=utf-8');
