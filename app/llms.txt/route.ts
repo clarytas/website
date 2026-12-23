@@ -25,11 +25,11 @@ Key facts:
 - Regulatory Map: AML legislation for 200+ jurisdictions with the current FATF black and gray lists and the EU list of high-risk third countries, plus each country's FIU, supervisors, UBO register access and sanctions authority.
 - Platform modules: AI screening, Claire AI research assistant, ongoing monitoring with alerts, bulk screening of companies from a spreadsheet, case management with notes and tasks, Regulatory Map, reports in PDF and Word with citations.
 - Service levels: AI Screening (level L1, automated, results in minutes), Analyst Review (level L2, findings confirmed by a certified analyst), Full Investigation (level L3, led by a senior investigator, with manual registry, court and source-language research).
-- Integrations: Clarytas MCP connects MCP-compatible AI assistants and the client's own software (onboarding, AML, procurement); bulk upload of company lists in the web app.
+- Integrations: Clarytas MCP connects MCP-compatible AI assistants and the client's own software (onboarding, AML, procurement), on paid plans, once Clarytas enables API access for the account; bulk upload of company lists in the web app.
 - Agentic AI: Claire chooses the relevant checks, searches the sources, summarizes the findings with their sources and drafts the report. The client's analyst decides which results are about the subject and what they mean.
 - Global research: collaborators cover more than 50 languages and research in the source language, across different alphabets.
 - Regulations it helps clients meet: EU AML Regulation (EU) 2024/1624 (AMLR) and the EU AML directives, FATF Recommendations, UK Money Laundering Regulations 2017, US Bank Secrecy Act and FinCEN Customer Due Diligence rule, EU MiCA (EU) 2023/1114 and the Transfer of Funds Regulation (EU) 2023/1113, UK Bribery Act 2010, US FCPA, UK failure to prevent fraud offense (ECCTA 2023), EU Corporate Sustainability Due Diligence Directive, Germany's Supply Chain Act, and EU, UK, US and UN sanctions regimes.
-- Pricing: searches are free with an active subscription. Reports, OSINT lookups and scheduled monitoring checks use credits. Individual, team and enterprise plans.
+- Pricing: searches are free. Reports, OSINT lookups and scheduled monitoring checks use credits. Individual, team and enterprise plans.
 - Contact: office@clarytas.com`;
 
 const AREAS: [string, string, string][] = [

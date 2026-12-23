@@ -47,7 +47,8 @@ export default function Agentic() {
             <h3>Use your own assistant</h3>
             <p>
               Connect an MCP-compatible assistant and it can run Clarytas searches and draft reports from the results you
-              select.
+              select. Available on paid plans, once Clarytas enables API access
+              for your account.
             </p>
             <Link href={DEVELOPERS_LIVE ? "/developers/integration-guide/" : "/integrations/"}>See how it connects →</Link>
           </article>

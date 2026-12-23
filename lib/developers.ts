@@ -6,7 +6,7 @@ import type { Info } from "./info";
 export const DEVELOPERS_LIVE = process.env.NEXT_PUBLIC_DEVELOPERS === "1";
 
 const cta = { label: "Request access", href: "/contact/?topic=access" };
-const close = { title: "Ready to", bold: "connect?", text: "Tell us what you want to connect and we will set up your access." };
+const close = { title: "Ready to", bold: "connect?", text: "Tell us what you want to connect and we will reply about access." };
 
 const SEARCH = `curl https://api.clarytas.com/mcp \\
   -H "Authorization: Bearer $CLARYTAS_API_KEY" \\
@@ -54,7 +54,8 @@ const RESPONSE = `{
           "sources": ["https://sanctions.example/entry/123"],
           "snippet": "Fictional entry for documentation.",
           "preview": {
-            "name": "Example Trading Ltd",
+            "caption": "Example Trading Ltd",
+            "type": "Sanction",
             "country": "Exampleland",
             "programme": "EXAMPLE-01"
           }
@@ -144,23 +145,24 @@ export const DEV_PAGES: Info[] = [
         rows: [
           ["`isError`", "`true` when the arguments were rejected before the tool ran"],
           ["`selection_bucket`", "The result group. Send it back when you select a result for a report"],
-          ["`total_found`, `returned_count`", "Results found, and results included in this response"],
+          ["`total_found`, `returned_count`", "Results found, including linked records, and results included in this response"],
           ["`items[].result_id`", "The result's id. Send it back when you select it for a report"],
-          ["`items[].title`, `subtitle`", "Name on the record, and a short qualifier"],
-          ["`items[].score`", "Name similarity from 0 to 100"],
-          ["`items[].type`", "Kind of record, such as Sanction, PEP or Watchlist"],
+          ["`items[].title`, `subtitle`", "Name on the record, and a short qualifier. In a sanctions search it can be a linked person or company"],
+          ["`items[].score`", "Name similarity from 0 to 100. See below"],
+          ["`items[].type`", "Kind of record, such as Sanction, PEP or Watchlist. On a linked record it describes the matched entry, not the linked name"],
           ["`items[].start_date`, `end_date`", "Dates on the record, when the source gives them"],
           ["`items[].status`", "Status on the record, when the source gives one"],
           ["`items[].sources`", "Links to the source"],
           ["`items[].snippet`", "Short extract"],
-          ["`items[].preview`", "Source-specific details. Fields differ between tools"],
+          ["`items[].preview`", "Source-specific details. Fields differ between tools. In a sanctions search, `caption` is the matched entry and `type` shows the link, such as `Ownership` or `Family`"],
           ["`last_refresh`", "When cached results were last refreshed, if known"],
         ],
       },
       {
         type: "text",
         items: [
-          { title: "What the score means", text: "`score` measures how closely the name on the record matches the name you searched. It is not a risk score, and it is not the probability that both are the same person or company. Check date of birth, country and other identifiers before you treat a result as a match. Some tools use their own scale or return no score, so do not compare scores between tools." },
+          { title: "What the score means", text: "`score` measures how closely the name on the matched entry matches the name you searched. 100 is the same name. It is not a risk score, and it is not the probability that both are the same person or company. Check date of birth, country and other identifiers before you treat a result as a match. Some tools use their own scale or return no score, so do not compare scores between tools." },
+          { title: "Linked records in sanctions results", text: "One matched entry can return several results: its sanctions listings and the people and companies linked to it. They all carry the score of the matched entry, named in `preview.caption`. A linked company can show a score of 100 under a different name, and being linked does not mean that it is sanctioned itself. If `total_found` is higher than `returned_count`, the response does not hold every result." },
           { title: "What an empty list means", text: "An empty result list does not prove that a subject is clear. A source may have been unavailable, so repeat important checks." },
         ],
       },
@@ -179,6 +181,7 @@ export const DEV_PAGES: Info[] = [
           ["`invalid_input`", "A value in the request is not valid", "No, fix the request"],
           ["`unauthorized`", "The key is missing, not valid or revoked", "No"],
           ["`subscription_inactive`", "The subscription is not active", "No"],
+          ["`api_access_disabled`", "API access is not enabled for the account, or the account is on a trial", "No, contact Clarytas"],
           ["`plan_restricted`", "The plan does not include this action", "No"],
           ["`quota_exceeded`", "No credits left", "No, add credits first"],
           ["`stale_selection`", "A selected result is no longer available", "No, search again first"],
@@ -198,23 +201,23 @@ export const DEV_PAGES: Info[] = [
     path: "/developers/api-access",
     menu: "API access",
     title: "API Access: Keys, Credits and Security | Clarytas",
-    description: "How to get access to Clarytas MCP: create an API key in the web app, keep it safe, replace or revoke it, and see what uses credits.",
+    description: "How to get access to Clarytas MCP on a paid plan: create an API key in the web app, keep it safe, replace or revoke it, and see what uses credits.",
     eyebrow: "Developers",
     h1: "Get your API key.",
-    lead: "You need a Clarytas account with an active subscription. Contact us and we will set up your access. You then create your own keys in the Clarytas web app.",
+    lead: "You need a Clarytas account on a paid plan, and we enable API access for each user. Contact us to have it enabled, then create your own keys in the Clarytas web app. Trial accounts do not include API access.",
     cta,
     cta2: { label: "Read the documentation", href: "/developers/" },
     close,
     panel: {
       title: "What uses credits",
       rows: [
-        ["Searches", "Free"],
+        ["API searches", "Free on a paid plan"],
         ["OSINT lookup", "1 credit"],
         ["Scheduled monitoring check", "1 credit"],
         ["Report", "Depends on your plan"],
       ],
       tone: ["ok", "info", "info", "info"],
-      note: "With an active subscription. If a report or an MCP call fails, the credits are returned.",
+      note: "If a report or an MCP call fails, the credits are returned.",
     },
     sections: [
       {
@@ -261,7 +264,7 @@ export const DEV_PAGES: Info[] = [
         title: "Connect an assistant",
         intro: "For assistants that support OAuth.",
         steps: [
-          { icon: "doc", title: "Create a key", text: "In the web app, open API access, create a key and copy it." },
+          { icon: "doc", title: "Create a key", text: "Once API access is enabled for you, open it in the web app, create a key and copy it." },
           { icon: "gear", title: "Add a connector", text: "In your assistant, add a custom MCP server with the endpoint above." },
           { icon: "check", title: "Approve it", text: "On the Clarytas page that opens, enter your key and approve the connection." },
           { icon: "search", title: "Test it", text: "Ask the assistant to run clarytas_capabilities." },
@@ -271,7 +274,7 @@ export const DEV_PAGES: Info[] = [
         type: "steps",
         title: "Connect your own software",
         steps: [
-          { icon: "doc", title: "Create a separate key", text: "One for each system, in API access." },
+          { icon: "doc", title: "Create a separate key", text: "One for each system, once API access is enabled for you." },
           { icon: "link", title: "Use an MCP client library", text: "Any library with Streamable HTTP. Send the key as a bearer token." },
           { icon: "search", title: "Search", text: "Show the results to the person who makes the decision." },
           { icon: "check", title: "Report", text: "Send back the results they selected to get a sourced report." },
@@ -281,7 +284,7 @@ export const DEV_PAGES: Info[] = [
         type: "lists",
         items: [
           { title: "Before you go live", points: ["The key is stored on your server", "Your code checks for errors even when the response is HTTP 200", "Only the errors marked for retry are retried", "The timeout for reports is several minutes", "Your team can see the source behind each result"] },
-          { title: "When you read results", points: ["A high score means a similar name, not a confirmed match", "A person checks identifiers before a result is treated as a match", "An empty list does not prove that a subject is clear", "Important checks are repeated if a source did not answer"] },
+          { title: "When you read results", points: ["A high score means a similar name, not a confirmed match", "A linked person or company is not necessarily sanctioned", "A person checks identifiers before a result is treated as a match", "An empty list does not prove that a subject is clear", "Important checks are repeated if a source did not answer"] },
           { title: "Done in the web app", points: ["Bulk screening of company lists", "Ongoing monitoring", "PDF and Word reports", "Disconnecting an assistant, under Connected assistants"] },
         ],
       },

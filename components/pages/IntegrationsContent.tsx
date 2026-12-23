@@ -115,7 +115,7 @@ export default function IntegrationsContent() {
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Connect Clarytas to any MCP-compatible AI assistant, so your team can run screenings and read results
-                from the tools they already use.
+                from the tools they already use. Available on paid plans, once Clarytas enables API access for your account.
               </p>
             </div>
             <div

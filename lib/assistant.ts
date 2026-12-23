@@ -24,7 +24,7 @@ export const QA: QAItem[] = [
   },
   {
     q: "How much does it cost?",
-    a: "Searches are free with an active subscription. Reports, OSINT lookups and scheduled monitoring checks use credits. Analyst reviews and full investigations are scoped separately, and the team can quote for your volume.",
+    a: "Searches are free. Reports, OSINT lookups and scheduled monitoring checks use credits. Analyst reviews and full investigations are scoped separately, and the team can quote for your volume.",
     link: "See plans and pricing",
     href: "/pricing/",
     keys: ["price", "pricing", "cost", "how much", "fee", "credit", "subscription", "plans", "expensive", "quote", "pay"],
@@ -52,7 +52,7 @@ export const QA: QAItem[] = [
   },
   {
     q: "Is there a free trial?",
-    a: "You can agree an evaluation or a paid pilot with us, using real subjects and clear success criteria. With an active subscription, searches are free. Reports, OSINT lookups and scheduled monitoring checks use credits.",
+    a: "You can agree an evaluation or a paid pilot with us, using real subjects and clear success criteria. Searches are free. Reports, OSINT lookups and scheduled monitoring checks use credits.",
     link: "Discuss an evaluation",
     href: "/contact/?topic=demo",
     keys: ["trial", "pilot", "free", "test it", "try it", "try clarytas", "evaluate", "evaluation"],
@@ -80,7 +80,7 @@ export const QA: QAItem[] = [
   },
   {
     q: "Can I connect Clarytas to our systems?",
-    a: "Yes. Clarytas MCP connects the platform to MCP-compatible AI assistants and to your own software. You can also upload a list of companies and screen it in bulk.",
+    a: "Yes. Clarytas MCP connects the platform to MCP-compatible AI assistants and to your own software. It is available on paid plans, once we enable API access for your account. You can also upload a list of companies and screen it in bulk.",
     link: "See integrations",
     href: "/integrations/",
     keys: ["mcp", "integrat", "api", "connect", "chatgpt", "claude", "own ai", "bulk", "upload", "batch", "crm"],
