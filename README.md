@@ -30,6 +30,8 @@ Formularul de contact merge doar pe server (are nevoie de PHP); local afișează
 | Toolkit-ul (pagina și PDF-ul) | `components/Toolkit.tsx`; PDF-ul se reface cu `npm run build && node scripts/pdf.mjs && npm run build` |
 | Subiectele din formular și linkurile de tip `/contact/?topic=pricing` | `components/ContactForm.tsx` (`TOPICS`) |
 | Paginile Platform, Solutions, FAQ, Pricing, Security și meniul | `lib/info.ts` |
+| Secțiunea Agentic AI de pe homepage | `components/Agentic.tsx` |
+| Paginile Developers și meniul lor | `lib/developers.ts` |
 | Cardurile de pe homepage | `components/Modules.tsx` |
 | Redirect-uri de pe site-ul vechi | `public/.htaccess` |
 | Fișierul pentru asistenți AI | `app/llms.txt/route.ts` (generat la build) |
@@ -56,7 +58,16 @@ Glosarul (`/glossary/...`) funcționează la fel, din `content/glossary/`.
 2. Se urcă **conținutul** lui `out/` (inclusiv fișierele ascunse `.htaccess`) în `public_html` al domeniului, prin File Manager din DirectAdmin sau FTP.
 3. Întâi pe `staging.clarytas.com`, verificat, apoi pe `clarytas.com` (doar cu aprobare).
 
-Atenție: pe `clarytas.com` rulează încă WordPress. Înainte de mutare se face backup, iar WordPress se mută într-un folder separat, nu se șterge.
+Vechiul WordPress este în `wordpress-vechi`, în afara lui `public_html`. Nu se repune live.
+
+### Paginile Developers
+
+Paginile `/developers/` apar pe site (meniu, footer, sitemap, llms.txt) doar dacă build-ul le cere:
+
+```bash
+NEXT_PUBLIC_DEVELOPERS=1 npm run build   # cu Developers
+npm run build                            # fără Developers
+```
 
 ## Verificare rapidă după publicare
 

@@ -388,7 +388,7 @@ export default function PlatformContent() {
               Five steps, one subject file
             </h2>
           </div>
-          <Workflow label="Five steps, one subject file" steps={[{"icon": "search", "title": "Search", "text": "Enter a company or person"}, {"icon": "link", "title": "Cross-check", "text": "AI queries several sources in parallel"}, {"icon": "check", "title": "Verify", "text": "A certified analyst can confirm findings"}, {"icon": "doc", "title": "Report", "text": "Sourced report, ready to file"}, {"icon": "bell", "title": "Monitor", "text": "Alerts when anything changes"}]} />
+          <Workflow label="Five steps, one subject file" steps={[{"icon": "search", "title": "Search", "text": "Enter a company or person"}, {"icon": "link", "title": "Cross-check", "text": "AI queries several sources"}, {"icon": "check", "title": "Verify", "text": "A certified analyst can confirm findings"}, {"icon": "doc", "title": "Report", "text": "Sourced report, ready to file"}, {"icon": "bell", "title": "Monitor", "text": "Alerts when anything changes"}]} />
         </div>
       </section>
       <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
@@ -466,7 +466,7 @@ export default function PlatformContent() {
                 Bulk Screening
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Upload a list and screen a whole portfolio or supplier base at once, ranked by risk.
+                Upload a list of companies and screen a whole portfolio or supplier base in one batch, ranked by risk.
               </p>
             </div>
             <div
@@ -485,7 +485,7 @@ export default function PlatformContent() {
                 Case Management
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Assign checks, review and record decisions, with a full audit trail.
+                Assign checks, review and record decisions, with notes and tasks.
               </p>
             </div>
             <div

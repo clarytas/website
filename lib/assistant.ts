@@ -24,7 +24,7 @@ export const QA: QAItem[] = [
   },
   {
     q: "How much does it cost?",
-    a: "Searching and reviewing results costs nothing. Credits are used when you generate a report. Analyst reviews and full investigations are scoped separately, and the team can quote for your volume.",
+    a: "Searches are free. Reports, OSINT lookups and scheduled monitoring checks use credits. Analyst reviews and full investigations are scoped separately, and the team can quote for your volume.",
     link: "See plans and pricing",
     href: "/pricing/",
     keys: ["price", "pricing", "cost", "how much", "fee", "credit", "subscription", "plans", "expensive", "quote", "pay"],
@@ -52,14 +52,14 @@ export const QA: QAItem[] = [
   },
   {
     q: "Is there a free trial?",
-    a: "You can agree an evaluation or a paid pilot with us, using real subjects and clear success criteria. Searching and reviewing results costs nothing; credits are used when you generate a report.",
+    a: "You can agree an evaluation or a paid pilot with us, using real subjects and clear success criteria. Searches are free. Reports, OSINT lookups and scheduled monitoring checks use credits.",
     link: "Discuss an evaluation",
     href: "/contact/?topic=demo",
     keys: ["trial", "pilot", "free", "test it", "try it", "try clarytas", "evaluate", "evaluation"],
   },
   {
     q: "How is my data protected?",
-    a: "Data is encrypted in transit and at rest, with role-based access and single sign-on support. Hosting details, data processing terms and retention options are in the security documentation, which you can request.",
+    a: "Data is encrypted in transit, with role-based access. Hosting details, data processing terms and retention options are in the security documentation, which you can request.",
     link: "Request security documentation",
     href: "/platform/security/",
     keys: ["security", "secure", "data safe", "my data", "our data", "data protect", "protected", "privacy", "gdpr", "encrypt", "hosting", "hosted", "stored", "sso", "retention", "confidential"],
@@ -80,7 +80,7 @@ export const QA: QAItem[] = [
   },
   {
     q: "Can I connect Clarytas to our systems?",
-    a: "Yes. There is an API for onboarding, AML and procurement systems, and Clarytas MCP connects the platform to MCP-compatible AI assistants. You can also upload a list and screen it in bulk.",
+    a: "Yes. Clarytas MCP connects the platform to MCP-compatible AI assistants and to your own software. It is available on paid plans, once we enable API access for your account. You can also upload a list of companies and screen it in bulk.",
     link: "See integrations",
     href: "/integrations/",
     keys: ["mcp", "integrat", "api", "connect", "chatgpt", "claude", "own ai", "bulk", "upload", "batch", "crm"],
@@ -125,7 +125,7 @@ export const QA: QAItem[] = [
     a: "Claire is the AI inside the Clarytas platform. It plans the research, reads the sources and drafts the report. People confirm identity, judge what matters and sign off.",
     link: "See how it works",
     href: "/platform/how-it-works/",
-    keys: ["claire", "replace analyst", "hallucinat", "accurate", "accuracy", "which ai"],
+    keys: ["claire", "replace analyst", "hallucinat", "accurate", "accuracy", "which ai", "agentic", "ai agent", "autonomous"],
   },
   {
     q: "Do you offer training?",

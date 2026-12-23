@@ -525,7 +525,7 @@ export default function IndLegalContent() {
                 Case Management
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Assign checks, record decisions and keep a full audit trail per client and matter.
+                Assign checks and record decisions, with notes and tasks for each client and matter.
               </p>
             </div>
             <div

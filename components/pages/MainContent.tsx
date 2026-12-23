@@ -2,6 +2,7 @@
 import { useHomeAnimations } from "@/lib/home/useHomeAnimations";
 import LogoMarquee from "@/components/LogoMarquee";
 import Grow from "@/components/Grow";
+import Agentic from "@/components/Agentic";
 import Pillars from "@/components/Pillars";
 import Modules, { HomeResources } from "@/components/Modules";
 /* Generated from the approved mockup (Main.html); edit freely. */
@@ -583,7 +584,7 @@ export default function MainContent() {
                                   boxShadow: "0 0 6px #22B8D6",
                                 }}
                               ></span>
-                              <b>Working autonomously</b> · 6 checks in parallel
+                              <b>Running the checks you asked for</b>
                             </span>
                             <span
                               style={{
@@ -1463,6 +1464,7 @@ export default function MainContent() {
       </section>
       <LogoMarquee />
       <Modules />
+      <Agentic />
       <Pillars />
       <section id="regwatch" style={{ position: "relative", borderTop: "1px solid rgba(27,58,107,.08)" }}>
         <div

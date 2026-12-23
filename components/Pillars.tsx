@@ -1,32 +1,12 @@
 import Workflow from "@/components/Workflow";
 
-// Homepage: how a check works, step by step, and the AI behind it.
-const SOURCES = ["Sanctions", "PEP", "Courts", "Registries", "Media", "Owners", "Regulators"];
+// Homepage: how a check works, step by step. The AI behind it is presented in components/Agentic.tsx.
 
 export default function Pillars() {
   return (
-    <section className="pillars" aria-labelledby="pl-h">
+    <section className="pillars pl-steps" aria-labelledby="pl-h">
       <div className="wrap">
         <h2 id="pl-h" className="pl-h">How a Clarytas check works.</h2>
-        <div className="pl-card pl-ai pl-row">
-          <div className="pl-viz" aria-hidden="true">
-            <div className="pl-core">
-              <img src="/brand/clarytas-mark.png" alt="" />
-              <span>Claire</span>
-            </div>
-            {SOURCES.map((s, i) => (
-              <span key={s} className="pl-src" style={{ ["--a" as string]: `${(360 / SOURCES.length) * i}deg`, ["--d" as string]: `${i * 0.35}s` }}>
-                <i className="pl-ray" />
-                <b>{s}</b>
-              </span>
-            ))}
-          </div>
-          <div className="pl-txt">
-            <h3>Claire does the groundwork</h3>
-            <p>Claire, the Clarytas AI, plans the research, reads records and media, and separates confirmed findings from name-only matches. People decide what matters.</p>
-            <a href="/platform/how-it-works/">How Claire works →</a>
-          </div>
-        </div>
         <Workflow
           label="How a Clarytas check works"
           steps={[

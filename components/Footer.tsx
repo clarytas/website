@@ -7,7 +7,7 @@ export default function Footer() {
   const cols = MENU.filter((m) => m.groups);
   return (
     <footer className="ft">
-      <div className="wrap ft-in">
+      <div className="wrap ft-in" style={{ ["--ft" as string]: cols.length + 1 }}>
         <div className="ft-brand">
           <img src="/brand/clarytas-logo-dark.png" alt="Clarytas" width={198} height={44} />
           <span>{SITE.tagline}</span>

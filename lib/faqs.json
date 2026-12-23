@@ -46,7 +46,7 @@
   },
   {
    "q": "How do we document the checks for our regulator?",
-   "a": "Every report lists the sources queried, the findings and the analyst’s conclusion. Case Management keeps the decision and its audit trail with the client file."
+   "a": "Every report lists the sources queried, the findings and the analyst’s conclusion. Case Management keeps the decision, notes and tasks with the client file."
   },
   {
    "q": "Can Clarytas support litigation and disputes?",
@@ -60,7 +60,7 @@
   },
   {
    "q": "Can Clarytas screen our whole supplier list?",
-   "a": "Yes. Bulk Screening takes a list of companies and people, screens them in one batch and ranks the results by risk."
+   "a": "Yes. Bulk Screening takes a list of companies, screens them in one batch and ranks the results by risk."
   },
   {
    "q": "How does Clarytas find sanctions risk through ownership?",
@@ -104,7 +104,7 @@
   },
   {
    "q": "Can Clarytas handle high volumes?",
-   "a": "Bulk Screening processes large lists in one batch, and results are ranked so analysts start with the highest risk."
+   "a": "Bulk Screening processes large lists of companies in one batch, and results are ranked so analysts start with the highest risk."
   }
  ],
  "/industries/crypto": [

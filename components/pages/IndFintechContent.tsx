@@ -43,8 +43,8 @@ export default function IndFintechContent() {
               }}
             >
               Clarytas helps fintechs, payment institutions and EMIs onboard customers and merchants quickly without
-              taking on hidden risk. Verify companies and beneficial owners, screen for sanctions and PEPs, and monitor
-              the merchant book continuously through the platform or by API and MCP.
+              taking on hidden risk. Verify companies and beneficial owners, screen for sanctions and PEPs, and keep
+              the merchant book under monitoring. Work in the platform, or connect your own systems through MCP.
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
               <a
