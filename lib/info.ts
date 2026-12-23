@@ -195,7 +195,7 @@ export const INFO: Info[] = [
       {
         type: "lists",
         items: [
-          { title: "Access and encryption", points: ["Single sign-on support", "Encryption in transit and at rest", "Role-based access controls"] },
+          { title: "Access and encryption", points: ["Encryption in transit", "Role-based access controls"] },
           { title: "What you can request", points: ["Current hosting region", "Data processing terms", "Retention and deletion options", "How Clarytas uses AI service providers", "Incident response and business continuity arrangements"] },
         ],
       },
@@ -205,11 +205,11 @@ export const INFO: Info[] = [
   {
     path: "/pricing",
     menu: "Plans & pricing",
-    title: "Plans & Pricing: Search Freely, Pay per Report | Clarytas",
-    description: "Clarytas uses a credit model: searching and reviewing results costs nothing, credits are used when a report is generated. Individual, team and enterprise plans.",
+    title: "Plans & Pricing: Free Searches, Clear Credits | Clarytas",
+    description: "Searches are free with an active subscription. Reports, OSINT lookups and scheduled monitoring checks use credits. Individual, team and enterprise plans.",
     eyebrow: "Plans & pricing",
-    h1: "Search freely. Pay when you generate a report.",
-    lead: "Clarytas uses a credit model. Searching and reviewing results costs nothing; credits are used only when you generate a report. Analyst reviews and investigations are scoped separately.",
+    h1: "Search freely. Use credits when you need more.",
+    lead: "Searches are free with an active subscription. Reports, OSINT lookups and scheduled monitoring checks use credits. Analyst reviews and investigations are scoped separately.",
     cta: { label: "Request pricing", href: ask("pricing") },
     cta2: { label: "Compare service levels", href: "/service-levels/" },
     panel: {
@@ -218,8 +218,10 @@ export const INFO: Info[] = [
         ["Search a subject", "No credits"],
         ["Review results", "No credits"],
         ["Generate a report", "Credits used"],
+        ["Run an OSINT lookup", "Credits used"],
+        ["Scheduled monitoring check", "Credits used"],
       ],
-      tone: ["ok", "ok", "info"],
+      tone: ["ok", "ok", "info", "info", "info"],
     },
     sections: [
       {
@@ -639,7 +641,7 @@ export const INFO: Info[] = [
         type: "faq",
         title: "Common questions",
         items: [
-          { q: "Can Clarytas screen our whole supplier list?", a: "Yes. Upload the list or send it through the API, and every supplier is screened in one batch." },
+          { q: "Can Clarytas screen our whole supplier list?", a: "Yes. Upload the list, and every company on it is screened in one batch." },
           { q: "Do you check suppliers beyond the first tier?", a: "Yes, for the companies you can name. They go through the same checks." },
           { q: "Does this replace a supplier audit?", a: "No. It shows you where an audit is worth the effort." },
         ],
@@ -721,7 +723,7 @@ export const INFO: Info[] = [
           { q: "What sources are available?", a: "Corporate records, sanctions and PEP datasets, US federal litigation, beneficial ownership registers where access is permitted, and multilingual open-source research." },
           { q: "Which languages does Clarytas search?", a: "Open-source research covers local-language media and common transliterations of names. For analyst-led work, our collaborators cover more than 50 languages." },
           { q: "Is every jurisdiction covered equally?", a: "No. Source access, languages and record depth vary by country. Every report records what was searched, and we can scope analyst-led research where automated sources stop." },
-          { q: "How is pricing structured?", a: "Searching and reviewing results is free; credits are used when you generate a report. Ask the team to confirm current terms and volume options." },
+          { q: "How is pricing structured?", a: "Searches are free with an active subscription. Reports, OSINT lookups and scheduled monitoring checks use credits. Ask the team to confirm current terms and volume options." },
           { q: "Can we evaluate Clarytas first?", a: "Yes. We agree a defined evaluation or paid pilot with real subjects, a manual baseline and clear success criteria." },
           { q: "Do you cover supply chain due diligence?", a: "Yes. You can upload a supplier list, screen it in one batch, investigate the higher-risk ones and keep the rest under monitoring. See Supply chain due diligence under Solutions." },
           { q: "Can I use my own report template?", a: "Yes. Consultancies and in-house teams can use their own structure, headings and risk scale. We configure templates during onboarding." },
@@ -739,7 +741,7 @@ export const INFO: Info[] = [
     path: "/resources/case-scenarios",
     menu: "Typical engagements",
     title: "Due Diligence Examples: How Teams Can Use Clarytas",
-    description: "Seven illustrative due diligence examples, from API onboarding and bank AML screening to founder and supplier checks, with what Claire does and what people decide.",
+    description: "Seven illustrative due diligence examples, from client onboarding and bank AML screening to founder and supplier checks, with what Claire does and what people decide.",
     eyebrow: "Typical engagements",
     h1: "How teams can use Clarytas.",
     lead: "Seven illustrative examples, showing where Claire does the groundwork and where people make the call.",
@@ -751,9 +753,9 @@ export const INFO: Info[] = [
         title: "Typical engagements",
         note: "These examples are illustrative. They show typical uses of the platform, not results from specific clients.",
         items: [
-          { tag: "API integration · Real estate", title: "Client onboarding for a real estate business", challenge: "A real estate company has to check buyers and sellers before each transaction, without slowing deals down.", help: "The onboarding system calls the Clarytas API. Each new client is screened for sanctions, PEP status and adverse media, and borderline cases can go to an analyst.", outcome: "Checks that run at onboarding, with a sourced record on file." },
-          { tag: "API integration · Banking", title: "AML screening inside a bank's own systems", challenge: "A bank wants AML screening and re-screening to run inside its existing tools, not in a separate portal.", help: "The bank's systems call the Clarytas API for new customers and periodic reviews. Results come back as structured data with risk flags and source links, ready for the compliance team.", outcome: "AML checks inside the normal workflow, with an audit trail." },
-          { tag: "API integration · Corporate", title: "Vendor analysis at scale", challenge: "A corporation needs to assess hundreds of suppliers and keep the assessment current.", help: "The procurement platform sends each vendor to the Clarytas API, and approved vendors can stay under monitoring for changes.", outcome: "A risk view for each vendor, without leaving the procurement platform." },
+          { tag: "Integration · Real estate", title: "Client onboarding for a real estate business", challenge: "A real estate company has to check buyers and sellers before each transaction, without slowing deals down.", help: "The onboarding system connects to Clarytas through MCP. Each new client is screened for sanctions, PEP status and adverse media, and borderline cases can go to an analyst.", outcome: "Checks that run at onboarding, with a sourced record on file." },
+          { tag: "Integration · Banking", title: "AML screening inside a bank's own systems", challenge: "A bank wants AML screening and re-screening to run inside its existing tools, not in a separate portal.", help: "The bank's systems connect to Clarytas through MCP for new customers and periodic reviews. Results come back as structured data with source links, ready for the compliance team.", outcome: "AML checks inside the normal workflow, with the sources behind each result." },
+          { tag: "Integration · Corporate", title: "Vendor analysis at scale", challenge: "A corporation needs to assess hundreds of suppliers and keep the assessment current.", help: "The procurement platform checks each vendor through Clarytas MCP, and approved vendors can be kept under monitoring in the Clarytas web app.", outcome: "Sourced results for each vendor, inside the procurement platform." },
           { tag: "Private equity & VC", title: "Founder diligence before a term sheet", challenge: "A fund needs a view on a founder with prior companies in two countries, within days.", help: "Claire maps past directorships and media coverage. If a dissolved company with related litigation appears, an analyst can confirm the match against registry identifiers.", outcome: "Questions to raise with the founder before signing, with the source records in hand." },
           { tag: "Corporate compliance", title: "Onboarding a supplier in a new market", challenge: "A compliance team has to assess a new distributor whose coverage is almost entirely in local languages.", help: "Claire searches local-language media and transliterated name variants. Ownership records held offline can go to analyst-led retrieval.", outcome: "A documented ownership picture, with any research limitation stated in writing." },
           { tag: "Law firms", title: "Client acceptance with a PEP hit", challenge: "Screening returns a potential PEP match for a prospective client's director.", help: "Claire compares dates of birth and career history, to show whether the match is the same person or only the same name.", outcome: "A documented basis for clearing or escalating the match." },
@@ -882,7 +884,7 @@ export const MENU: { label: string; href: string; groups?: { href: string; label
       { href: "/platform/reports", label: "Reports", note: "What a report contains" },
       { href: "/integrations", label: "Integrations & MCP", note: "Use Clarytas from your tools" },
       { href: "/platform/security", label: "Security", note: "Procurement and vendor review" },
-      { href: "/pricing", label: "Plans & pricing", note: "Search freely, pay per report" },
+      { href: "/pricing", label: "Plans & pricing", note: "Free searches, clear credits" },
     ],
   },
   {

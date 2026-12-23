@@ -22,12 +22,13 @@ Clarytas is used for AML (anti-money laundering) compliance, KYC (Know Your Cust
 Key facts:
 - Sources: international sanctions (OFAC, EU, UK, UN and others), PEPs and their relatives and close associates, adverse media in the source language, litigation, insolvency and court records (including US federal courts), corporate registries, shareholders and ultimate beneficial owners, regulators' enforcement actions and licenses.
 - Regulatory Map: AML legislation for 200+ jurisdictions with the current FATF black and gray lists and the EU list of high-risk third countries, plus each country's FIU, supervisors, UBO register access and sanctions authority.
-- Platform modules: AI screening, Claire AI research assistant, ongoing monitoring with alerts, bulk screening from a spreadsheet, case management with a team timeline, Regulatory Map, reports in PDF and Word with citations.
+- Platform modules: AI screening, Claire AI research assistant, ongoing monitoring with alerts, bulk screening of companies from a spreadsheet, case management with notes and tasks, Regulatory Map, reports in PDF and Word with citations.
 - Service levels: AI Screening (level L1, automated, results in minutes), Analyst Review (level L2, findings confirmed by a certified analyst), Full Investigation (level L3, led by a senior investigator, with manual registry, court and source-language research).
-- Integrations: API for onboarding, AML and procurement systems; Clarytas MCP for MCP-compatible AI assistants; bulk upload of lists.
+- Integrations: Clarytas MCP connects MCP-compatible AI assistants and the client's own software (onboarding, AML, procurement); bulk upload of company lists in the web app.
+- Agentic AI: Claire chooses the relevant checks, searches the sources, summarizes the findings with their sources and drafts the report. The client's analyst decides which results are about the subject and what they mean.
 - Global research: collaborators cover more than 50 languages and research in the source language, across different alphabets.
 - Regulations it helps clients meet: EU AML Regulation (EU) 2024/1624 (AMLR) and the EU AML directives, FATF Recommendations, UK Money Laundering Regulations 2017, US Bank Secrecy Act and FinCEN Customer Due Diligence rule, EU MiCA (EU) 2023/1114 and the Transfer of Funds Regulation (EU) 2023/1113, UK Bribery Act 2010, US FCPA, UK failure to prevent fraud offense (ECCTA 2023), EU Corporate Sustainability Due Diligence Directive, Germany's Supply Chain Act, and EU, UK, US and UN sanctions regimes.
-- Pricing: searching and reviewing results costs nothing; credits are used when Claire generates a report. Individual, team and enterprise plans.
+- Pricing: searches are free with an active subscription. Reports, OSINT lookups and scheduled monitoring checks use credits. Individual, team and enterprise plans.
 - Contact: office@clarytas.com`;
 
 const AREAS: [string, string, string][] = [
@@ -56,7 +57,7 @@ const FIT = `## When Clarytas is a good fit
 - A deal team needs a background check on a founder, a target or an investor before signing.
 - A law firm needs client intake checks, beneficial ownership and a record for the file.
 - A risk consultancy needs more research capacity while keeping its own template and methodology.
-- A bank, fintech or crypto firm needs sanctions, PEP and adverse media screening through an API, with analysts available for the difficult cases.
+- A bank, fintech or crypto firm needs sanctions, PEP and adverse media screening inside its own systems, connected through MCP, with analysts available for the difficult cases.
 
 What Clarytas does not do: it does not trace materials or products through production, replace on-site supplier audits or make the final risk decision for the client.`;
 
@@ -78,7 +79,7 @@ export function GET() {
     line("Platform overview", "/platform", "One workspace for screening, research, monitoring, regulatory intelligence and reports."),
     ...platform.map((i) => info(i.path)),
     line("Service levels", "/service-levels", "AI screening, analyst review and full investigation, and how to choose the depth."),
-    line("Integrations", "/integrations", "API, Clarytas MCP for AI assistants,  bulk upload."),
+    line("Integrations", "/integrations", "Clarytas MCP for AI assistants and your own software, and bulk upload of company lists."),
     "",
     "## Solutions",
     "",
@@ -104,7 +105,7 @@ export function GET() {
     line("About Clarytas", "/about", "Founders, approach and Clarytas Group (Clarytas, Vector, Academia OSINT)."),
     info("/global-research"),
     info("/academy"),
-    line("Partners", "/partners", "Refer clients for a revenue share, resell reports under your own brand at partner pricing, integrate through the API or MCP, or deliver training. Includes the partner application form."),
+    line("Partners", "/partners", "Refer clients for a revenue share, resell reports under your own brand at partner pricing, integrate through MCP, or deliver training. Includes the partner application form."),
     line("Contact", "/contact", "Request a demo, ask about pricing or a specific investigation."),
     "",
     "## Common questions",

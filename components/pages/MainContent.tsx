@@ -583,7 +583,7 @@ export default function MainContent() {
                                   boxShadow: "0 0 6px #22B8D6",
                                 }}
                               ></span>
-                              <b>Working autonomously</b> · 6 checks in parallel
+                              <b>Running the checks you asked for</b>
                             </span>
                             <span
                               style={{

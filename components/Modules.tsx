@@ -8,8 +8,8 @@ const MODS = [
   { t: "Ownership and UBO", d: "Who controls the company, with the source behind each link.", h: "/solutions/ownership-intelligence/", p: "M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4" },
   { t: "Corporate investigations", d: "The company, its directors and its related entities.", h: "/solutions/corporate-investigations/", p: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-4.5-4.5" },
   { t: "Ongoing monitoring", d: "Alerts when lists, courts, directors or news change.", h: "/solutions/monitoring/", p: "M3 12h4l3-7 4 14 3-7h4" },
-  { t: "Bulk screening", d: "Upload a list and screen a whole portfolio at once.", h: "/integrations/", p: "M4 5h16v4H4zM4 11h16v4H4zM4 17h16v3H4z" },
-  { t: "Case management", d: "Assign, review and document decisions with an audit trail.", h: "/platform/", p: "M4 8h16v12H4zM9 8V5h6v3M4 13h16" },
+  { t: "Bulk screening", d: "Upload a list of companies and screen it in one batch.", h: "/integrations/", p: "M4 5h16v4H4zM4 11h16v4H4zM4 17h16v3H4z" },
+  { t: "Case management", d: "Assign, review and document decisions, with notes and tasks.", h: "/platform/", p: "M4 8h16v12H4zM9 8V5h6v3M4 13h16" },
 ];
 
 export default function Modules() {
@@ -45,7 +45,7 @@ export default function Modules() {
 
 const RES = [
   { t: "AI Due Diligence Toolkit", d: "Five annotated EDD prompts, a comparison of AI tool types, a 20-point verification checklist and a gap analysis framework.", a: "Get the free toolkit", h: "/resources/toolkit/" },
-  { t: "Typical engagements", d: "Seven illustrative examples, from API onboarding for a bank to checking a supplier in a new market.", a: "See the examples", h: "/resources/case-scenarios/" },
+  { t: "Typical engagements", d: "Seven illustrative examples, from AML screening inside a bank to checking a supplier in a new market.", a: "See the examples", h: "/resources/case-scenarios/" },
   { t: "Research methodology", d: "How we rank sources, confirm identity and decide what a finding means.", a: "Read the methodology", h: "/resources/methodology/" },
 ];
 

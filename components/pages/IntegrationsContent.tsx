@@ -130,10 +130,10 @@ export default function IntegrationsContent() {
               }}
             >
               <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
-                API
+                Your own software
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Connect onboarding, AML and procurement systems, so checks run where your team already works.
+                Connect your own software through MCP, so checks run where your team already works.
               </p>
             </div>
             <div
@@ -152,7 +152,7 @@ export default function IntegrationsContent() {
                 Bulk upload
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Upload spreadsheets of companies or people and screen them in one batch.
+                Upload a spreadsheet of companies and screen them in one batch.
               </p>
             </div>
             <div
@@ -168,10 +168,10 @@ export default function IntegrationsContent() {
               }}
             >
               <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
-                Your systems
+                Help with the setup
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Need Clarytas inside your onboarding or case tools? Talk to us about connecting it.
+                Tell us which onboarding or case tools you use, and we will help you connect them.
               </p>
             </div>
           </div>

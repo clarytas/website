@@ -527,7 +527,7 @@ export default function IndBanksContent() {
                 Bulk Screening
               </h3>
               <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
-                Upload a portfolio and rescreen it in one batch after a list update or a remediation project.
+                Upload a list of companies and rescreen it in one batch after a list update or a remediation project.
               </p>
             </div>
             <div
