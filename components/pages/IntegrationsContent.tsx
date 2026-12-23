@@ -1,4 +1,5 @@
 import Faq from "@/components/Faq";
+import { DEVELOPERS_LIVE } from "@/lib/developers";
 /* Generated from the approved mockup (Integrations.html); edit freely. */
 
 export default function IntegrationsContent() {
@@ -60,7 +61,7 @@ export default function IntegrationsContent() {
                 Request a demo
               </a>
               <a
-                href="/partners"
+                href={DEVELOPERS_LIVE ? "/developers/" : "/partners/"}
                 style={{
                   border: "1px solid rgba(27,58,107,.25)",
                   color: "#0B1736",
@@ -70,7 +71,7 @@ export default function IntegrationsContent() {
                   borderRadius: "999px",
                 }}
               >
-                Become a technology partner
+                {DEVELOPERS_LIVE ? "Read the documentation" : "Become a technology partner"}
               </a>
             </div>
           </div>

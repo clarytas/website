@@ -17,6 +17,7 @@ const TOPICS: [string, string][] = [
   ["supply-chain", "Supply chain and suppliers"],
   ["coverage", "Countries and data coverage"],
   ["security", "Security documentation"],
+  ["access", "API access and integration"],
   ["training", "Training"],
   ["other", "Something else"],
 ];

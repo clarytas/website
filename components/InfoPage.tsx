@@ -5,6 +5,7 @@ import OwnershipMap from "./OwnershipMap";
 import LevelFinder from "./LevelFinder";
 import Relationships from "./Relationships";
 import { breadcrumbs } from "@/lib/seo";
+import CodeBlock from "./CodeBlock";
 import { INFO, type Info, type Section } from "@/lib/info";
 
 // Layout shared by the Platform, Solutions, Resources and Company sub-pages. Text lives in lib/info.ts.
@@ -26,6 +27,22 @@ const name = (href: string) => {
 
 function Cta({ href, label, className }: { href: string; label: string; className: string }) {
   return href.endsWith(".pdf") ? <a href={href} className={className} download>{label}</a> : <Link href={href} className={className}>{label}</Link>;
+}
+
+// Text between `backticks` is shown as code.
+function rich(text: string) {
+  return text.split("`").map((t, i) => (i % 2 ? <code key={i} className="ic">{t}</code> : t));
+}
+
+// Long reference material stays closed until the reader opens it.
+function Fold({ folded, label, children }: { folded?: boolean; label: string; children: React.ReactNode }) {
+  if (!folded) return <>{children}</>;
+  return (
+    <details className="fold">
+      <summary>{label}<span className="pl" aria-hidden="true">+</span></summary>
+      {children}
+    </details>
+  );
 }
 
 function Block({ s }: { s: Section }) {
@@ -61,7 +78,7 @@ function Block({ s }: { s: Section }) {
             {s.items.map((l) => (
               <div key={l.title} className="ip-list">
                 <h3>{l.title}</h3>
-                <ul>{l.points.map((p) => <li key={p}>{p}</li>)}</ul>
+                <ul>{l.points.map((p) => <li key={p}>{rich(p)}</li>)}</ul>
               </div>
             ))}
           </div>
@@ -73,7 +90,7 @@ function Block({ s }: { s: Section }) {
           {s.items.map((t) => (
             <div key={t.title} className="ip-text">
               <h3>{t.title}</h3>
-              <p>{t.text}</p>
+              <p>{rich(t.text)}</p>
             </div>
           ))}
         </div>
@@ -92,16 +109,33 @@ function Block({ s }: { s: Section }) {
       return (
         <div className="ip-block">
           <h2 className="ip-h2">{s.title}</h2>
+          {s.intro && <p className="ip-intro">{rich(s.intro)}</p>}
+          <Fold folded={s.folded} label="Show all fields">
           <div className="ip-tablewrap">
             <table className="ip-table">
               <thead><tr>{s.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
               <tbody>
                 {s.rows.map((r) => (
-                  <tr key={r[0]}>{r.map((c, i) => (i === 0 ? <th key={i} scope="row">{c}</th> : <td key={i} data-l={s.head[i]}>{c}</td>))}</tr>
+                  <tr key={r[0]}>{r.map((c, i) => (i === 0 ? <th key={i} scope="row">{rich(c)}</th> : <td key={i} data-l={s.head[i]}>{rich(c)}</td>))}</tr>
                 ))}
               </tbody>
             </table>
           </div>
+          </Fold>
+          {s.note && <p className="ip-tnote">{rich(s.note)}</p>}
+        </div>
+      );
+    case "code":
+      return (
+        <div className="ip-block">
+          <h2 className="ip-h2">{s.title}</h2>
+          {s.intro && <p className="ip-intro">{rich(s.intro)}</p>}
+          {s.items.map((c) => (
+            <Fold key={c.label} folded={c.folded} label={`Show the ${c.label.toLowerCase()}`}>
+              <CodeBlock label={c.label} code={c.code} />
+              {c.note && <p className="ip-tnote">{rich(c.note)}</p>}
+            </Fold>
+          ))}
         </div>
       );
     case "faq":
@@ -151,7 +185,7 @@ function Block({ s }: { s: Section }) {
 export default function InfoPage({ page, children }: { page: Info; children?: React.ReactNode }) {
   const crumbs = [{ name: "Home", path: "/" }];
   const parts = page.path.split("/").filter(Boolean);
-  if (parts.length > 1) crumbs.push({ name: name("/" + parts[0]), path: "/" + parts[0] });
+  if (parts.length > 1) crumbs.push({ name: parts[0] === "developers" ? "Developers" : name("/" + parts[0]), path: "/" + parts[0] });
   crumbs.push({ name: page.menu, path: page.path });
   const ld: object[] = [breadcrumbs(crumbs)];
   if (page.path.startsWith("/solutions/") || page.path.startsWith("/platform/"))
@@ -182,7 +216,7 @@ export default function InfoPage({ page, children }: { page: Info; children?: Re
           <div className="ip-hero-text">
             <span className="eyebrow">{page.eyebrow}</span>
             <h1>{page.h1}</h1>
-            <p>{page.lead}</p>
+            <p>{rich(page.lead)}</p>
             <div className="ip-actions noprint">
               <Cta href={page.cta.href} className="btn-primary" label={page.cta.label} />
               {page.cta2 && <Cta href={page.cta2.href} className="btn-ghost" label={page.cta2.label} />}
@@ -194,7 +228,7 @@ export default function InfoPage({ page, children }: { page: Info; children?: Re
               {page.panel.rows.map(([a, b], i) => (
                 <div key={a} className="panel-row" role="row">
                   <strong role="cell">{a}</strong>
-                  <span role="cell" className={"tone-" + (page.panel?.tone?.[i] || "")}>{b}</span>
+                  <span role="cell" className={"tone-" + (page.panel?.tone?.[i] || "")}>{rich(b)}</span>
                 </div>
               ))}
               {page.panel.note && <div className="panel-foot">{page.panel.note}</div>}

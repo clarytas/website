@@ -1,5 +1,6 @@
 // Generated at build time from the site's own page data, so it never falls behind the pages.
 import { INFO, byPath } from "@/lib/info";
+import { DEVELOPERS_LIVE, DEV_PAGES } from "@/lib/developers";
 import { INDUSTRIES, SITE } from "@/lib/site";
 import { QA } from "@/lib/assistant";
 import { getPosts, getTerms } from "@/lib/content";
@@ -81,6 +82,7 @@ export function GET() {
     line("Service levels", "/service-levels", "AI screening, analyst review and full investigation, and how to choose the depth."),
     line("Integrations", "/integrations", "Clarytas MCP for AI assistants and your own software, and bulk upload of company lists."),
     "",
+    ...(DEVELOPERS_LIVE ? ["## Developers", "", ...DEV_PAGES.map((i) => info(i.path)), ""] : []),
     "## Solutions",
     "",
     line("All solutions", "/solutions", "Due diligence solutions and a service-level recommender."),

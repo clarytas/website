@@ -1,12 +1,14 @@
 // Content for the information pages (Platform, Solutions, Resources and Company sub-pages).
 // Each page is rendered by components/InfoPage.tsx. Edit the text here; the layout follows automatically.
+import { DEVELOPERS_LIVE, DEV_MENU, DEV_PAGES } from "./developers";
 
 export type Section =
   | { type: "cards"; title: string; intro?: string; items: { title: string; text: string; href?: string }[] }
   | { type: "lists"; title?: string; items: { title: string; points: string[] }[] }
   | { type: "text"; items: { title: string; text: string }[] }
   | { type: "steps"; title: string; intro?: string; steps: { icon: "search" | "link" | "check" | "doc" | "bell" | "user" | "gear" | "grow"; title: string; text: string }[] }
-  | { type: "table"; title: string; head: string[]; rows: string[][] }
+  | { type: "table"; title: string; intro?: string; note?: string; folded?: boolean; head: string[]; rows: string[][] }
+  | { type: "code"; title: string; intro?: string; items: { label: string; code: string; note?: string; folded?: boolean }[] }
   | { type: "faq"; title: string; items: { q: string; a: string }[] }
   | { type: "cases"; title: string; note?: string; items: { tag: string; title: string; challenge: string; help: string; outcome: string }[] }
   | { type: "widget"; name: "ownership" | "levels" | "relationships" };
@@ -869,6 +871,9 @@ export const INFO: Info[] = [
     ],
     related: ["/partners", "/resources/methodology", "/about"],
   },
+
+  // ---------------- Developers (lib/developers.ts) ----------------
+  ...(DEVELOPERS_LIVE ? DEV_PAGES : []),
 ];
 
 export const byPath = (p: string) => INFO.find((i) => i.path === p);
@@ -903,6 +908,7 @@ export const MENU: { label: string; href: string; groups?: { href: string; label
     ],
   },
   { label: "Industries", href: "/industries" },
+  ...(DEVELOPERS_LIVE ? [DEV_MENU] : []),
   {
     label: "Resources",
     href: "/resources",
