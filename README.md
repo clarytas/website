@@ -30,6 +30,8 @@ Formularul de contact merge doar pe server (are nevoie de PHP); local afișează
 | Toolkit-ul (pagina și PDF-ul) | `components/Toolkit.tsx`; PDF-ul se reface cu `npm run build && node scripts/pdf.mjs && npm run build` |
 | Subiectele din formular și linkurile de tip `/contact/?topic=pricing` | `components/ContactForm.tsx` (`TOPICS`) |
 | Paginile Platform, Solutions, FAQ, Pricing, Security și meniul | `lib/info.ts` |
+| Peisajul animat din hero (culori, formă, efect de mouse) | `lib/home/heroRelief.ts` |
+| Rutele și etichetele roșii din hero | `lib/home/heroRoutes.ts` (formula terenului e aceeași ca în `heroRelief.ts`; se schimbă în ambele) |
 | Secțiunea Agentic AI de pe homepage | `components/Agentic.tsx` |
 | Paginile Developers și meniul lor | `lib/developers.ts` |
 | Cardurile de pe homepage | `components/Modules.tsx` |
