@@ -106,7 +106,7 @@ export default function MainContent() {
           </div>
         </div>
         <div className="hero-land" aria-hidden="true">
-          <canvas ref={v.heroRef} className="hero-relief"></canvas>
+          <canvas ref={v.heroRef}></canvas>
           <canvas ref={v.heroRoutesRef}></canvas>
         </div>
         <div className="wrap" style={{ marginTop: "36px" }}>

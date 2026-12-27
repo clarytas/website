@@ -77,13 +77,23 @@ const RISKS: [number, string][] = [
 ];
 const REACH = 0.8; // how far a place may move from its home to stay on a ridge
 const CYCLE = 19; // seconds: routes are drawn, risks surface, everything rests, then fades
-const ROUTE_EVERY = 0.75, ROUTE_TIME = 1.6, RISKS_AT = 7, RISK_EVERY = 0.9, FADE_AT = 17.4;
+const ROUTE_EVERY = 0.75, ROUTE_TIME = 1.6, RISKS_AT = 4.5, RISK_EVERY = 0.9, FADE_AT = 17.4;
 export const STILL_AT = 12; // moment shown when the visitor prefers reduced motion
 
 const clamp = (x: number) => Math.max(0, Math.min(1, x));
 const ease = (x: number) => 1 - (1 - clamp(x)) ** 3;
 
-export type View = { W: number; H: number; dpr: number; T: number; yaw: number; shift: number; focal: number; cam: number; pitch: number };
+export type View = { W: number; H: number; dpr: number; T: number; yaw: number; shift: number; focal: number; cam: number; pitch: number; fade: number };
+
+// Same camera as the shader: terrain position to pixels.
+function projector(v: View) {
+  const cy = Math.cos(v.yaw), sy = Math.sin(v.yaw), cp = Math.cos(v.pitch), sp = Math.sin(v.pitch);
+  return (x: number, y: number, z: number): [number, number] => {
+    const X = cy * x - sy * (z - 10), Z = sy * x + cy * (z - 10) + 10, Y = y - v.cam;
+    const depth = cp * Z - sp * Y;
+    return [v.W / 2 + ((X * v.focal) / depth + v.shift) * (v.H / 2), v.H / 2 - (((cp * Y + sp * Z) * v.focal) / depth) * (v.H / 2)];
+  };
+}
 
 export function createRoutes(canvas: HTMLCanvasElement) {
   const g = canvas.getContext("2d");
@@ -107,7 +117,33 @@ export function createRoutes(canvas: HTMLCanvasElement) {
     });
   };
 
-  const draw = (v: View, clock: number) => {
+  // Terrain drawn without the graphics card: a still picture for browsers where WebGL is missing or fails.
+  const paintTerrain = (v: View): HTMLCanvasElement => {
+    const image = document.createElement("canvas");
+    image.width = Math.round(v.W * v.dpr);
+    image.height = Math.round(v.H * v.dpr);
+    const c = image.getContext("2d");
+    if (!c) return image;
+    c.scale(v.dpr, v.dpr);
+    const aspect = v.W / v.H;
+    const project = projector(v);
+    for (let i = 0; i < 45000; i++) {
+      const z = 1.3 + 23 * Math.random() ** 1.4;
+      const x = (Math.random() * 2 - 1) * (1.5 + ((z * (aspect + v.shift)) / v.focal) * 1.12);
+      const h = height(x, z, v.T);
+      const [px, py] = project(x, h, z);
+      if (px < 0 || px > v.W || py < 0 || py > v.H) continue;
+      const left = v.fade + (1 - v.fade) * clamp((px / v.W - 0.3) / 0.28);
+      const far = 1 - 0.4 * clamp((z - 12) / 12);
+      c.globalAlpha = Math.min(1, (0.4 + 0.2 * Math.max(0, h)) * far * (0.5 + Math.random() * 0.6)) * left * clamp((1 - py / v.H) / 0.18);
+      c.fillStyle = h > 1.6 ? "#1A54F7" : "#3D7DFF";
+      const r = Math.max(1.35, Math.min(3, (v.H * 0.0125) / z)) * 0.8;
+      c.fillRect(px, py, r, r);
+    }
+    return image;
+  };
+
+  const draw = (v: View, clock: number, backdrop: HTMLCanvasElement | null) => {
     if (!g) return;
     const w = Math.round(v.W * v.dpr), h = Math.round(v.H * v.dpr);
     if (canvas.width !== w || canvas.height !== h) {
@@ -116,20 +152,15 @@ export function createRoutes(canvas: HTMLCanvasElement) {
     }
     g.setTransform(v.dpr, 0, 0, v.dpr, 0, 0);
     g.clearRect(0, 0, v.W, v.H);
+    if (backdrop) g.drawImage(backdrop, 0, 0, v.W, v.H);
 
-    const cy = Math.cos(v.yaw), sy = Math.sin(v.yaw), cp = Math.cos(v.pitch), sp = Math.sin(v.pitch);
-    const project = (x: number, y: number, z: number): [number, number] => {
-      const X = cy * x - sy * (z - 10), Z = sy * x + cy * (z - 10) + 10, Y = y - v.cam;
-      const depth = cp * Z - sp * Y;
-      return [v.W / 2 + ((X * v.focal) / depth + v.shift) * (v.H / 2), v.H / 2 - (((cp * Y + sp * Z) * v.focal) / depth) * (v.H / 2)];
-    };
-
+    const project = projector(v);
     const phone = v.W < 560;
-    const risks = phone ? RISKS.filter(([place]) => place !== 3) : RISKS; // two labels fit on a phone
     const s = clock % CYCLE;
     const all = 1 - clamp((s - FADE_AT) / 1.4);
     const ground = at.map((p) => height(p.x, p.z, v.T) + 0.05);
     const spot = at.map((p, i) => project(p.x, ground[i], p.z));
+    const risks = RISKS.filter(([place]) => spot[place][0] < v.W - 12); // on narrow screens some places are out of view
     const lit = PLACES.map(() => 0); // when each place is reached by a route
     ROUTES.forEach(([a, b], i) => {
       const start = i * ROUTE_EVERY;
@@ -214,5 +245,5 @@ export function createRoutes(canvas: HTMLCanvasElement) {
     g.globalAlpha = 1;
   };
 
-  return { settle, draw };
+  return { settle, draw, paintTerrain };
 }

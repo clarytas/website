@@ -8,7 +8,7 @@ import { createRoutes, STILL_AT } from "./heroRoutes";
 const VERT = `
 precision highp float;
 attribute vec4 a;               // u, v, two random values
-uniform float uT,uS,uAsp,uDpr,uH,uF,uPitch,uYaw,uCam,uShift;
+uniform float uT,uS,uAsp,uDpr,uH,uF,uPitch,uYaw,uCam,uShift,uFade;
 uniform vec3 uP[12];            // pointer trail: x, y, strength
 uniform vec3 uR;                // click ripple: x, y, age
 varying float vL; varying vec3 vC;
@@ -83,6 +83,8 @@ void main(){
   // On white, "lit" means a denser blue, so the ridges are the strongest and the distance fades to pale.
   float base=(.36+.15*clamp(h,0.,5.)+.55*r*r)*mix(1.,.6,smoothstep(12.,24.,z))*smoothstep(1.3,3.5,z)*(.55+.7*a.z);
   vL=min(base*(1.+.8*hot)+hot*.1,1.);
+  // Paler behind the text on wide screens, and fading out at the bottom.
+  vL*=mix(uFade,1.,clamp((gl_Position.x*.5+.2)/.28,0.,1.))*clamp((gl_Position.y+1.)/.36,0.,1.);
   vec3 blue=mix(vec3(.24,.49,1.),vec3(.1,.33,.97),clamp(r*r*1.3,0.,1.));
   vC=mix(blue,mix(vec3(.05,.65,.8),vec3(.04,.2,.72),smoothstep(.6,1.,a.w)),hot*.75);
 }`;
@@ -132,7 +134,6 @@ function buildProgram(gl: WebGLRenderingContext): WebGLProgram | null {
 
 export function startScene(canvas: HTMLCanvasElement, overlay: HTMLCanvasElement, reduce: boolean): Scene {
   const gl = canvas.getContext("webgl", { antialias: false, alpha: true, premultipliedAlpha: true });
-  if (!gl) return { destroy() {} }; // the hero still reads well without the landscape
 
   const small = window.innerWidth < 760;
   const nx = small ? 260 : 620, nz = small ? 300 : 380;
@@ -140,7 +141,8 @@ export function startScene(canvas: HTMLCanvasElement, overlay: HTMLCanvasElement
   const routes = createRoutes(overlay);
 
   let W = 1, H = 1, dpr = 1;
-  let shift = 0; // on wide screens the main peak moves right, clear of the text
+  let fade = 1; // strength of the points behind the text
+  let shift = 0; // moves the main peak right, clear of the text
   let quality = 1; // lowered on slow graphics: fewer pixels and fewer points, same smoothness
   let T = 20, S = 0, yaw = 0, mx = 0, last = 0, slow = 0, raf = 0, visible = true;
   let head = 0, gap = 0;
@@ -150,7 +152,10 @@ export function startScene(canvas: HTMLCanvasElement, overlay: HTMLCanvasElement
   let loc: Record<string, WebGLUniformLocation | null> = {};
   let ready = false;
 
+  let still: HTMLCanvasElement | null = null; // picture of the terrain, used when WebGL does not work
+
   const setup = () => {
+    if (!gl) return;
     const program = buildProgram(gl);
     ready = !!program;
     if (!program) return;
@@ -164,14 +169,16 @@ export function startScene(canvas: HTMLCanvasElement, overlay: HTMLCanvasElement
     gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
     gl.clearColor(0, 0, 0, 0);
     loc = {};
-    for (const n of ["uT", "uS", "uAsp", "uDpr", "uH", "uYaw", "uP[0]", "uR", "uF", "uPitch", "uCam", "uShift"]) loc[n] = gl.getUniformLocation(program, n);
+    for (const n of ["uT", "uS", "uAsp", "uDpr", "uH", "uYaw", "uP[0]", "uR", "uF", "uPitch", "uCam", "uShift", "uFade"]) loc[n] = gl.getUniformLocation(program, n);
     gl.uniform1f(loc.uF, FOCAL);
     gl.uniform1f(loc.uPitch, PITCH);
     gl.uniform1f(loc.uCam, CAM);
   };
 
-  const draw = () => {
-    if (!ready) return;
+  const view = () => ({ W, H, dpr: Math.min(window.devicePixelRatio || 1, 2), T, yaw, shift, focal: FOCAL, cam: CAM, pitch: PITCH, fade });
+
+  const drawTerrain = () => {
+    if (!gl || !ready) return;
     gl.clear(gl.COLOR_BUFFER_BIT);
     gl.uniform1f(loc.uT, T);
     gl.uniform1f(loc.uS, S);
@@ -179,27 +186,50 @@ export function startScene(canvas: HTMLCanvasElement, overlay: HTMLCanvasElement
     gl.uniform1f(loc.uDpr, dpr);
     gl.uniform1f(loc.uH, H);
     gl.uniform1f(loc.uShift, shift);
+    gl.uniform1f(loc.uFade, fade);
     gl.uniform1f(loc.uYaw, yaw);
     gl.uniform3fv(loc["uP[0]"], trail);
     gl.uniform3f(loc.uR, ripple[0], ripple[1], ripple[2]);
     gl.drawArrays(gl.POINTS, 0, Math.round(nx * nz * quality));
-    const view = { W, H, dpr: Math.min(window.devicePixelRatio || 1, 2), T, yaw, shift, focal: FOCAL, cam: CAM, pitch: PITCH };
-    routes.draw(view, reduce ? STILL_AT : S);
   };
 
+  const draw = () => {
+    drawTerrain();
+    routes.draw(view(), reduce ? STILL_AT : S, still);
+  };
+
+  // Some graphics drivers accept everything and still draw nothing, so look at the middle of the first picture.
+  const drewSomething = () => {
+    if (!gl || !ready) return false;
+    drawTerrain();
+    const rows = Math.max(1, Math.round(canvas.height * 0.1));
+    const pixels = new Uint8Array(canvas.width * rows * 4);
+    gl.readPixels(0, Math.round(canvas.height * 0.4), canvas.width, rows, gl.RGBA, gl.UNSIGNED_BYTE, pixels);
+    return pixels.some((p) => p > 0);
+  };
+
+  let checked = false;
   const size = () => {
-    W = canvas.clientWidth || 1;
-    H = canvas.clientHeight || 1;
-    shift = window.innerWidth > 1060 ? (W / H) * 0.36 : 0;
+    if (!canvas.clientWidth || !canvas.clientHeight) return;
+    W = canvas.clientWidth;
+    H = canvas.clientHeight;
+    shift = (W / H) * 0.36;
+    fade = window.innerWidth > 1060 ? 0.3 : 1;
     dpr = Math.min(window.devicePixelRatio || 1, 2) * quality;
     canvas.width = Math.round(W * dpr);
     canvas.height = Math.round(H * dpr);
-    gl.viewport(0, 0, canvas.width, canvas.height);
+    gl?.viewport(0, 0, canvas.width, canvas.height);
+    if (!checked) {
+      checked = true;
+      ready = drewSomething();
+    }
+    still = ready ? null : routes.paintTerrain(view());
+    canvas.dataset.mode = ready ? "webgl" : "still";
     draw();
   };
 
   const step = (dt: number) => {
-    T += dt;
+    if (!still) T += dt;
     S += dt;
     ripple[2] += dt;
     routes.settle(T, dt);
@@ -216,14 +246,15 @@ export function startScene(canvas: HTMLCanvasElement, overlay: HTMLCanvasElement
       head = (head % (TRAIL - 1)) + 1;
       trail.set([trail[0], trail[1], trail[2] * 0.35], head * 3);
     }
-    yaw += (mx * 0.09 + Math.sin(T * 0.09) * 0.05 - yaw) * (1 - Math.exp(-dt * 2));
+    if (!still) yaw += (mx * 0.09 + Math.sin(T * 0.09) * 0.05 - yaw) * (1 - Math.exp(-dt * 2));
   };
 
   const frame = (now: number) => {
     raf = requestAnimationFrame(frame);
     const raw = (now - last) / 1000;
     last = now;
-    slow = raw > 0.03 && raw < 0.5 ? slow + 1 : Math.max(0, slow - 1);
+    // 30 frames a second is normal in battery saving mode, so only slower than that counts.
+    slow = raw > 0.045 && raw < 0.5 ? slow + 1 : Math.max(0, slow - 1);
     if (slow > 50 && quality > 0.5) {
       quality *= 0.75;
       slow = 0;
@@ -237,7 +268,7 @@ export function startScene(canvas: HTMLCanvasElement, overlay: HTMLCanvasElement
     raf = 0;
   };
   const play = () => {
-    if (reduce || raf || !visible || !ready) return;
+    if (reduce || raf || !visible) return;
     last = performance.now();
     raf = requestAnimationFrame(frame);
   };
@@ -276,12 +307,12 @@ export function startScene(canvas: HTMLCanvasElement, overlay: HTMLCanvasElement
   const onLost = (e: Event) => {
     e.preventDefault();
     ready = false;
-    stop();
+    size();
   };
   const onRestored = () => {
     setup();
+    checked = false;
     size();
-    play();
   };
 
   const events = new AbortController();
@@ -301,8 +332,8 @@ export function startScene(canvas: HTMLCanvasElement, overlay: HTMLCanvasElement
   for (let i = 0; i < 60; i++) routes.settle(T, 0.05); // start with every place already on its ridge
   const resize = new ResizeObserver(size);
   resize.observe(canvas);
-  const seen = new IntersectionObserver(([entry]) => {
-    visible = entry.isIntersecting;
+  const seen = new IntersectionObserver((entries) => {
+    visible = entries[entries.length - 1].isIntersecting; // several changes can arrive together: the last one counts
     if (visible) play();
     else stop();
   });

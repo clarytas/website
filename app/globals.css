@@ -383,8 +383,8 @@ ul:has(> li > .mk){background:#FFFFFF;border:1px solid rgba(27,58,107,.12);borde
 .hero-text{max-width:600px}
 .hero-land{position:absolute;top:0;left:0;width:100%;height:720px;pointer-events:none}
 .hero-land canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
-.hero-relief{-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.3) 30%,#000 58%),linear-gradient(#000 82%,transparent);mask-image:linear-gradient(90deg,rgba(0,0,0,.3) 30%,#000 58%),linear-gradient(#000 82%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
-@media (max-width:1060px){.hero-row{min-height:0}.hero-land{position:relative;width:100%;height:clamp(300px,56vw,460px)}.hero-relief{-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}}
+@media (max-width:1060px){.hero-row{min-height:0}.hero-land{position:relative;height:clamp(440px,75vw,620px);margin-top:-200px}}
+@media (max-width:900px){.hero-row{margin-top:-24px}.hero-text h1{font-size:clamp(38px,6.2vw,68px)!important}.hero-land{margin-top:-80px}}
 /* ---- "Ask Clarytas" button ---- */
 .as-root{position:fixed;right:24px;bottom:24px;z-index:50;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
 /* ---- Phones ---- */
