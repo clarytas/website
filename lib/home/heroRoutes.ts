@@ -1,4 +1,4 @@
-// Fine routes drawn over the hero landscape: places linked into a global supply chain, then three risks surface on it.
+// Fine routes drawn over the hero landscape: places linked into a global supply chain, with the risks found along it in red.
 // The terrain is computed on the graphics card (heroRelief.ts), so its height is repeated here for the few linked places.
 // Keep noise(), ridge() and height() in step with the shader, otherwise the places drift off the ground.
 
@@ -67,21 +67,32 @@ function height(x: number, z: number, t: number): number {
   );
 }
 
-// Places on the terrain (x, distance). Each one stays on the nearest ridge as the landscape changes.
-const PLACES: [number, number][] = [[-1.9, 11], [1.6, 15], [6.6, 15], [2.4, 8.5], [6.1, 9.5], [-1.2, 7.5], [0.3, 8]];
-const ROUTES: [number, number][] = [[0, 1], [1, 2], [0, 6], [5, 6], [1, 3], [6, 3], [2, 4], [3, 4]];
-const RISKS: [number, string][] = [
-  [0, "Sanctions · OFAC SDN match"],
-  [3, "Litigation · 3 cases"],
-  [4, "Adverse media · 2 articles"],
+// The story: one chain along the skyline, from a supplier to the owner behind it. The last name is the only red on the scene.
+// at = second when the name appears; stem = height of the thin line that carries it, in pixels.
+const CHAIN = [
+  { label: "Your supplier", at: 0.7, stem: 30 },
+  { label: "Their supplier", at: 2.7, stem: 46 },
+  { label: "Hidden owner", at: 4.9, stem: 88 },
 ];
+const CHAIN_START = 1.1, CHAIN_EVERY = 2.1, CHAIN_TIME = 1.9;
+// The wider network behind it, much fainter: links between places (0 to 2 are the chain).
+const LINKS: [number, number][] = [[0, 4], [4, 3], [1, 3], [3, 5], [5, 2]];
+const LINK_START = 1.6, LINK_EVERY = 0.6, LINK_TIME = 1.8;
+const ALERT_AT = 6.2, ALERT_EVERY = 4.2, ALERT_TIME = 2.6; // a red light runs back from the owner to the supplier
 const REACH = 0.8; // how far a place may move from its home to stay on a ridge
-const CYCLE = 19; // seconds: routes are drawn, risks surface, everything rests, then fades
-const ROUTE_EVERY = 0.75, ROUTE_TIME = 1.6, RISKS_AT = 4.5, RISK_EVERY = 0.9, FADE_AT = 17.4;
-export const STILL_AT = 12; // moment shown when the visitor prefers reduced motion
+const CYCLE = 18.5, FADE_AT = 17; // seconds
+export const STILL_AT = 7.6; // moment shown when the visitor prefers reduced motion
+
+// Homes of the places on the terrain (x, distance). The chain spreads out on wide screens.
+function homes(aspect: number): [number, number][] {
+  const end = Math.max(4.3, Math.min(10.5, 4.5 + (aspect - 0.89) * 3.4));
+  return [[-1.9, 11], [end * 0.33 - 0.1, 15], [end, 15], [2.4, 8.5], [0.3, 8], [6.1, 9.5]];
+}
 
 const clamp = (x: number) => Math.max(0, Math.min(1, x));
 const ease = (x: number) => 1 - (1 - clamp(x)) ** 3;
+const ease2 = (x: number) => clamp(x) * clamp(x) * (3 - 2 * clamp(x));
+const BLUE = "#1F5BFF", NAVY = "#1B3A6B", RED = "#E5484D";
 
 export type View = { W: number; H: number; dpr: number; T: number; yaw: number; shift: number; focal: number; cam: number; pitch: number; fade: number };
 
@@ -97,7 +108,14 @@ function projector(v: View) {
 
 export function createRoutes(canvas: HTMLCanvasElement) {
   const g = canvas.getContext("2d");
-  const at = PLACES.map(([x, z]) => ({ x, z }));
+  let home = homes(2);
+  let at = home.map(([x, z]) => ({ x, z }));
+
+  const place = (v: View) => {
+    home = homes(v.W / v.H);
+    at = home.map(([x, z]) => ({ x, z }));
+    for (let i = 0; i < 60; i++) settle(v.T, 0.05); // start with every place already on its ridge
+  };
 
   // Walk each place slowly uphill.
   const settle = (T: number, dt: number) => {
@@ -108,7 +126,7 @@ export function createRoutes(canvas: HTMLCanvasElement) {
       const len = Math.max(1, Math.hypot(sx, sz));
       p.x += (sx / len) * dt * 0.5;
       p.z += (sz / len) * dt * 0.5;
-      const [hx, hz] = PLACES[i];
+      const [hx, hz] = home[i];
       const d = Math.hypot(p.x - hx, p.z - hz);
       if (d > REACH) {
         p.x = hx + ((p.x - hx) / d) * REACH;
@@ -155,95 +173,106 @@ export function createRoutes(canvas: HTMLCanvasElement) {
     if (backdrop) g.drawImage(backdrop, 0, 0, v.W, v.H);
 
     const project = projector(v);
-    const phone = v.W < 560;
     const s = clock % CYCLE;
-    const all = 1 - clamp((s - FADE_AT) / 1.4);
+    const all = 1 - clamp((s - FADE_AT) / 1.2);
     const ground = at.map((p) => height(p.x, p.z, v.T) + 0.05);
     const spot = at.map((p, i) => project(p.x, ground[i], p.z));
-    const risks = RISKS.filter(([place]) => spot[place][0] < v.W - 12); // on narrow screens some places are out of view
-    const lit = PLACES.map(() => 0); // when each place is reached by a route
-    ROUTES.forEach(([a, b], i) => {
-      const start = i * ROUTE_EVERY;
-      lit[a] = Math.max(lit[a], clamp((s - start) / 0.5));
-      lit[b] = Math.max(lit[b], clamp((s - start - ROUTE_TIME * 0.8) / 0.5));
-    });
-
-    // Routes: low arcs above the terrain, each with a small light travelling along it.
-    g.lineCap = "round";
-    ROUTES.forEach(([a, b], i) => {
-      const k = ease((s - i * ROUTE_EVERY) / ROUTE_TIME);
-      if (k <= 0) return;
+    const arc = (a: number, b: number, bend: number) => {
       const A = at[a], B = at[b];
-      const lift = 0.35 + Math.hypot(A.x - B.x, A.z - B.z) * 0.16;
-      const point = (t: number) => project(A.x + (B.x - A.x) * t, ground[a] + (ground[b] - ground[a]) * t + 4 * lift * t * (1 - t), A.z + (B.z - A.z) * t);
-      g.globalAlpha = all * 0.75;
-      g.strokeStyle = "#1F5BFF";
-      g.lineWidth = 1.1;
+      const lift = 0.2 + Math.hypot(A.x - B.x, A.z - B.z) * bend;
+      return (t: number) => project(A.x + (B.x - A.x) * t, ground[a] + (ground[b] - ground[a]) * t + 4 * lift * t * (1 - t), A.z + (B.z - A.z) * t);
+    };
+    const trace = (point: (t: number) => [number, number], from: number, to: number) => {
       g.beginPath();
-      for (let n = 0; n <= 32; n++) g.lineTo(...point((n / 32) * k));
+      for (let n = 0; n <= 32; n++) g.lineTo(...point(from + (to - from) * (n / 32)));
       g.stroke();
-      if (k < 1) return;
-      const travel = ((s - i * ROUTE_EVERY - ROUTE_TIME) / 3.2) % 1;
-      g.strokeStyle = "#0EA5C8";
-      g.lineWidth = 2;
-      for (let n = 0; n < 8; n++) {
-        const t = travel - n * 0.014;
-        if (t < 0.014) break;
-        g.globalAlpha = all * (1 - n / 8) * Math.sin(Math.PI * travel);
-        g.beginPath();
-        g.moveTo(...point(t));
-        g.lineTo(...point(t - 0.014));
-        g.stroke();
-      }
-    });
-
-    // Places
-    const risk = new Map(risks.map(([place], i) => [place, clamp((s - RISKS_AT - i * RISK_EVERY) / 0.6)]));
-    spot.forEach(([x, y], i) => {
-      const red = risk.get(i) ?? 0;
-      if (lit[i] <= 0) return;
-      g.globalAlpha = all * lit[i];
-      g.fillStyle = "#FFFFFF";
-      g.strokeStyle = red > 0.5 ? "#E5484D" : "#1F5BFF";
-      g.lineWidth = 1.5;
+    };
+    const dot = (x: number, y: number, r: number) => {
       g.beginPath();
-      g.arc(x, y, 3.6, 0, 6.2832);
+      g.arc(x, y, r, 0, 6.2832);
       g.fill();
-      g.stroke();
-      if (red > 0) {
-        const ring = ((s - RISKS_AT) / 2.6) % 1;
-        g.globalAlpha = all * red * 0.5 * (1 - ring);
-        g.lineWidth = 1;
-        g.beginPath();
-        g.arc(x, y, 5 + ring * 15, 0, 6.2832);
-        g.stroke();
-      }
+    };
+    g.lineCap = "round";
+
+    // The wider network
+    g.strokeStyle = g.fillStyle = BLUE;
+    LINKS.forEach(([a, b], i) => {
+      const k = ease((s - LINK_START - i * LINK_EVERY) / LINK_TIME);
+      if (k <= 0) return;
+      g.globalAlpha = all * 0.32;
+      g.lineWidth = 0.9;
+      trace(arc(a, b, 0.12), 0, k);
+      g.globalAlpha = all * 0.6 * clamp(k * 4);
+      if (a > 2) dot(...spot[a], 2);
+      if (b > 2) dot(...spot[b], 2);
     });
 
-    // Risk labels, shorter on phones
-    g.font = "500 11.5px Inter, system-ui, sans-serif";
-    g.textBaseline = "middle";
-    risks.forEach(([place, full]) => {
-      const a = risk.get(place) ?? 0;
+    // The chain
+    const chain = [arc(0, 1, 0.1), arc(1, 2, 0.1)];
+    g.lineWidth = 1.5;
+    chain.forEach((point, i) => {
+      const k = ease((s - CHAIN_START - i * CHAIN_EVERY) / CHAIN_TIME);
+      if (k <= 0) return;
+      g.globalAlpha = all * 0.95;
+      trace(point, 0, k);
+    });
+
+    // The red light on its way back: 0 at the owner, 2 at the supplier
+    const run = s - ALERT_AT;
+    const travel = run >= 0 ? ease2((run % ALERT_EVERY) / ALERT_TIME) * 2 : 2;
+    if (travel < 2) {
+      g.strokeStyle = RED;
+      g.lineWidth = 2.2;
+      for (let n = 0; n < 14; n++) {
+        const t = travel - n * 0.03;
+        if (t < 0.03) break;
+        const leg = t <= 1 ? 1 : 0;
+        const along = t <= 1 ? 1 - t : 2 - t;
+        g.globalAlpha = all * (1 - n / 14);
+        trace(chain[leg], along, Math.min(1, along + 0.03));
+      }
+    }
+
+    // Names on thin stems, like the heights on a survey map
+    g.font = "500 13px Inter, system-ui, sans-serif";
+    g.textBaseline = "alphabetic";
+    CHAIN.forEach(({ label, at: start, stem }, i) => {
+      const a = ease((s - start) / 0.8);
       if (a <= 0) return;
-      const text = phone ? full.split(" · ")[0] : full;
-      const [x, y] = spot[place];
-      const width = g.measureText(text).width + 20;
-      const left = Math.max(8, Math.min(v.W - width - 8, x - width / 2));
-      const top = y - 36 + (1 - ease(a)) * 6;
-      g.globalAlpha = all * a;
-      g.fillStyle = "rgba(255,255,255,.94)";
-      g.strokeStyle = "rgba(229,72,77,.45)";
+      const [x, y] = spot[i];
+      const last = i === CHAIN.length - 1;
+      const top = y - stem * a;
+      g.globalAlpha = all * a * 0.55;
+      g.strokeStyle = last ? RED : NAVY;
       g.lineWidth = 1;
       g.beginPath();
-      g.roundRect(left, top, width, 23, 11.5);
-      g.fill();
+      g.moveTo(x, y - 6);
+      g.lineTo(x, top);
       g.stroke();
-      g.fillStyle = "#B42318";
-      g.fillText(text, left + 10, top + 12);
+      g.globalAlpha = all * a;
+      g.fillStyle = "#FFFFFF";
+      dot(x, y, 6);
+      g.fillStyle = last ? RED : BLUE;
+      dot(x, y, 3.6);
+      if (last) {
+        const ring = (s / 2.8) % 1;
+        g.globalAlpha = all * a * 0.45 * (1 - ring);
+        g.beginPath();
+        g.arc(x, y, 6 + ring * 16, 0, 6.2832);
+        g.stroke();
+      }
+      const width = g.measureText(label).width;
+      g.globalAlpha = all * clamp((s - start - 0.35) / 0.6);
+      g.fillStyle = last ? "#C5303A" : NAVY;
+      const left = Math.max(12, Math.min(v.W - width - 12, x - width / 2));
+      g.strokeStyle = "rgba(247,249,252,.9)"; // pale outline, so the name stays readable over the points
+      g.lineWidth = 4;
+      g.lineJoin = "round";
+      g.strokeText(label, left, top - 7);
+      g.fillText(label, left, top - 7);
     });
     g.globalAlpha = 1;
   };
 
-  return { settle, draw, paintTerrain };
+  return { place, settle, draw, paintTerrain };
 }

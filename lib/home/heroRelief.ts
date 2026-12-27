@@ -1,7 +1,7 @@
 // Hero scene: a mountain landscape made only of blue points, always slowly changing shape (WebGL).
 // Adapted from Adrian's "Relief viu" for a white page: transparent background, points in the brand blues.
 // Points under the mouse pointer light up and lift slightly, with a faint trail; a click sends out a ripple.
-// The supply chain routes and risk labels above it are in heroRoutes.ts.
+// The supply chain drawn above it is in heroRoutes.ts.
 
 import { createRoutes, STILL_AT } from "./heroRoutes";
 
@@ -209,6 +209,7 @@ export function startScene(canvas: HTMLCanvasElement, overlay: HTMLCanvasElement
   };
 
   let checked = false;
+  let placedFor = 0; // screen shape the places were laid out for
   const size = () => {
     if (!canvas.clientWidth || !canvas.clientHeight) return;
     W = canvas.clientWidth;
@@ -222,6 +223,10 @@ export function startScene(canvas: HTMLCanvasElement, overlay: HTMLCanvasElement
     if (!checked) {
       checked = true;
       ready = drewSomething();
+    }
+    if (Math.abs(W / H - placedFor) > 0.05) {
+      placedFor = W / H;
+      routes.place(view());
     }
     still = ready ? null : routes.paintTerrain(view());
     canvas.dataset.mode = ready ? "webgl" : "still";
@@ -329,7 +334,6 @@ export function startScene(canvas: HTMLCanvasElement, overlay: HTMLCanvasElement
   canvas.addEventListener("webglcontextrestored", onRestored, { signal: events.signal });
 
   setup();
-  for (let i = 0; i < 60; i++) routes.settle(T, 0.05); // start with every place already on its ridge
   const resize = new ResizeObserver(size);
   resize.observe(canvas);
   const seen = new IntersectionObserver((entries) => {
