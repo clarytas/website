@@ -67,26 +67,34 @@ function height(x: number, z: number, t: number): number {
   );
 }
 
-// The story: one chain along the skyline, from a supplier to the owner behind it. The last name is the only red on the scene.
-// at = second when the name appears; stem = height of the thin line that carries it, in pixels.
-const CHAIN = [
-  { label: "Your supplier", at: 0.7, stem: 30 },
-  { label: "Their supplier", at: 2.7, stem: 46 },
-  { label: "Hidden owner", at: 4.9, stem: 88 },
+// The story: one chain along the skyline, from a supplier to the owner behind it, in blue.
+// Then what can hide in the network behind it surfaces in red, one name after another.
+// place = index in homes(); at = second when the name appears; stem = height of the thin line that carries it, in pixels.
+// Names with "until" fade out again, so only two or three findings can be read at a time; their places stay red.
+type Name = { label: string; place: number; at: number; stem: number; red?: boolean; until?: number };
+const NAMES: Name[] = [
+  { label: "Your supplier", place: 0, at: 0.7, stem: 30 },
+  { label: "Their supplier", place: 1, at: 2.7, stem: 46 },
+  { label: "Hidden owner", place: 2, at: 4.9, stem: 88, red: true },
+  { label: "PEP", place: 3, at: 8, stem: 44, red: true, until: 13 },
+  { label: "State-owned enterprise", place: 10, at: 10.6, stem: 40, red: true, until: 15.6 },
+  { label: "Conflict minerals", place: 8, at: 13.2, stem: 64, red: true, until: 18.2 },
+  { label: "Shell company", place: 6, at: 15.8, stem: 44, red: true, until: 20.8 },
+  { label: "Sanctioned party", place: 5, at: 18.4, stem: 52, red: true, until: 23.4 },
 ];
 const CHAIN_START = 1.1, CHAIN_EVERY = 2.1, CHAIN_TIME = 1.9;
 // The wider network behind it, much fainter: links between places (0 to 2 are the chain).
-const LINKS: [number, number][] = [[0, 4], [4, 3], [1, 3], [3, 5], [5, 2]];
-const LINK_START = 1.6, LINK_EVERY = 0.6, LINK_TIME = 1.8;
+const LINKS: [number, number][] = [[0, 4], [4, 3], [1, 3], [3, 5], [5, 2], [6, 4], [6, 10], [10, 8], [8, 3], [1, 7], [7, 5], [8, 9], [9, 5]];
+const LINK_START = 1.6, LINK_EVERY = 0.4, LINK_TIME = 1.8;
 const ALERT_AT = 6.2, ALERT_EVERY = 4.2, ALERT_TIME = 2.6; // a red light runs back from the owner to the supplier
 const REACH = 0.8; // how far a place may move from its home to stay on a ridge
-const CYCLE = 18.5, FADE_AT = 17; // seconds
-export const STILL_AT = 7.6; // moment shown when the visitor prefers reduced motion
+const CYCLE = 25.5, FADE_AT = 24; // seconds
+export const STILL_AT = 12; // moment shown when the visitor prefers reduced motion
 
 // Homes of the places on the terrain (x, distance). The chain spreads out on wide screens.
 function homes(aspect: number): [number, number][] {
-  const end = Math.max(4.3, Math.min(10.5, 4.5 + (aspect - 0.89) * 3.4));
-  return [[-1.9, 11], [end * 0.33 - 0.1, 15], [end, 15], [2.4, 8.5], [0.3, 8], [6.1, 9.5]];
+  const end = Math.max(3.8, Math.min(10.5, 3.8 + (aspect - 0.89) * 4));
+  return [[-1.9, 11], [end * 0.33 - 0.1, 15], [end, 15], [2.4, 8.5], [0.3, 8], [end * 0.72, 9.5], [-2, 7.5], [4.4, 12], [1.7, 6.6], [4.7, 6.8], [-1, 6.5]];
 }
 
 const clamp = (x: number) => Math.max(0, Math.min(1, x));
@@ -236,14 +244,17 @@ export function createRoutes(canvas: HTMLCanvasElement) {
     // Names on thin stems, like the heights on a survey map
     g.font = "500 13px Inter, system-ui, sans-serif";
     g.textBaseline = "alphabetic";
-    CHAIN.forEach(({ label, at: start, stem }, i) => {
+    g.lineJoin = "round";
+    for (const { label, place: index, at: start, stem, red, ...name } of NAMES) {
       const a = ease((s - start) / 0.8);
-      if (a <= 0) return;
-      const [x, y] = spot[i];
-      const last = i === CHAIN.length - 1;
+      const [x, y] = spot[index];
+      if (a <= 0 || x > v.W - 4) continue; // on narrow screens some places are out of view
+      // On phones "Hidden owner" makes room for the last finding, which lands next to it.
+      const until = name.until ?? (red && v.W < 560 ? 17.4 : undefined);
+      const shown = until ? 1 - clamp((s - until) / 0.7) : 1;
       const top = y - stem * a;
-      g.globalAlpha = all * a * 0.55;
-      g.strokeStyle = last ? RED : NAVY;
+      g.globalAlpha = all * a * shown * 0.55;
+      g.strokeStyle = red ? RED : NAVY;
       g.lineWidth = 1;
       g.beginPath();
       g.moveTo(x, y - 6);
@@ -252,25 +263,24 @@ export function createRoutes(canvas: HTMLCanvasElement) {
       g.globalAlpha = all * a;
       g.fillStyle = "#FFFFFF";
       dot(x, y, 6);
-      g.fillStyle = last ? RED : BLUE;
+      g.fillStyle = red ? RED : BLUE;
       dot(x, y, 3.6);
-      if (last) {
-        const ring = (s / 2.8) % 1;
-        g.globalAlpha = all * a * 0.45 * (1 - ring);
+      if (red && shown > 0) {
+        const ring = ((s - start) / 2.8) % 1;
+        g.globalAlpha = all * a * shown * 0.45 * (1 - ring);
         g.beginPath();
         g.arc(x, y, 6 + ring * 16, 0, 6.2832);
         g.stroke();
       }
       const width = g.measureText(label).width;
-      g.globalAlpha = all * clamp((s - start - 0.35) / 0.6);
-      g.fillStyle = last ? "#C5303A" : NAVY;
       const left = Math.max(12, Math.min(v.W - width - 12, x - width / 2));
-      g.strokeStyle = "rgba(247,249,252,.9)"; // pale outline, so the name stays readable over the points
-      g.lineWidth = 4;
-      g.lineJoin = "round";
+      g.globalAlpha = all * shown * clamp((s - start - 0.35) / 0.6);
+      g.strokeStyle = "rgba(247,249,252,.92)"; // pale outline, so the name stays readable over the points
+      g.lineWidth = 6;
       g.strokeText(label, left, top - 7);
+      g.fillStyle = red ? "#C5303A" : NAVY;
       g.fillText(label, left, top - 7);
-    });
+    }
     g.globalAlpha = 1;
   };
 

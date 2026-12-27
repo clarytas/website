@@ -31,7 +31,7 @@ Formularul de contact merge doar pe server (are nevoie de PHP); local afișează
 | Subiectele din formular și linkurile de tip `/contact/?topic=pricing` | `components/ContactForm.tsx` (`TOPICS`) |
 | Paginile Platform, Solutions, FAQ, Pricing, Security și meniul | `lib/info.ts` |
 | Peisajul animat din hero (culori, formă, efect de mouse) | `lib/home/heroRelief.ts` |
-| Lanțul din hero și numele de pe creste (`CHAIN`) | `lib/home/heroRoutes.ts` (formula terenului e aceeași ca în `heroRelief.ts`; se schimbă în ambele) |
+| Lanțul din hero și numele de pe creste (`NAMES`) | `lib/home/heroRoutes.ts` (formula terenului e aceeași ca în `heroRelief.ts`; se schimbă în ambele) |
 | Secțiunea Agentic AI de pe homepage | `components/Agentic.tsx` |
 | Paginile Developers și meniul lor | `lib/developers.ts` |
 | Cardurile de pe homepage | `components/Modules.tsx` |
