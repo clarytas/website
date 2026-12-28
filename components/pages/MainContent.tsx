@@ -63,7 +63,7 @@ export default function MainContent() {
                   lineHeight: "1.6",
                   color: "#475569",
                   maxWidth: "520px",
-                  fontWeight: "300",
+                  fontWeight: 400,
                   "--d": ".2s",
                 } as React.CSSProperties
               }
@@ -75,31 +75,10 @@ export default function MainContent() {
               className="rise"
               style={{ display: "flex", gap: "12px", flexWrap: "wrap", "--d": ".3s" } as React.CSSProperties}
             >
-              <a
-                href="/contact/"
-                style={{
-                  background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
-                  color: "#FFFFFF",
-                  fontSize: "15px",
-                  fontWeight: "600",
-                  padding: "15px 26px",
-                  borderRadius: "999px",
-                  boxShadow: "0 8px 30px rgba(31,91,255,.45)",
-                }}
-              >
+              <a href="/contact/" className="btn-primary">
                 Request a demo
               </a>
-              <a
-                href="/platform/"
-                style={{
-                  border: "1px solid rgba(27,58,107,.25)",
-                  color: "#0B1736",
-                  fontSize: "15px",
-                  fontWeight: "500",
-                  padding: "14px 26px",
-                  borderRadius: "999px",
-                }}
-              >
+              <a href="/platform/" className="btn-ghost">
                 See the platform
               </a>
             </div>
@@ -159,7 +138,7 @@ export default function MainContent() {
                       height: "22px",
                       borderRadius: "50%",
                       border: "2px solid rgba(27,58,107,.16)",
-                      fontSize: "8px",
+                      fontSize: "11px",
                       color: "#334155",
                       display: "flex",
                       alignItems: "center",
@@ -175,7 +154,7 @@ export default function MainContent() {
                       borderRadius: "50%",
                       background: "#2457E8",
                       color: "#FFFFFF",
-                      fontSize: "10px",
+                      fontSize: "11px",
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
@@ -472,7 +451,7 @@ export default function MainContent() {
                     <span style={{ fontSize: "13px", fontWeight: "600" }}>Claire</span>
                     <span style={{ color: "#F5B301", fontSize: "11px" }}>✦</span>
                     <span
-                      style={{ display: "flex", alignItems: "center", gap: "4px", fontSize: "10px", color: "#64748B" }}
+                      style={{ display: "flex", alignItems: "center", gap: "4px", fontSize: "11px", color: "#5A6A82" }}
                     >
                       <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#22C55E" }}></span>
                       Online
@@ -480,7 +459,7 @@ export default function MainContent() {
                     <span
                       style={{
                         marginLeft: "auto",
-                        fontSize: "10px",
+                        fontSize: "11px",
                         color: "#334155",
                         border: "1px solid rgba(27,58,107,.16)",
                         borderRadius: "999px",
@@ -508,7 +487,7 @@ export default function MainContent() {
                         background: "#DCE5F3",
                         borderRadius: "14px",
                         padding: "8px 12px",
-                        fontSize: "10.5px",
+                        fontSize: "11px",
                         lineHeight: "1.45",
                         animation: "kQ 17s ease-out infinite",
                       }}
@@ -537,7 +516,7 @@ export default function MainContent() {
                             display: "flex",
                             alignItems: "center",
                             gap: "6px",
-                            fontSize: "9.5px",
+                            fontSize: "11px",
                             color: "#334155",
                             animation: "kRun 17s ease-out infinite",
                           }}
@@ -833,8 +812,7 @@ export default function MainContent() {
                                 lineHeight: "1.1",
                               }}
                             >
-                              <span style={{ fontSize: "7px", color: "#64748B" }}>SUBJECT</span>
-                              <span style={{ fontSize: "8.5px", fontWeight: "700", color: "#0B1736" }}>Rosneft</span>
+                                              <span style={{ fontSize: "11px", fontWeight: "700", color: "#0B1736" }}>Rosneft</span>
                             </span>
                             <span
                               style={{
@@ -856,8 +834,8 @@ export default function MainContent() {
                                 width: "60px",
                                 textAlign: "center",
                                 top: "8.0px",
-                                fontSize: "7.5px",
-                                color: "#64748B",
+                                fontSize: "11px",
+                                color: "#5A6A82",
                                 whiteSpace: "nowrap",
                                 lineHeight: "10px",
                               }}
@@ -884,8 +862,8 @@ export default function MainContent() {
                                 width: "60px",
                                 textAlign: "center",
                                 top: "65.0px",
-                                fontSize: "7.5px",
-                                color: "#64748B",
+                                fontSize: "11px",
+                                color: "#5A6A82",
                                 whiteSpace: "nowrap",
                                 lineHeight: "10px",
                               }}
@@ -912,8 +890,8 @@ export default function MainContent() {
                                 width: "60px",
                                 textAlign: "center",
                                 top: "123.0px",
-                                fontSize: "7.5px",
-                                color: "#64748B",
+                                fontSize: "11px",
+                                color: "#5A6A82",
                                 whiteSpace: "nowrap",
                                 lineHeight: "10px",
                               }}
@@ -940,8 +918,8 @@ export default function MainContent() {
                                 width: "60px",
                                 textAlign: "center",
                                 top: "152.0px",
-                                fontSize: "7.5px",
-                                color: "#64748B",
+                                fontSize: "11px",
+                                color: "#5A6A82",
                                 whiteSpace: "nowrap",
                                 lineHeight: "10px",
                               }}
@@ -968,8 +946,8 @@ export default function MainContent() {
                                 width: "60px",
                                 textAlign: "center",
                                 top: "123.0px",
-                                fontSize: "7.5px",
-                                color: "#64748B",
+                                fontSize: "11px",
+                                color: "#5A6A82",
                                 whiteSpace: "nowrap",
                                 lineHeight: "10px",
                               }}
@@ -996,8 +974,8 @@ export default function MainContent() {
                                 width: "60px",
                                 textAlign: "center",
                                 top: "37.0px",
-                                fontSize: "7.5px",
-                                color: "#64748B",
+                                fontSize: "11px",
+                                color: "#5A6A82",
                                 whiteSpace: "nowrap",
                                 lineHeight: "10px",
                               }}
@@ -1011,7 +989,7 @@ export default function MainContent() {
                                 display: "flex",
                                 alignItems: "center",
                                 gap: "8px",
-                                height: "24px",
+                                minHeight: "31px",
                                 borderBottom: "1px solid #DCE5F3",
                                 animation: "kr0 17s ease-out infinite",
                               }}
@@ -1025,10 +1003,10 @@ export default function MainContent() {
                                   lineHeight: "1.15",
                                 }}
                               >
-                                <span style={{ fontSize: "9.5px", fontWeight: "600", color: "#0B1736" }}>
+                                <span style={{ fontSize: "11px", fontWeight: "600", color: "#0B1736" }}>
                                   Sanctions
                                 </span>
-                                <span style={{ fontSize: "8px", color: "#64748B" }}>OFAC · EU · UK · UN</span>
+                                <span className="kx-sub" style={{ fontSize: "11px", color: "#5A6A82" }}>OFAC · EU · UK · UN</span>
                               </span>
                               <span
                                 style={{
@@ -1055,7 +1033,7 @@ export default function MainContent() {
                                 ></span>
                                 <span
                                   style={{
-                                    fontSize: "8.5px",
+                                    fontSize: "11px",
                                     fontWeight: "600",
                                     color: "#DC2626",
                                     background: "rgba(229,72,77,.16)",
@@ -1074,7 +1052,7 @@ export default function MainContent() {
                                 display: "flex",
                                 alignItems: "center",
                                 gap: "8px",
-                                height: "24px",
+                                minHeight: "31px",
                                 borderBottom: "1px solid #DCE5F3",
                                 animation: "kr1 17s ease-out infinite",
                               }}
@@ -1088,10 +1066,10 @@ export default function MainContent() {
                                   lineHeight: "1.15",
                                 }}
                               >
-                                <span style={{ fontSize: "9.5px", fontWeight: "600", color: "#0B1736" }}>
+                                <span style={{ fontSize: "11px", fontWeight: "600", color: "#0B1736" }}>
                                   PEP &amp; state links
                                 </span>
-                                <span style={{ fontSize: "8px", color: "#64748B" }}>Officers, owners</span>
+                                <span className="kx-sub" style={{ fontSize: "11px", color: "#5A6A82" }}>Officers, owners</span>
                               </span>
                               <span
                                 style={{
@@ -1118,7 +1096,7 @@ export default function MainContent() {
                                 ></span>
                                 <span
                                   style={{
-                                    fontSize: "8.5px",
+                                    fontSize: "11px",
                                     fontWeight: "600",
                                     color: "#DC2626",
                                     background: "rgba(229,72,77,.16)",
@@ -1137,7 +1115,7 @@ export default function MainContent() {
                                 display: "flex",
                                 alignItems: "center",
                                 gap: "8px",
-                                height: "24px",
+                                minHeight: "31px",
                                 borderBottom: "1px solid #DCE5F3",
                                 animation: "kr2 17s ease-out infinite",
                               }}
@@ -1151,10 +1129,10 @@ export default function MainContent() {
                                   lineHeight: "1.15",
                                 }}
                               >
-                                <span style={{ fontSize: "9.5px", fontWeight: "600", color: "#0B1736" }}>
+                                <span style={{ fontSize: "11px", fontWeight: "600", color: "#0B1736" }}>
                                   Adverse media
                                 </span>
-                                <span style={{ fontSize: "8px", color: "#64748B" }}>Global news sources</span>
+                                <span className="kx-sub" style={{ fontSize: "11px", color: "#5A6A82" }}>Global news sources</span>
                               </span>
                               <span
                                 style={{
@@ -1181,7 +1159,7 @@ export default function MainContent() {
                                 ></span>
                                 <span
                                   style={{
-                                    fontSize: "8.5px",
+                                    fontSize: "11px",
                                     fontWeight: "600",
                                     color: "#B45309",
                                     background: "rgba(245,158,11,.16)",
@@ -1200,7 +1178,7 @@ export default function MainContent() {
                                 display: "flex",
                                 alignItems: "center",
                                 gap: "8px",
-                                height: "24px",
+                                minHeight: "31px",
                                 borderBottom: "1px solid #DCE5F3",
                                 animation: "kr3 17s ease-out infinite",
                               }}
@@ -1214,10 +1192,10 @@ export default function MainContent() {
                                   lineHeight: "1.15",
                                 }}
                               >
-                                <span style={{ fontSize: "9.5px", fontWeight: "600", color: "#0B1736" }}>
+                                <span style={{ fontSize: "11px", fontWeight: "600", color: "#0B1736" }}>
                                   Litigation
                                 </span>
-                                <span style={{ fontSize: "8px", color: "#64748B" }}>Court records</span>
+                                <span className="kx-sub" style={{ fontSize: "11px", color: "#5A6A82" }}>Court records</span>
                               </span>
                               <span
                                 style={{
@@ -1244,7 +1222,7 @@ export default function MainContent() {
                                 ></span>
                                 <span
                                   style={{
-                                    fontSize: "8.5px",
+                                    fontSize: "11px",
                                     fontWeight: "600",
                                     color: "#B45309",
                                     background: "rgba(245,158,11,.16)",
@@ -1263,7 +1241,7 @@ export default function MainContent() {
                                 display: "flex",
                                 alignItems: "center",
                                 gap: "8px",
-                                height: "24px",
+                                minHeight: "31px",
                                 borderBottom: "1px solid #DCE5F3",
                                 animation: "kr4 17s ease-out infinite",
                               }}
@@ -1277,10 +1255,10 @@ export default function MainContent() {
                                   lineHeight: "1.15",
                                 }}
                               >
-                                <span style={{ fontSize: "9.5px", fontWeight: "600", color: "#0B1736" }}>
+                                <span style={{ fontSize: "11px", fontWeight: "600", color: "#0B1736" }}>
                                   Regulatory
                                 </span>
-                                <span style={{ fontSize: "8px", color: "#64748B" }}>Enforcement actions</span>
+                                <span className="kx-sub" style={{ fontSize: "11px", color: "#5A6A82" }}>Enforcement actions</span>
                               </span>
                               <span
                                 style={{
@@ -1307,7 +1285,7 @@ export default function MainContent() {
                                 ></span>
                                 <span
                                   style={{
-                                    fontSize: "8.5px",
+                                    fontSize: "11px",
                                     fontWeight: "600",
                                     color: "#B45309",
                                     background: "rgba(245,158,11,.16)",
@@ -1326,7 +1304,7 @@ export default function MainContent() {
                                 display: "flex",
                                 alignItems: "center",
                                 gap: "8px",
-                                height: "24px",
+                                minHeight: "31px",
                                 borderBottom: "1px solid #DCE5F3",
                                 animation: "kr5 17s ease-out infinite",
                               }}
@@ -1340,10 +1318,10 @@ export default function MainContent() {
                                   lineHeight: "1.15",
                                 }}
                               >
-                                <span style={{ fontSize: "9.5px", fontWeight: "600", color: "#0B1736" }}>
+                                <span style={{ fontSize: "11px", fontWeight: "600", color: "#0B1736" }}>
                                   Registry &amp; UBO
                                 </span>
-                                <span style={{ fontSize: "8px", color: "#64748B" }}>Ownership chain</span>
+                                <span className="kx-sub" style={{ fontSize: "11px", color: "#5A6A82" }}>Ownership chain</span>
                               </span>
                               <span
                                 style={{
@@ -1370,7 +1348,7 @@ export default function MainContent() {
                                 ></span>
                                 <span
                                   style={{
-                                    fontSize: "8.5px",
+                                    fontSize: "11px",
                                     fontWeight: "600",
                                     color: "#B45309",
                                     background: "rgba(245,158,11,.16)",
@@ -1388,7 +1366,7 @@ export default function MainContent() {
                         </div>
                         <div
                           style={{
-                            fontSize: "9.5px",
+                            fontSize: "11px",
                             lineHeight: "1.45",
                             color: "#334155",
                             borderLeft: "3px solid #E5484D",
@@ -1410,8 +1388,8 @@ export default function MainContent() {
                         border: "1px solid rgba(27,58,107,.16)",
                         borderRadius: "12px",
                         padding: "8px 12px",
-                        fontSize: "10.5px",
-                        color: "#64748B",
+                        fontSize: "11px",
+                        color: "#5A6A82",
                         display: "flex",
                         justifyContent: "space-between",
                         alignItems: "center",
@@ -1424,7 +1402,7 @@ export default function MainContent() {
                           height: "20px",
                           borderRadius: "50%",
                           background: "#DCE5F3",
-                          color: "#64748B",
+                          color: "#5A6A82",
                           display: "flex",
                           alignItems: "center",
                           justifyContent: "center",
@@ -1472,19 +1450,10 @@ export default function MainContent() {
             }}
           >
             <div style={{ display: "flex", flexDirection: "column", gap: "18px", maxWidth: "640px" }}>
-              <h2
-                style={{
-                  margin: "0",
-                  fontSize: "clamp(30px, 6.3vw, 44px)",
-                  lineHeight: "1.08",
-                  fontWeight: "300",
-                  letterSpacing: "-0.03em",
-                  color: "#0B1736",
-                }}
-              >
+              <h2 className="t-sec">
                 Know when the rules change.
               </h2>
-              <p style={{ margin: "0", fontSize: "17px", lineHeight: "1.6", color: "#475569", fontWeight: "300" }}>
+              <p style={{ margin: "0", fontSize: "17px", lineHeight: "1.6", color: "#475569", fontWeight: 400 }}>
                 FATF and EU list updates, new AML legislation and transposition deadlines across 200+ national profiles,
                 mapped on one globe.
               </p>
@@ -1617,7 +1586,7 @@ export default function MainContent() {
                     fontFamily: "var(--font-mono), monospace",
                     fontSize: "11px",
                     letterSpacing: ".14em",
-                    color: "#64748B",
+                    color: "#5A6A82",
                   }}
                 >
                   LATEST CHANGES
@@ -1666,7 +1635,7 @@ export default function MainContent() {
                     style={{
                       fontFamily: "var(--font-mono), monospace",
                       fontSize: "11px",
-                      color: "#64748B",
+                      color: "#5A6A82",
                       whiteSpace: "nowrap",
                     }}
                   >
@@ -1752,7 +1721,7 @@ export default function MainContent() {
                     style={{
                       fontFamily: "var(--font-mono), monospace",
                       fontSize: "11px",
-                      color: "#64748B",
+                      color: "#5A6A82",
                       whiteSpace: "nowrap",
                     }}
                   >
@@ -1826,7 +1795,7 @@ export default function MainContent() {
                     style={{
                       fontFamily: "var(--font-mono), monospace",
                       fontSize: "11px",
-                      color: "#64748B",
+                      color: "#5A6A82",
                       whiteSpace: "nowrap",
                     }}
                   >
@@ -1878,7 +1847,7 @@ export default function MainContent() {
                     style={{
                       fontFamily: "var(--font-mono), monospace",
                       fontSize: "11px",
-                      color: "#64748B",
+                      color: "#5A6A82",
                       whiteSpace: "nowrap",
                     }}
                   >
@@ -1930,7 +1899,7 @@ export default function MainContent() {
                     style={{
                       fontFamily: "var(--font-mono), monospace",
                       fontSize: "11px",
-                      color: "#64748B",
+                      color: "#5A6A82",
                       whiteSpace: "nowrap",
                     }}
                   >
@@ -1965,16 +1934,7 @@ export default function MainContent() {
           style={{ display: "flex", flexDirection: "column", gap: "48px", paddingTop: "clamp(64px, 8.8vw, 110px)", paddingBottom: "clamp(64px, 8.8vw, 110px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "clamp(30px, 6.6vw, 46px)",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#FFFFFF",
-              }}
-            >
+            <h2 className="t-sec t-inv">
               Match the depth to the risk.
             </h2>
           </div>
@@ -2068,16 +2028,7 @@ export default function MainContent() {
             }}
           >
             <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-              <h2
-                style={{
-                  margin: "0",
-                  fontSize: "clamp(30px, 5.7vw, 40px)",
-                  lineHeight: "1.1",
-                  fontWeight: "300",
-                  letterSpacing: "-0.03em",
-                  color: "#0B1736",
-                }}
-              >
+              <h2 className="t-sec">
                 Built for regulated industries.
               </h2>
             </div>
@@ -2100,7 +2051,7 @@ export default function MainContent() {
               }}
             >
               <span style={{ color: "#0B1736", fontSize: "16.5px" }}>Banks &amp; financial institutions</span>
-              <span style={{ color: "#64748B", fontSize: "14px" }}>KYC, KYB and EDD at scale →</span>
+              <span style={{ color: "#5A6A82", fontSize: "14px" }}>KYC, KYB and EDD at scale →</span>
             </a>
             <a
               href="/industries/private-equity"
@@ -2116,7 +2067,7 @@ export default function MainContent() {
               }}
             >
               <span style={{ color: "#0B1736", fontSize: "16.5px" }}>Private equity &amp; venture capital</span>
-              <span style={{ color: "#64748B", fontSize: "14px" }}>Deal, founder and LP checks →</span>
+              <span style={{ color: "#5A6A82", fontSize: "14px" }}>Deal, founder and LP checks →</span>
             </a>
             <a
               href="/industries/law-firms"
@@ -2132,7 +2083,7 @@ export default function MainContent() {
               }}
             >
               <span style={{ color: "#0B1736", fontSize: "16.5px" }}>Law firms &amp; professional services</span>
-              <span style={{ color: "#64748B", fontSize: "14px" }}>Client intake and counterparties →</span>
+              <span style={{ color: "#5A6A82", fontSize: "14px" }}>Client intake and counterparties →</span>
             </a>
             <a
               href="/industries/corporates"
@@ -2148,7 +2099,7 @@ export default function MainContent() {
               }}
             >
               <span style={{ color: "#0B1736", fontSize: "16.5px" }}>Corporates &amp; procurement</span>
-              <span style={{ color: "#64748B", fontSize: "14px" }}>Third-party and supplier risk →</span>
+              <span style={{ color: "#5A6A82", fontSize: "14px" }}>Third-party and supplier risk →</span>
             </a>
             <a
               href="/industries/risk-consultancies"
@@ -2164,7 +2115,7 @@ export default function MainContent() {
               }}
             >
               <span style={{ color: "#0B1736", fontSize: "16.5px" }}>Risk &amp; advisory consultancies</span>
-              <span style={{ color: "#64748B", fontSize: "14px" }}>Investigations at scale →</span>
+              <span style={{ color: "#5A6A82", fontSize: "14px" }}>Investigations at scale →</span>
             </a>
             <a
               href="/industries/fintech"
@@ -2180,7 +2131,7 @@ export default function MainContent() {
               }}
             >
               <span style={{ color: "#0B1736", fontSize: "16.5px" }}>Fintech &amp; payments</span>
-              <span style={{ color: "#64748B", fontSize: "14px" }}>Merchant KYB and onboarding →</span>
+              <span style={{ color: "#5A6A82", fontSize: "14px" }}>Merchant KYB and onboarding →</span>
             </a>
             <a
               href="/industries/crypto"
@@ -2196,7 +2147,7 @@ export default function MainContent() {
               }}
             >
               <span style={{ color: "#0B1736", fontSize: "16.5px" }}>Crypto &amp; digital assets</span>
-              <span style={{ color: "#64748B", fontSize: "14px" }}>VASP and counterparty checks →</span>
+              <span style={{ color: "#5A6A82", fontSize: "14px" }}>VASP and counterparty checks →</span>
             </a>
             <a
               href="/industries/family-offices"
@@ -2212,7 +2163,7 @@ export default function MainContent() {
               }}
             >
               <span style={{ color: "#0B1736", fontSize: "16.5px" }}>Family offices &amp; wealth management</span>
-              <span style={{ color: "#64748B", fontSize: "14px" }}>Discreet background research →</span>
+              <span style={{ color: "#5A6A82", fontSize: "14px" }}>Discreet background research →</span>
             </a>
           </div>
         </div>
@@ -2220,8 +2171,8 @@ export default function MainContent() {
       <section id="global" className="alt" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
         <div className="wrap split2" style={{ paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}>
           <div style={{ display: "flex", flexDirection: "column", gap: "18px", alignItems: "flex-start" }}>
-            <span className="eyebrow">Global research</span>
-            <h2 style={{ margin: "0", fontSize: "clamp(30px, 6.3vw, 44px)", lineHeight: "1.08", fontWeight: "400", letterSpacing: "-0.035em", color: "#0B1736" }}>
+            
+            <h2 className="t-sec">
               US-registered.
               <br />
               <span style={{ color: "#2457E8" }}>Researching worldwide.</span>
@@ -2275,50 +2226,20 @@ export default function MainContent() {
           className="wrap"
           style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "24px", textAlign: "center" }}
         >
-          <h2
-            style={{
-              margin: "0",
-              fontSize: "clamp(36px, 8.0vw, 56px)",
-              lineHeight: "1.05",
-              fontWeight: "300",
-              letterSpacing: "-0.035em",
-              color: "#0B1736",
-            }}
-          >
+          <h2 className="t-cta">
             See Clarytas on{" "}
             <span className="shine" style={{ fontWeight: "500" }}>
               your own subject.
             </span>
           </h2>
-          <span style={{ fontSize: "17px", color: "#475569", fontWeight: "300" }}>
+          <span style={{ fontSize: "17px", color: "#475569", fontWeight: 400 }}>
             A live walkthrough with our team.
           </span>
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center", marginTop: "8px" }}>
-            <a
-              href="/contact/"
-              style={{
-                background: "#0B1736",
-                color: "#FFFFFF",
-                fontSize: "15px",
-                fontWeight: "600",
-                padding: "15px 28px",
-                borderRadius: "999px",
-                boxShadow: "0 0 40px rgba(143,182,255,.4)",
-              }}
-            >
+            <a href="/contact/" className="btn-primary">
               Request a demo
             </a>
-            <a
-              href="mailto:office@clarytas.com"
-              style={{
-                border: "1px solid rgba(27,58,107,.25)",
-                color: "#0B1736",
-                fontSize: "15px",
-                fontWeight: "500",
-                padding: "14px 28px",
-                borderRadius: "999px",
-              }}
-            >
+            <a href="mailto:office@clarytas.com" className="btn-ghost">
               Email us
             </a>
           </div>

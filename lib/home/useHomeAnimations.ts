@@ -162,10 +162,10 @@ const stepBase: CSSProperties = {
   borderRadius: "14px",
   cursor: "pointer",
   fontFamily: "inherit",
-  transition: "background .4s, border-color .4s, opacity .4s",
+  transition: "background .4s, border-color .4s",
 };
-const stepOn: CSSProperties = { ...stepBase, background: "rgba(14,165,200,.07)", border: "1px solid rgba(14,165,200,.55)", boxShadow: "0 0 0 3px rgba(14,165,200,.08)", opacity: 1 };
-const stepOff: CSSProperties = { ...stepBase, background: "#FFFFFF", border: "1px solid rgba(27,58,107,.12)", opacity: 0.62 };
+const stepOn: CSSProperties = { ...stepBase, background: "rgba(14,165,200,.07)", border: "1px solid rgba(14,165,200,.55)", boxShadow: "0 0 0 3px rgba(14,165,200,.08)" };
+const stepOff: CSSProperties = { ...stepBase, background: "#FFFFFF", border: "1px solid rgba(27,58,107,.12)" };
 
 export function useHomeAnimations() {
   const [rwPaused, setRwPaused] = useState(false);

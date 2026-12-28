@@ -77,7 +77,7 @@ function Block({ s }: { s: Section }) {
           <div className="ip-lists" style={{ ["--cols" as string]: Math.min(3, s.items.length) }}>
             {s.items.map((l) => (
               <div key={l.title} className="ip-list">
-                <h3>{l.title}</h3>
+                {s.title ? <h3 className="ip-h3">{l.title}</h3> : <h2 className="ip-h3">{l.title}</h2>}
                 <ul>{l.points.map((p) => <li key={p}>{rich(p)}</li>)}</ul>
               </div>
             ))}
@@ -89,7 +89,7 @@ function Block({ s }: { s: Section }) {
         <div className="ip-block ip-texts">
           {s.items.map((t) => (
             <div key={t.title} className="ip-text">
-              <h3>{t.title}</h3>
+              <h2 className="ip-h3">{t.title}</h2>
               <p>{rich(t.text)}</p>
             </div>
           ))}
@@ -160,7 +160,7 @@ function Block({ s }: { s: Section }) {
             {s.items.map((c) => (
               <article key={c.title} className="ip-case">
                 <span className="eyebrow">{c.tag}</span>
-                <h3>{c.title}</h3>
+                <h2>{c.title}</h2>
                 <dl>
                   <dt>Challenge</dt><dd>{c.challenge}</dd>
                   <dt>How Claire helps</dt><dd>{c.help}</dd>
@@ -214,7 +214,6 @@ export default function InfoPage({ page, children }: { page: Info; children?: Re
         <div className="gridbg" aria-hidden="true" style={{ position: "absolute", inset: 0 }} />
         <div className="wrap ip-hero-in" data-panel={page.panel ? "1" : "0"}>
           <div className="ip-hero-text">
-            <span className="eyebrow">{page.eyebrow}</span>
             <h1>{page.h1}</h1>
             <p>{rich(page.lead)}</p>
             <div className="ip-actions noprint">

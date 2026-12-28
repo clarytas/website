@@ -20,16 +20,7 @@ export default function IndCryptoContent() {
         ></div>
         <div className="wrap" style={{ display: "flex", flexWrap: "wrap", gap: "56px", alignItems: "center" }}>
           <div style={{ flex: "1 1 520px", display: "flex", flexDirection: "column", gap: "24px" }}>
-            <h1
-              style={{
-                margin: "0",
-                fontWeight: "300",
-                fontSize: "clamp(36px, 7.7vw, 54px)",
-                lineHeight: "1.06",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-              }}
-            >
+            <h1 className="t-page">
               Due diligence for crypto exchanges and digital asset firms
             </h1>
             <p
@@ -39,7 +30,7 @@ export default function IndCryptoContent() {
                 lineHeight: "1.6",
                 color: "#475569",
                 maxWidth: "640px",
-                fontWeight: "300",
+                fontWeight: 400,
               }}
             >
               Clarytas helps crypto-asset service providers check customers, counterparties and other VASPs against
@@ -47,31 +38,10 @@ export default function IndCryptoContent() {
               list, partner or transfer.
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
-              <a
-                href="/contact/"
-                style={{
-                  background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
-                  color: "#FFFFFF",
-                  fontSize: "15px",
-                  fontWeight: "600",
-                  padding: "15px 26px",
-                  borderRadius: "999px",
-                  boxShadow: "0 8px 30px rgba(31,91,255,.45)",
-                }}
-              >
+              <a href="/contact/" className="btn-primary">
                 Request a demo
               </a>
-              <a
-                href="/platform"
-                style={{
-                  border: "1px solid rgba(27,58,107,.25)",
-                  color: "#0B1736",
-                  fontSize: "15px",
-                  fontWeight: "500",
-                  padding: "14px 26px",
-                  borderRadius: "999px",
-                }}
-              >
+              <a href="/platform" className="btn-ghost">
                 Explore the platform
               </a>
             </div>
@@ -96,7 +66,7 @@ export default function IndCryptoContent() {
                 <img src="/brand/clarytas-mark.png" alt="" style={{ width: "30px", height: "30px" }} />
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
                   <b style={{ fontWeight: "600", fontSize: "16px", color: "#0B1736" }}>One run, many sources</b>
-                  <span style={{ fontSize: "13px", color: "#64748B" }}>VASP and counterparty checks</span>
+                  <span style={{ fontSize: "13px", color: "#5A6A82" }}>VASP and counterparty checks</span>
                 </span>
               </div>
               <div
@@ -126,7 +96,7 @@ export default function IndCryptoContent() {
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
                   <span style={{ fontSize: "15px", color: "#0B1736" }}>Sanctions</span>
-                  <span style={{ fontSize: "13px", color: "#64748B" }}>OFAC · EU · UK · UN</span>
+                  <span style={{ fontSize: "13px", color: "#5A6A82" }}>OFAC · EU · UK · UN</span>
                 </span>
                 <span
                   className="dot"
@@ -168,7 +138,7 @@ export default function IndCryptoContent() {
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
                   <span style={{ fontSize: "15px", color: "#0B1736" }}>PEP</span>
-                  <span style={{ fontSize: "13px", color: "#64748B" }}>Officials and relatives</span>
+                  <span style={{ fontSize: "13px", color: "#5A6A82" }}>Officials and relatives</span>
                 </span>
                 <span
                   className="dot"
@@ -210,7 +180,7 @@ export default function IndCryptoContent() {
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
                   <span style={{ fontSize: "15px", color: "#0B1736" }}>Adverse media</span>
-                  <span style={{ fontSize: "13px", color: "#64748B" }}>Global news sources</span>
+                  <span style={{ fontSize: "13px", color: "#5A6A82" }}>Global news sources</span>
                 </span>
                 <span
                   className="dot"
@@ -252,7 +222,7 @@ export default function IndCryptoContent() {
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
                   <span style={{ fontSize: "15px", color: "#0B1736" }}>Litigation</span>
-                  <span style={{ fontSize: "13px", color: "#64748B" }}>Court records</span>
+                  <span style={{ fontSize: "13px", color: "#5A6A82" }}>Court records</span>
                 </span>
                 <span
                   className="dot"
@@ -294,7 +264,7 @@ export default function IndCryptoContent() {
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
                   <span style={{ fontSize: "15px", color: "#0B1736" }}>Registry &amp; UBO</span>
-                  <span style={{ fontSize: "13px", color: "#64748B" }}>Ownership chain</span>
+                  <span style={{ fontSize: "13px", color: "#5A6A82" }}>Ownership chain</span>
                 </span>
                 <span
                   className="dot"
@@ -336,7 +306,7 @@ export default function IndCryptoContent() {
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
                   <span style={{ fontSize: "15px", color: "#0B1736" }}>Regulatory</span>
-                  <span style={{ fontSize: "13px", color: "#64748B" }}>Enforcement and licenses</span>
+                  <span style={{ fontSize: "13px", color: "#5A6A82" }}>Enforcement and licenses</span>
                 </span>
                 <span
                   className="dot"
@@ -374,17 +344,7 @@ export default function IndCryptoContent() {
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "clamp(30px, 5.7vw, 40px)",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               What makes due diligence hard in crypto
             </h2>
           </div>
@@ -455,17 +415,7 @@ export default function IndCryptoContent() {
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "clamp(30px, 5.7vw, 40px)",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               AI does the searching. Analysts confirm what matters.
             </h2>
           </div>
@@ -555,17 +505,7 @@ export default function IndCryptoContent() {
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "clamp(30px, 5.7vw, 40px)",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               Where crypto &amp; digital assets use Clarytas
             </h2>
           </div>
@@ -651,17 +591,7 @@ export default function IndCryptoContent() {
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "clamp(30px, 5.7vw, 40px)",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               Questions we hear most
             </h2>
           </div>
@@ -676,17 +606,7 @@ export default function IndCryptoContent() {
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "clamp(30px, 5.7vw, 40px)",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               Other industries
             </h2>
           </div>
@@ -787,17 +707,7 @@ export default function IndCryptoContent() {
           className="wrap"
           style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: "22px" }}
         >
-          <h2
-            style={{
-              margin: "0",
-              fontSize: "clamp(30px, 6.6vw, 46px)",
-              lineHeight: "1.08",
-              fontWeight: "300",
-              letterSpacing: "-0.03em",
-              color: "#0B1736",
-              maxWidth: "760px",
-            }}
-          >
+          <h2 className="t-sec">
             Ready to see it on your own subjects?
           </h2>
           <p
@@ -807,37 +717,16 @@ export default function IndCryptoContent() {
               color: "#475569",
               maxWidth: "600px",
               lineHeight: "1.6",
-              fontWeight: "300",
+              fontWeight: 400,
             }}
           >
             Tell us what you screen today. We will set up a demo on real cases from your industry.
           </p>
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center" }}>
-            <a
-              href="/contact/"
-              style={{
-                background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
-                color: "#FFFFFF",
-                fontSize: "15px",
-                fontWeight: "600",
-                padding: "15px 26px",
-                borderRadius: "999px",
-                boxShadow: "0 8px 30px rgba(31,91,255,.45)",
-              }}
-            >
+            <a href="/contact/" className="btn-primary">
               Request a demo
             </a>
-            <a
-              href="/contact/"
-              style={{
-                border: "1px solid rgba(27,58,107,.25)",
-                color: "#0B1736",
-                fontSize: "15px",
-                fontWeight: "500",
-                padding: "14px 26px",
-                borderRadius: "999px",
-              }}
-            >
+            <a href="/contact/" className="btn-ghost">
               Talk to our team
             </a>
           </div>

@@ -63,21 +63,21 @@ export default function DocPage({ doc, kind }: { doc: Doc; kind: "article" | "te
     <article style={{ position: "relative" }}>
       <div className="gridbg" style={{ position: "absolute", inset: 0, height: "520px", zIndex: -1 }} aria-hidden="true" />
       <div className="orb" style={{ width: "520px", height: "520px", right: "-160px", top: "-140px", background: "rgba(31,91,255,.28)", zIndex: -1 }} aria-hidden="true" />
-      <div className="wrap" style={{ maxWidth: "860px", paddingTop: "64px", paddingBottom: "96px" }}>
+      <div className="wrap" style={{ maxWidth: "704px", paddingTop: "64px", paddingBottom: "96px" }}>
         
-        <h1 style={{ margin: 0, fontWeight: 300, fontSize: "clamp(34px, 5vw, 52px)", lineHeight: 1.08, letterSpacing: "-0.03em", color: "#0B1736" }}>{doc.title}</h1>
+        <h1 className="t-page">{doc.title}</h1>
         {doc.description && (
-          <p style={{ margin: "20px 0 0", fontSize: "19px", lineHeight: 1.6, color: "#475569", fontWeight: 300 }}>{doc.description}</p>
+          <p style={{ margin: "20px 0 0", fontSize: "19px", lineHeight: 1.6, color: "#475569", fontWeight: 400 }}>{doc.description}</p>
         )}
         {kind === "article" && (
-          <p style={{ margin: "22px 0 0", fontFamily: "var(--font-mono), monospace", fontSize: "12.5px", color: "#64748B" }}>
+          <p style={{ margin: "22px 0 0", fontFamily: "var(--font-mono), monospace", fontSize: "12.5px", color: "#5A6A82" }}>
             {doc.author ? `${doc.author.toUpperCase()} · ` : ""}
             {formatDate(doc.date)}
             {doc.updated && doc.updated !== doc.date ? ` · UPDATED ${formatDate(doc.updated)}` : ""} · {doc.readingMinutes} MIN READ
           </p>
         )}
         {kind === "term" && doc.updated && (
-          <p style={{ margin: "22px 0 0", fontFamily: "var(--font-mono), monospace", fontSize: "12.5px", color: "#64748B" }}>LAST REVIEWED {formatDate(doc.updated)}</p>
+          <p style={{ margin: "22px 0 0", fontFamily: "var(--font-mono), monospace", fontSize: "12.5px", color: "#5A6A82" }}>LAST REVIEWED {formatDate(doc.updated)}</p>
         )}
         {doc.image && <img src={doc.image} alt={doc.imageAlt || ""} style={{ width: "100%", borderRadius: "18px", marginTop: "36px", display: "block" }} />}
         <div className="prose" style={{ marginTop: "40px" }} dangerouslySetInnerHTML={{ __html: doc.html }} />
@@ -111,10 +111,10 @@ export default function DocPage({ doc, kind }: { doc: Doc; kind: "article" | "te
             </span>
           )}
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
-            <Link href="/contact/" style={{ background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)", color: "#FFFFFF", fontSize: "15px", fontWeight: 600, padding: "13px 24px", borderRadius: "999px" }}>
+            <Link href="/contact/" className="btn-primary">
               Request a demo
             </Link>
-            <Link href={`${base}/`} style={{ border: "1px solid rgba(27,58,107,.25)", color: "#0B1736", fontSize: "15px", fontWeight: 500, padding: "12px 24px", borderRadius: "999px" }}>
+            <Link href={`${base}/`} className="btn-ghost">
               {kind === "article" ? "More articles" : "All terms"}
             </Link>
           </div>

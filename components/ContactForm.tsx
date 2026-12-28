@@ -87,7 +87,7 @@ export default function ContactForm() {
           <input id="c-company" name="company" type="text" className="fi" autoComplete="organization" required maxLength={160} />
         </div>
         <div style={field}>
-          <label htmlFor="c-role" style={label}>Job title <span style={{ color: "#64748B" }}>(optional)</span></label>
+          <label htmlFor="c-role" style={label}>Job title <span style={{ color: "#5A6A82" }}>(optional)</span></label>
           <input id="c-role" name="role" type="text" className="fi" autoComplete="organization-title" maxLength={120} />
         </div>
       </div>
@@ -121,18 +121,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={state === "sending"}
-        style={{
-          alignSelf: "flex-start",
-          background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
-          color: "#FFFFFF",
-          font: "600 15px var(--font-inter), system-ui, sans-serif",
-          padding: "15px 28px",
-          borderRadius: "999px",
-          border: 0,
-          cursor: state === "sending" ? "wait" : "pointer",
-          opacity: state === "sending" ? 0.7 : 1,
-          boxShadow: "0 8px 30px rgba(31,91,255,.45)",
-        }}
+        className="btn-primary"
       >
         {state === "sending" ? "Sending…" : "Send message"}
       </button>
