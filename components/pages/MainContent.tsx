@@ -2235,7 +2235,7 @@ export default function MainContent() {
           <div className="panel" role="table" aria-label="Research network">
             <div className="panel-head">Research network</div>
             {[
-              ["Registered in", "Delaware, US"],
+              ["Registered in", "United States"],
               ["Languages", "More than 50"],
               ["Reach", "International"],
               ["Local research", "Collaborators who know the sources"],

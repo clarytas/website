@@ -7,7 +7,7 @@ export const SITE = {
   tagline: "AI-powered due diligence and compliance screening, backed by certified analysts.",
   description:
     "Clarytas screens companies and people against sanctions, PEP, adverse media, litigation, corporate registry and UBO data in one run. Material findings link to their sources, and certified analyst review is available.",
-  country: "US-registered (Delaware)",
+  country: "US-registered",
   legalName: "Clarytas LLC",
   linkedin: "https://www.linkedin.com/company/clarytas",
   academy: "https://academiaosint.ro",

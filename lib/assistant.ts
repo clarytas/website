@@ -115,7 +115,7 @@ export const QA: QAItem[] = [
   },
   {
     q: "Where is Clarytas based?",
-    a: "Clarytas is US-registered (Delaware) and works with collaborators internationally, in more than 50 languages.",
+    a: "Clarytas is US-registered and works with collaborators internationally, in more than 50 languages.",
     link: "About Clarytas",
     href: "/about/",
     keys: ["based", "located", "location", "office", "headquarter", "where are you", "your address"],

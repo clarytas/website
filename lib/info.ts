@@ -773,16 +773,16 @@ export const INFO: Info[] = [
     path: "/global-research",
     menu: "Global research",
     title: "Global Due Diligence Research in 50+ Languages | Clarytas",
-    description: "Clarytas is US-registered (Delaware) and works with a large international network of collaborators who research in more than 50 languages.",
+    description: "Clarytas is US-registered and works with a large international network of collaborators who research in more than 50 languages.",
     eyebrow: "Global research",
     h1: "International diligence. Local context.",
-    lead: "Clarytas is US-registered (Delaware). Our AI searches worldwide, and a large network of collaborators brings local knowledge in more than 50 languages.",
+    lead: "Clarytas is US-registered. Our AI searches worldwide, and a large network of collaborators brings local knowledge in more than 50 languages.",
     cta: { label: "Discuss a case", href: ask("investigation") },
     cta2: { label: "See data coverage", href: "/platform/data-coverage/" },
     panel: {
       title: "Research network",
       rows: [
-        ["Registered in", "Delaware, US"],
+        ["Registered in", "United States"],
         ["Languages", "More than 50"],
         ["Reach", "International"],
         ["Local research", "Collaborators who know the sources"],
@@ -818,7 +818,7 @@ export const INFO: Info[] = [
         type: "faq",
         title: "Common questions",
         items: [
-          { q: "Where is Clarytas based?", a: "Clarytas is registered in Delaware, US. We work with clients and collaborators internationally." },
+          { q: "Where is Clarytas based?", a: "Clarytas is registered in the United States. We work with clients and collaborators internationally." },
           { q: "Which languages can you research in?", a: "Our collaborators cover more than 50 languages. Tell us which ones your case needs and we will confirm availability." },
           { q: "Can you work in a country with few public records?", a: "Often, yes, with analyst-led research. We say before starting what is likely to be available, and the report states what could not be confirmed." },
         ],
