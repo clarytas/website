@@ -16,7 +16,7 @@ export default function PostCard({ post }: { post: Doc }) {
           <span>{post.category || "Insights"}</span>
         </div>
       )}
-      <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#64748B" }}>
+      <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: "12px", color: "#5A6A82" }}>
         {(post.category || "Insights").toUpperCase()} · {formatDate(post.date)}
       </span>
       <span style={{ color: "#0B1736", fontSize: "17px", lineHeight: 1.4 }}>{post.title}</span>

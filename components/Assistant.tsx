@@ -96,7 +96,7 @@ export default function Assistant() {
             </span>
             <span style={{ display: "flex", flexDirection: "column", lineHeight: 1.25 }}>
               <b style={{ fontSize: "14.5px", fontWeight: 600 }}>Ask Clarytas</b>
-              <span style={{ fontSize: "12px", color: "#64748B" }}>Preset answers · for anything else, write to us</span>
+              <span style={{ fontSize: "12px", color: "#5A6A82" }}>Preset answers · for anything else, write to us</span>
             </span>
             <button
               onClick={() => setOpen(false)}

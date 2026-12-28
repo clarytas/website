@@ -17,8 +17,8 @@ export default function Page() {
       <div className="gridbg" style={{ position: "absolute", inset: 0, height: "520px", zIndex: -1 }} aria-hidden="true" />
       <div className="wrap" style={{ display: "flex", flexDirection: "column", gap: "40px" }}>
         <div style={{ display: "flex", flexDirection: "column", gap: "20px", maxWidth: "760px" }}>
-          <h1 style={{ margin: 0, fontWeight: 300, fontSize: "54px", lineHeight: 1.06, letterSpacing: "-0.03em", color: "#0B1736" }}>Due diligence glossary</h1>
-          <p style={{ margin: 0, fontSize: "18px", lineHeight: 1.6, color: "#475569", fontWeight: 300 }}>
+          <h1 className="t-page">Due diligence glossary</h1>
+          <p style={{ margin: 0, fontSize: "18px", lineHeight: 1.6, color: "#475569", fontWeight: 400 }}>
             Short, sourced definitions of the terms compliance teams and investigators use every day.
           </p>
         </div>

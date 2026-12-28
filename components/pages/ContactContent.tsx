@@ -20,19 +20,10 @@ export default function ContactContent() {
         ></div>
         <div className="wrap" style={{ display: "flex", flexWrap: "wrap", gap: "56px", alignItems: "flex-start" }}>
           <div style={{ flex: "1 1 420px", display: "flex", flexDirection: "column", gap: "24px" }}>
-            <h1
-              style={{
-                margin: "0",
-                fontWeight: "300",
-                fontSize: "clamp(36px, 7.7vw, 54px)",
-                lineHeight: "1.06",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-              }}
-            >
+            <h1 className="t-page">
               Talk to Clarytas
             </h1>
-            <p style={{ margin: "0", fontSize: "18px", lineHeight: "1.6", color: "#475569", fontWeight: "300" }}>
+            <p style={{ margin: "0", fontSize: "18px", lineHeight: "1.6", color: "#475569", fontWeight: 400 }}>
               Request a demo, ask about pricing or tell us about a case. Leave your details and we will get back to you.
             </p>
             <ul
@@ -94,7 +85,7 @@ export default function ContactContent() {
                 </span>
               </li>
             </ul>
-            <p style={{ margin: "0", fontSize: "15px", color: "#64748B" }}>
+            <p style={{ margin: "0", fontSize: "15px", color: "#5A6A82" }}>
               Prefer email? Write to office@clarytas.com.
             </p>
           </div>

@@ -24,16 +24,7 @@ export default function PartnersContent() {
         ></div>
         <div className="wrap" style={{ display: "flex", flexWrap: "wrap", gap: "56px", alignItems: "center" }}>
           <div style={{ flex: "1 1 520px", display: "flex", flexDirection: "column", gap: "24px" }}>
-            <h1
-              style={{
-                margin: "0",
-                fontWeight: "300",
-                fontSize: "clamp(36px, 7.7vw, 54px)",
-                lineHeight: "1.06",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-              }}
-            >
+            <h1 className="t-page">
               Grow with Clarytas
             </h1>
             <p
@@ -43,38 +34,17 @@ export default function PartnersContent() {
                 lineHeight: "1.6",
                 color: "#475569",
                 maxWidth: "640px",
-                fontWeight: "300",
+                fontWeight: 400,
               }}
             >
               Your clients already need due diligence. Refer them, resell our reports under your own brand or build screening
               into your product, with support from our team.
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
-              <a
-                href="#apply"
-                style={{
-                  background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
-                  color: "#FFFFFF",
-                  fontSize: "15px",
-                  fontWeight: "600",
-                  padding: "15px 26px",
-                  borderRadius: "999px",
-                  boxShadow: "0 8px 30px rgba(31,91,255,.45)",
-                }}
-              >
+              <a href="#apply" className="btn-primary">
                 Become a partner
               </a>
-              <a
-                href="#programs"
-                style={{
-                  border: "1px solid rgba(27,58,107,.25)",
-                  color: "#0B1736",
-                  fontSize: "15px",
-                  fontWeight: "500",
-                  padding: "14px 26px",
-                  borderRadius: "999px",
-                }}
-              >
+              <a href="#programs" className="btn-ghost">
                 See the programs
               </a>
             </div>
@@ -97,17 +67,7 @@ export default function PartnersContent() {
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "clamp(30px, 5.7vw, 40px)",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               Four ways to partner
             </h2>
           </div>
@@ -120,17 +80,7 @@ export default function PartnersContent() {
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "clamp(30px, 5.7vw, 40px)",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               What every partner gets
             </h2>
           </div>
@@ -178,17 +128,7 @@ export default function PartnersContent() {
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "clamp(30px, 5.7vw, 40px)",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               From first call to first client
             </h2>
           </div>
@@ -198,7 +138,7 @@ export default function PartnersContent() {
       <section id="apply" className="alt" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
         <div className="wrap pa" style={{ paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}>
           <div>
-            <h2 style={{ margin: "0", fontSize: "clamp(30px, 5.7vw, 40px)", lineHeight: "1.1", fontWeight: "300", letterSpacing: "-0.03em", color: "#0B1736" }}>
+            <h2 className="t-sec">
               Become a partner
             </h2>
             <p style={{ margin: "16px 0 0", fontSize: "17px", lineHeight: "1.6", color: "#475569" }}>
@@ -214,17 +154,7 @@ export default function PartnersContent() {
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "clamp(30px, 5.7vw, 40px)",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               Partner questions
             </h2>
           </div>

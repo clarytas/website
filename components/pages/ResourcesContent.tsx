@@ -19,16 +19,7 @@ export default function ResourcesContent({ insights }: { insights: React.ReactNo
         ></div>
         <div className="wrap" style={{ display: "flex", flexWrap: "wrap", gap: "56px", alignItems: "center" }}>
           <div style={{ flex: "1 1 520px", display: "flex", flexDirection: "column", gap: "24px" }}>
-            <h1
-              style={{
-                margin: "0",
-                fontWeight: "300",
-                fontSize: "clamp(36px, 7.7vw, 54px)",
-                lineHeight: "1.06",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-              }}
-            >
+            <h1 className="t-page">
               Learn, test and train
             </h1>
             <p
@@ -38,37 +29,16 @@ export default function ResourcesContent({ insights }: { insights: React.ReactNo
                 lineHeight: "1.6",
                 color: "#475569",
                 maxWidth: "640px",
-                fontWeight: "300",
+                fontWeight: 400,
               }}
             >
               Free tools, training and analysis for compliance teams and investigators.
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
-              <a
-                href="/resources/toolkit/"
-                style={{
-                  background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
-                  color: "#FFFFFF",
-                  fontSize: "15px",
-                  fontWeight: "600",
-                  padding: "15px 26px",
-                  borderRadius: "999px",
-                  boxShadow: "0 8px 30px rgba(31,91,255,.45)",
-                }}
-              >
+              <a href="/resources/toolkit/" className="btn-primary">
                 Get the toolkit
               </a>
-              <a
-                href="https://academiaosint.ro"
-                style={{
-                  border: "1px solid rgba(27,58,107,.25)",
-                  color: "#0B1736",
-                  fontSize: "15px",
-                  fontWeight: "500",
-                  padding: "14px 26px",
-                  borderRadius: "999px",
-                }}
-              >
+              <a href="https://academiaosint.ro" className="btn-ghost">
                 Visit Academia OSINT
               </a>
             </div>
@@ -81,17 +51,7 @@ export default function ResourcesContent({ insights }: { insights: React.ReactNo
           style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "clamp(30px, 5.7vw, 40px)",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#0B1736",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               Resources
             </h2>
           </div>
@@ -220,17 +180,7 @@ export default function ResourcesContent({ insights }: { insights: React.ReactNo
           className="wrap"
           style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: "22px" }}
         >
-          <h2
-            style={{
-              margin: "0",
-              fontSize: "clamp(30px, 6.6vw, 46px)",
-              lineHeight: "1.08",
-              fontWeight: "300",
-              letterSpacing: "-0.03em",
-              color: "#0B1736",
-              maxWidth: "760px",
-            }}
-          >
+          <h2 className="t-sec">
             Ready to see it on your own subjects?
           </h2>
           <p
@@ -240,37 +190,16 @@ export default function ResourcesContent({ insights }: { insights: React.ReactNo
               color: "#475569",
               maxWidth: "600px",
               lineHeight: "1.6",
-              fontWeight: "300",
+              fontWeight: 400,
             }}
           >
             Tell us what you screen today. We will set up a demo on real cases from your industry.
           </p>
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center" }}>
-            <a
-              href="/contact/"
-              style={{
-                background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
-                color: "#FFFFFF",
-                fontSize: "15px",
-                fontWeight: "600",
-                padding: "15px 26px",
-                borderRadius: "999px",
-                boxShadow: "0 8px 30px rgba(31,91,255,.45)",
-              }}
-            >
+            <a href="/contact/" className="btn-primary">
               Request a demo
             </a>
-            <a
-              href="/contact/"
-              style={{
-                border: "1px solid rgba(27,58,107,.25)",
-                color: "#0B1736",
-                fontSize: "15px",
-                fontWeight: "500",
-                padding: "14px 26px",
-                borderRadius: "999px",
-              }}
-            >
+            <a href="/contact/" className="btn-ghost">
               Talk to our team
             </a>
           </div>
