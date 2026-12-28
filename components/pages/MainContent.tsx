@@ -68,7 +68,7 @@ export default function MainContent() {
                 } as React.CSSProperties
               }
             >
-              Investigate people and companies before you do business with them. Our AI queries litigation, corporate,
+              Investigate people and companies before you do business with them. Our agentic AI queries litigation, corporate,
               sanctions and regulatory records directly. Add certified analyst review when a decision needs it.
             </p>
             <div
