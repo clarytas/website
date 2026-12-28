@@ -1,9 +1,12 @@
 import { LOGOS } from "@/lib/logos";
 
+// One row must be wider than the widest screen, otherwise the band shows a gap before it starts again.
+const REPEAT = 6;
+
 function Row({ hidden }: { hidden?: boolean }) {
   return (
     <ul className="lm-row" aria-hidden={hidden ? "true" : undefined}>
-      {[...LOGOS, ...LOGOS].map((l, i) => (
+      {Array.from({ length: REPEAT }, () => LOGOS).flat().map((l, i) => (
         <li key={i} aria-hidden={i >= LOGOS.length ? "true" : undefined}>
           {l.logo ? (
             // eslint-disable-next-line @next/next/no-img-element

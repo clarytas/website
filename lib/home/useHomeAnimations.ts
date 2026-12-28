@@ -1,9 +1,9 @@
 "use client";
-// Canvas animations on the homepage: the fingerprint scan in the hero and the two globes
+// Canvas animations on the homepage: the landscape in the hero and the two globes
 // (small globe in the platform tour, big globe in "Regulatory Map & Watch").
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
 import { REG_STEPS, BASE_RISK } from "./regwatch";
-import { startScene } from "./heroScene";
+import { startScene } from "./heroRelief";
 
 type Country = { n: string; rings: Float32Array[] };
 const D = Math.PI / 180;
@@ -168,13 +168,12 @@ const stepOn: CSSProperties = { ...stepBase, background: "rgba(14,165,200,.07)",
 const stepOff: CSSProperties = { ...stepBase, background: "#FFFFFF", border: "1px solid rgba(27,58,107,.12)", opacity: 0.62 };
 
 export function useHomeAnimations() {
-  const [fpPaused, setFpPaused] = useState(false);
   const [rwPaused, setRwPaused] = useState(false);
   const [rwStep, setRwStep] = useState(0);
-  const fp = useRef<HTMLCanvasElement | null>(null);
+  const hero = useRef<HTMLCanvasElement | null>(null);
+  const heroRoutes = useRef<HTMLCanvasElement | null>(null);
   const rgBig = useRef<HTMLCanvasElement | null>(null);
-  const st = useRef({ fpPaused: false, rwPaused: false, rwStep: 0, rwT0: 0, reduce: false });
-  st.current.fpPaused = fpPaused;
+  const st = useRef({ rwPaused: false, rwStep: 0, rwT0: 0, reduce: false });
   st.current.rwPaused = rwPaused;
   st.current.rwStep = rwStep;
 
@@ -182,10 +181,9 @@ export function useHomeAnimations() {
     const reduce = !!window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
     st.current.reduce = reduce;
     if (reduce) {
-      setFpPaused(true);
       setRwPaused(true);
     }
-    const scene = fp.current ? startScene(fp.current, reduce) : null;
+    const scene = hero.current && heroRoutes.current ? startScene(hero.current, heroRoutes.current, reduce) : null;
     let world: Country[] | null = null;
     const view = { lon: REG_STEPS[0].lon, lat: REG_STEPS[0].lat };
     let alive = true;
@@ -232,11 +230,9 @@ export function useHomeAnimations() {
 
   const cur = REG_STEPS[rwStep];
   return {
-    fpRef: fp,
+    heroRef: hero,
+    heroRoutesRef: heroRoutes,
     rgBigRef: rgBig,
-    toggleFp: () => setFpPaused((p) => !p),
-    fpIcon: fpPaused ? "▶" : "Ⅱ",
-    fpLabel: fpPaused ? "Play fingerprint animation" : "Pause fingerprint animation",
     rwToggle: () => {
       st.current.rwT0 = performance.now();
       setRwPaused((p) => !p);

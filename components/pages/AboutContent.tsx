@@ -42,7 +42,7 @@ export default function AboutContent() {
                 fontWeight: "300",
               }}
             >
-              Clarytas combines AI research with certified analysts and links material findings to their sources. We are US-registered (Delaware), with investigators in Bucharest and collaborators who work in more than 50 languages. Clarytas is part of Clarytas Group.
+              Clarytas combines AI research with certified analysts and links material findings to their sources. We are a US company with teams across Europe, the Middle East and Asia, and collaborators who work in more than 50 languages. Clarytas is part of Clarytas Group.
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
               <a

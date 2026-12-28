@@ -30,8 +30,8 @@ export default function MainContent() {
           }}
           aria-hidden="true"
         ></div>
-        <div className="wrap" style={{ display: "flex", flexWrap: "wrap", gap: "64px", alignItems: "center" }}>
-          <div style={{ flex: "1 1 500px", display: "flex", flexDirection: "column", gap: "28px" }}>
+        <div className="wrap hero-row">
+          <div className="hero-text" style={{ display: "flex", flexDirection: "column", gap: "28px" }}>
             <h1
               className="rise"
               style={
@@ -104,31 +104,10 @@ export default function MainContent() {
               </a>
             </div>
           </div>
-          <div
-            className="rise fp-wrap"
-            style={{ flex: "1 1 440px", position: "relative", height: "560px", "--d": ".25s" } as React.CSSProperties}
-          >
-            <div
-              className="fp-box"
-              style={{
-                position: "absolute",
-                left: "50%",
-                top: "50%",
-                width: "600px",
-                height: "600px",
-                margin: "-290px 0 0 -300px",
-                pointerEvents: "none",
-              }}
-              aria-hidden="true"
-            >
-              <canvas
-                ref={v.fpRef}
-                width="1320"
-                height="1320"
-                style={{ position: "relative", width: "100%", height: "100%", display: "block" }}
-              ></canvas>
-            </div>
-          </div>
+        </div>
+        <div className="hero-land" aria-hidden="true">
+          <canvas ref={v.heroRef}></canvas>
+          <canvas ref={v.heroRoutesRef}></canvas>
         </div>
         <div className="wrap" style={{ marginTop: "36px" }}>
           <div className="rise" style={{ maxWidth: "1000px", margin: "0 auto", "--d": ".35s" } as React.CSSProperties}>
@@ -2256,7 +2235,7 @@ export default function MainContent() {
           <div className="panel" role="table" aria-label="Research network">
             <div className="panel-head">Research network</div>
             {[
-              ["Registered in", "Delaware, US"],
+              ["Registered in", "United States"],
               ["Languages", "More than 50"],
               ["Reach", "International"],
               ["Local research", "Collaborators who know the sources"],

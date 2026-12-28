@@ -302,7 +302,7 @@ main h2{letter-spacing:-.035em!important}
 .lm{border-top:1px solid rgba(27,58,107,.10);border-bottom:1px solid rgba(27,58,107,.10);background:#FFFFFF;padding:26px 0 30px}
 .lm-l{margin:0 0 16px;text-align:center;font-size:13px;letter-spacing:.04em;color:#64748B}
 .lm-view{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.lm-track{display:flex;width:max-content;animation:lm-run 38s linear infinite}
+.lm-track{display:flex;width:max-content;animation:lm-run 88s linear infinite}
 .lm:hover .lm-track{animation-play-state:paused}
 .lm-row{display:flex;align-items:center;gap:72px;margin:0;padding:0 36px;list-style:none}
 .lm-row li{display:flex;align-items:center;height:40px;white-space:nowrap}
@@ -310,7 +310,7 @@ main h2{letter-spacing:-.035em!important}
 .lm-row li:hover img{filter:none;opacity:1}
 .lm-word{font-size:22px;font-weight:600;letter-spacing:-.02em;color:#334155;opacity:.78}
 @keyframes lm-run{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.lm-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}.lm-row[aria-hidden]{display:none}}
+@media (prefers-reduced-motion:reduce){.lm-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}.lm-row[aria-hidden],.lm-row li[aria-hidden]{display:none}}
 .card:has(> .co-logo){position:relative}
 .co-logo{position:absolute;top:24px;right:24px;height:28px;width:auto;max-width:78px;object-fit:contain;opacity:.9}
 .co-logo[src$='academia-osint.svg']{height:36px;top:20px;right:20px}
@@ -378,6 +378,14 @@ ul:has(> li > .mk){background:#FFFFFF;border:1px solid rgba(27,58,107,.12);borde
 }
 /* ---- Tables inside articles scroll on phones ---- */
 @media (max-width:760px){.prose table{display:block;overflow-x:auto}.prose th,.prose td{min-width:118px}}
+/* ---- Homepage hero: landscape of points behind and to the right of the text ---- */
+.hero-row{display:flex;align-items:center;min-height:560px;z-index:1}
+.hero-text{max-width:600px}
+.hero-land{position:absolute;top:0;left:0;width:100%;height:720px;pointer-events:none}
+.hero-land canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
+@media (max-width:1060px){.hero-row{min-height:0}.hero-land{position:relative;height:clamp(440px,75vw,620px);margin-top:-200px}}
+@media (max-width:900px){.hero-row{margin-top:-24px}.hero-text h1{font-size:clamp(38px,6.2vw,68px)!important}.hero-land{margin-top:-64px}}
+@media (max-width:480px){.hero-land{margin-top:-36px}}
 /* ---- "Ask Clarytas" button ---- */
 .as-root{position:fixed;right:24px;bottom:24px;z-index:50;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
 /* ---- Phones ---- */
@@ -390,8 +398,6 @@ ul:has(> li > .mk){background:#FFFFFF;border:1px solid rgba(27,58,107,.12);borde
 .hd-cta{font-size:13px;padding:10px 14px}.hd-burger{margin-left:2px}
 .mods-grid{grid-template-columns:1fr;gap:10px}
 .mod{display:grid;grid-template-columns:24px 1fr;column-gap:14px;row-gap:3px;padding:16px 18px}.mod svg{grid-row:span 2;margin-top:2px}.mod b{font-size:16px}
-.fp-wrap{flex:1 1 100%!important;height:auto!important}
-.fp-box{position:relative!important;left:auto!important;top:auto!important;margin:0 auto!important;width:100%!important;max-width:440px;height:auto!important;aspect-ratio:1/1}
 .kx-app{height:auto!important}
 .kx-side{display:none!important}
 .kx-card{flex-direction:column;align-items:stretch!important;padding:6px 10px 10px!important}
