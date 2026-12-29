@@ -56,9 +56,20 @@ Glosarul (`/glossary/...`) funcționează la fel, din `content/glossary/`.
 
 ## Publicare pe server
 
-1. `npm run build` → folderul `out/`.
-2. Se urcă **conținutul** lui `out/` (inclusiv fișierele ascunse `.htaccess`) în `public_html` al domeniului, prin File Manager din DirectAdmin sau FTP.
-3. Întâi pe `staging.clarytas.com`, verificat, apoi pe `clarytas.com` (doar cu aprobare).
+Se publică singur: când `main` se schimbă, GitHub (`.github/workflows/site.yml`) construiește site-ul și îl urcă pe server prin FTP criptat. Nu șterge nimic de pe server. La fiecare pull request doar îl construiește, ca verificare.
+
+Se pregătește o singură dată:
+
+1. În DirectAdmin, la FTP Management, se face un cont FTP care se deschide direct în `public_html` al domeniului.
+2. În GitHub, la Settings > Secrets and variables > Actions, se adaugă `FTP_HOST`, `FTP_USER` și `FTP_PASSWORD`. Parola nu se scrie în cod sau în mesaje.
+
+Înapoi la versiunea veche: în GitHub, Revert la pull requestul cu problema, apoi merge.
+
+De mână, dacă e nevoie: `npm run build`, apoi se urcă **conținutul** lui `out/` (inclusiv `.htaccess`) în `public_html`, prin File Manager.
+
+### Filmul de pe prima pagină
+
+Fișierele sunt în `public/film/`, fereastra în `components/HeroFilm.tsx`. Pentru un film nou se schimbă numărul din nume (`platform-2`), fiindcă browserele păstrează o lună fișierele vechi.
 
 Vechiul WordPress este în `wordpress-vechi`, în afara lui `public_html`. Nu se repune live.
 
