@@ -23,7 +23,9 @@ a{color:#1F5BFF;text-decoration:none}a:hover{color:#0B1736}
 @keyframes blink{50%{opacity:0}}
 .dd{position:relative}
 .dd .menu{display:none}
-.dd:hover .menu,.dd:focus-within .menu{display:flex}
+/* One menu at a time: the mouse decides; keyboard focus opens a menu only while the mouse is not on another one. */
+.dd:hover .menu{display:flex}
+.hd-nav:not(:has(.dd:hover)) .dd:focus-within .menu{display:flex}
 .nav a{color:#475569}.nav a:hover{color:#0B1736}
 .glow{background:radial-gradient(620px circle at var(--mx,-999px) var(--my,-999px),rgba(31,91,255,.21),transparent 70%)}
 .gridhi{background-image:linear-gradient(rgba(14,165,200,.30) 1px,transparent 1px),linear-gradient(90deg,rgba(14,165,200,.30) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(280px circle at var(--mx,-999px) var(--my,-999px),#000,transparent 75%);mask-image:radial-gradient(280px circle at var(--mx,-999px) var(--my,-999px),#000,transparent 75%)}
@@ -175,11 +177,13 @@ p,li,dd{text-wrap:pretty}
 .hd-logo img{height:30px;width:auto;display:block}
 .hd-nav{display:flex;align-items:center;gap:6px;font-size:14.5px}
 .hd-top{display:flex;align-items:center;gap:6px;color:#334155;padding:10px 12px;border-radius:999px;transition:background .2s,color .2s}
-.hd-top:hover,.dd:focus-within .hd-top{background:#F1F5FB;color:#0B1736}
+.hd-top:hover,.dd:hover .hd-top{background:#F1F5FB;color:#0B1736}
+.hd-nav:not(:has(.dd:hover)) .dd:focus-within .hd-top{background:#F1F5FB;color:#0B1736}
 .hd-top[aria-current="page"]{color:#1F5BFF}
 .hd-menu{position:absolute;left:-12px;top:100%;margin-top:6px;width:340px;padding:8px;background:#FFFFFF;border:1px solid rgba(27,58,107,.1);border-radius:16px;box-shadow:0 24px 60px rgba(15,30,70,.14);flex-direction:column;gap:2px;z-index:50}
 .hd-menu.wide{width:600px;display:none;grid-template-columns:1fr 1fr}
-.dd:hover .hd-menu.wide,.dd:focus-within .hd-menu.wide{display:grid}
+.dd:hover .hd-menu.wide{display:grid}
+.hd-nav:not(:has(.dd:hover)) .dd:focus-within .hd-menu.wide{display:grid}
 .dd::after{content:"";position:absolute;left:0;right:0;top:100%;height:10px}
 .hd-item{display:flex;flex-direction:column;gap:1px;padding:10px 12px;border-radius:10px;color:#0B1736}
 .hd-item b{font-weight:500;font-size:14px}.hd-item span{font-size:12.5px;color:#5A6A82}

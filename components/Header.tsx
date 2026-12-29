@@ -8,6 +8,11 @@ import { MENU } from "@/lib/info";
 // Main menu: Platform, Solutions, Industries, Resources, Company. Edit the entries in lib/info.ts (MENU).
 const norm = (p: string) => p.replace(/\/$/, "") || "/";
 
+const dropFocus = (nav: HTMLElement) => {
+  const el = document.activeElement;
+  if (el instanceof HTMLElement && nav.contains(el)) el.blur();
+};
+
 export default function Header() {
   const path = norm(usePathname() || "/");
   const mobile = useRef<HTMLDetailsElement>(null);
@@ -28,7 +33,16 @@ export default function Header() {
         <Link href="/" aria-label="Clarytas home" className="hd-logo">
           <img src="/brand/clarytas-logo-dark.png" alt="Clarytas" width={198} height={44} />
         </Link>
-        <nav className="hd-nav" aria-label="Main">
+        {/* The mouse never leaves focus behind in the menu, otherwise a clicked menu would stay open. */}
+        <nav
+          className="hd-nav"
+          aria-label="Main"
+          onMouseDown={(e) => {
+            e.preventDefault();
+            dropFocus(e.currentTarget);
+          }}
+          onMouseLeave={(e) => dropFocus(e.currentTarget)}
+        >
           {groups.map((m) => (
             <div className="dd" key={m.label}>
               <Link href={m.href} className="hd-top" aria-current={activeGroup(m) ? "page" : undefined}>
