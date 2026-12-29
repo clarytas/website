@@ -1,0 +1,66 @@
+# Builds the site for every pull request, and puts it on the server when main changes.
+# The server account is in the repository secrets FTP_HOST, FTP_USER and FTP_PASSWORD.
+# Files that exist only on the server are never deleted.
+name: Site
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: out
+          include-hidden-files: true
+          retention-days: 30
+
+  publish:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: out
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          path: code
+          sparse-checkout: scripts
+      - name: Upload over encrypted FTP
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: python3 -u code/scripts/publish.py
+      - name: Compare the website with what was built
+        run: |
+          cd out; bad=0
+          while read -r file; do
+            url="https://clarytas.com/$(printf %s "${file%index.html}" | jq -sRr '@uri | gsub("%2F"; "/")')"
+            curl -sSf --retry 3 "$url" | cmp -s - "$file" || { echo "::error::Not the same on the website: $file"; bad=1; }
+          done < <(find . -type f \( -name '*.html' -o -path './film/*' -o -path './_next/static/*' -o -path './blog/*' -o -name 'sitemap.xml' \) ! -name 404.html | sed 's#^\./##')
+          exit $bad

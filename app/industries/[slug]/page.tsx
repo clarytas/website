@@ -57,7 +57,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
             provider: { "@id": `${SITE.url}/#organization` },
             serviceType: "Due diligence and compliance screening",
             audience: { "@type": "BusinessAudience", name: ind.name },
-            areaServed: ["EU", "GB", "US", "RO"],
+            areaServed: ["US", "GB", "EU"],
             url: `${SITE.url}/industries/${slug}/`,
           },
         ]}

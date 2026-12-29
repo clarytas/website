@@ -1,9 +1,11 @@
 ---
 title: Source of wealth and source of funds
 description: How a person built their wealth versus where the money in a specific transaction comes from.
+seoTitle: "Source of Wealth vs. Source of Funds | Clarytas"
+seoDescription: "Source of wealth explains how a person built their fortune. Source of funds explains where the money in one transaction comes from. When you need each."
 date: 2026-12-21
 updated: 2026-12-21
-related: ["/industries/family-offices", "/industries/law-firms", "/industries/banks"]
+related: ["/solutions/enhanced-due-diligence", "/industries/family-offices", "/industries/law-firms", "/industries/banks"]
 faq:
   - q: When do we need to check source of wealth?
     a: Typically for politically exposed persons, high-net-worth clients and any relationship rated high risk, as part of enhanced due diligence.

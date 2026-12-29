@@ -1,71 +1,12 @@
 "use client";
-// Canvas animations on the homepage: the fingerprint scan in the hero and the two globes
-// (small globe in the sample report, big globe in "Regulatory Map & Watch").
+// Canvas animations on the homepage: the landscape in the hero and the two globes
+// (small globe in the platform tour, big globe in "Regulatory Map & Watch").
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
 import { REG_STEPS, BASE_RISK } from "./regwatch";
+import { startScene } from "./heroRelief";
 
 type Country = { n: string; rings: Float32Array[] };
 const D = Math.PI / 180;
-
-function buildFingerprint(): HTMLCanvasElement {
-  const S = 1320;
-  const b = document.createElement("canvas");
-  b.width = S;
-  b.height = S;
-  const a = b.getContext("2d")!;
-  a.fillStyle = "rgba(130,165,255,0.10)";
-  for (let x = 30; x < S; x += 40) for (let y = 30; y < S; y += 40) a.fillRect(x, y, 2, 2);
-  a.translate(S / 2, S / 2 + 20);
-  a.rotate(-0.22);
-  let sd = 7;
-  const rnd = () => (sd = (sd * 48271) % 2147483647) / 2147483647;
-  for (let k = 0; k < 40; k++) {
-    const r = 18 + k * 10.5;
-    const step = 6.4 / (r + 70);
-    for (let th = -Math.PI; th < Math.PI; th += step) {
-      let x = r * 0.86 * Math.sin(th);
-      let y = -r * Math.cos(th);
-      if (Math.cos(th) < 0) y *= 1 + Math.min(1.6, 260 / (r + 40));
-      x += 30 * Math.sin(y / 130 + k * 0.04) + 12 * Math.cos(y / 61);
-      y += 20 * Math.sin(x / 105 - k * 0.06);
-      if ((x / 380) ** 2 + (y / 500) ** 2 > 1 || rnd() < 0.02) continue;
-      const al = 0.55 + rnd() * 0.45;
-      a.fillStyle = "rgba(110,165,255," + al.toFixed(2) + ")";
-      a.beginPath();
-      a.arc(x, y, 2.8 + rnd() * 1.6, 0, 6.3);
-      a.fill();
-    }
-  }
-  return b;
-}
-
-function drawFingerprint(c: HTMLCanvasElement, base: HTMLCanvasElement, t: number) {
-  const g = c.getContext("2d")!;
-  const S = 1320;
-  g.clearRect(0, 0, S, S);
-  g.drawImage(base, 0, 0);
-  const y = S / 2 + 470 * Math.sin(t);
-  g.save();
-  g.globalCompositeOperation = "source-atop";
-  const band = g.createLinearGradient(0, y - 140, 0, y);
-  band.addColorStop(0, "rgba(94,227,245,0)");
-  band.addColorStop(1, "rgba(94,227,245,0.95)");
-  g.fillStyle = band;
-  g.fillRect(0, y - 140, S, 140);
-  g.restore();
-  const gl = g.createLinearGradient(0, y - 70, 0, y);
-  gl.addColorStop(0, "rgba(94,227,245,0)");
-  gl.addColorStop(1, "rgba(94,227,245,0.18)");
-  g.fillStyle = gl;
-  g.fillRect(250, y - 70, 820, 70);
-  g.fillStyle = "#5EE3F5";
-  g.shadowColor = "#5EE3F5";
-  g.shadowBlur = 18;
-  g.fillRect(250, y, 820, 2);
-  g.shadowBlur = 0;
-  g.fillRect(246, y - 8, 4, 18);
-  g.fillRect(1070, y - 8, 4, 18);
-}
 
 type GlobeOpt = { hi?: Record<string, string>; pins?: number[][]; col?: string; pulse?: number };
 
@@ -97,7 +38,7 @@ function drawGlobe(c: HTMLCanvasElement, world: Country[], lon0: number, lat0: n
     }
     return [cx + R * x, cy - R * y, v];
   };
-  g.strokeStyle = "rgba(160,190,255,0.08)";
+  g.strokeStyle = "rgba(27,58,107,0.08)";
   g.lineWidth = W / 900;
   for (let la = -60; la <= 60; la += 30) {
     g.beginPath();
@@ -125,7 +66,7 @@ function drawGlobe(c: HTMLCanvasElement, world: Country[], lon0: number, lat0: n
   g.lineWidth = W / 1400;
   g.strokeStyle = "rgba(12,24,56,0.9)";
   for (const ct of world) {
-    let fill = BASE_RISK[ct.n] || "#6F86C4";
+    let fill = BASE_RISK[ct.n] || "#475569";
     if (hi[ct.n]) fill = hi[ct.n];
     g.beginPath();
     let any = false;
@@ -162,7 +103,7 @@ function drawGlobe(c: HTMLCanvasElement, world: Country[], lon0: number, lat0: n
     const q = P(lo * D, la * D);
     if (q[2] < 0.05) continue;
     const k = W / 520;
-    g.strokeStyle = opt.col || "#5EE3F5";
+    g.strokeStyle = opt.col || "#22B8D6";
     g.globalAlpha = 1 - pulse;
     g.lineWidth = 2 * k;
     g.beginPath();
@@ -170,13 +111,45 @@ function drawGlobe(c: HTMLCanvasElement, world: Country[], lon0: number, lat0: n
     g.stroke();
     g.globalAlpha = 1;
     g.fillStyle = "#FFFFFF";
-    g.shadowColor = opt.col || "#5EE3F5";
+    g.shadowColor = opt.col || "#22B8D6";
     g.shadowBlur = 14 * k;
     g.beginPath();
     g.arc(q[0], q[1], 4.5 * k, 0, 6.2832);
     g.fill();
     g.shadowBlur = 0;
   }
+}
+
+const loadWorld = (): Promise<Country[]> =>
+  fetch("/data/world-110m.json")
+    .then((r) => r.json())
+    .then((raw: [string, number[][]][]) => raw.map(([n, rings]) => ({ n, rings: rings.map((r) => Float32Array.from(r, (x) => x * D)) })));
+
+// Slowly turning globe inside the platform tour.
+export function useSmallGlobe() {
+  const ref = useRef<HTMLCanvasElement | null>(null);
+  useEffect(() => {
+    const reduce = !!window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    let alive = true, timer = 0, lon = 20;
+    loadWorld()
+      .then((world) => {
+        if (!alive) return;
+        const draw = () => ref.current && drawGlobe(ref.current, world, lon, 18, { pulse: 0 });
+        draw();
+        if (!reduce)
+          timer = window.setInterval(() => {
+            if (document.hidden) return;
+            lon -= 0.35;
+            draw();
+          }, 33);
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+      window.clearInterval(timer);
+    };
+  }, []);
+  return ref;
 }
 
 const stepBase: CSSProperties = {
@@ -189,20 +162,18 @@ const stepBase: CSSProperties = {
   borderRadius: "14px",
   cursor: "pointer",
   fontFamily: "inherit",
-  transition: "background .4s, border-color .4s, opacity .4s",
+  transition: "background .4s, border-color .4s",
 };
-const stepOn: CSSProperties = { ...stepBase, background: "rgba(94,227,245,.07)", border: "1px solid rgba(94,227,245,.55)", boxShadow: "0 0 0 3px rgba(94,227,245,.08)", opacity: 1 };
-const stepOff: CSSProperties = { ...stepBase, background: "rgba(255,255,255,.02)", border: "1px solid rgba(160,190,255,.12)", opacity: 0.62 };
+const stepOn: CSSProperties = { ...stepBase, background: "rgba(14,165,200,.07)", border: "1px solid rgba(14,165,200,.55)", boxShadow: "0 0 0 3px rgba(14,165,200,.08)" };
+const stepOff: CSSProperties = { ...stepBase, background: "#FFFFFF", border: "1px solid rgba(27,58,107,.12)" };
 
 export function useHomeAnimations() {
-  const [fpPaused, setFpPaused] = useState(false);
   const [rwPaused, setRwPaused] = useState(false);
   const [rwStep, setRwStep] = useState(0);
-  const fp = useRef<HTMLCanvasElement | null>(null);
+  const hero = useRef<HTMLCanvasElement | null>(null);
+  const heroRoutes = useRef<HTMLCanvasElement | null>(null);
   const rgBig = useRef<HTMLCanvasElement | null>(null);
-  const rgSmall = useRef<HTMLCanvasElement | null>(null);
-  const st = useRef({ fpPaused: false, rwPaused: false, rwStep: 0, rwT0: 0, reduce: false });
-  st.current.fpPaused = fpPaused;
+  const st = useRef({ rwPaused: false, rwStep: 0, rwT0: 0, reduce: false });
   st.current.rwPaused = rwPaused;
   st.current.rwStep = rwStep;
 
@@ -210,30 +181,20 @@ export function useHomeAnimations() {
     const reduce = !!window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
     st.current.reduce = reduce;
     if (reduce) {
-      setFpPaused(true);
       setRwPaused(true);
     }
-    const base = buildFingerprint();
-    let t = 0;
+    const scene = hero.current && heroRoutes.current ? startScene(hero.current, heroRoutes.current, reduce) : null;
     let world: Country[] | null = null;
     const view = { lon: REG_STEPS[0].lon, lat: REG_STEPS[0].lat };
-    let smallLon = 20;
     let alive = true;
-    fetch("/data/world-110m.json")
-      .then((r) => r.json())
-      .then((raw: [string, number[][]][]) => {
-        if (!alive) return;
-        world = raw.map(([n, rings]) => ({ n, rings: rings.map((r) => Float32Array.from(r, (x) => x * D)) }));
+    loadWorld()
+      .then((w) => {
+        if (alive) world = w;
       })
       .catch(() => {});
-    if (fp.current) drawFingerprint(fp.current, base, t);
     const timer = window.setInterval(() => {
       if (document.hidden) return;
       const s = st.current;
-      if (!s.fpPaused && fp.current) {
-        t += 0.018;
-        drawFingerprint(fp.current, base, t);
-      }
       if (!world) return;
       const now = performance.now();
       if (!s.rwT0) s.rwT0 = now;
@@ -252,12 +213,12 @@ export function useHomeAnimations() {
       const pulse = (now % 1800) / 1800;
       const hi: Record<string, string> = {};
       cur.hi.forEach((n) => (hi[n] = cur.col));
-      if (rgBig.current) drawGlobe(rgBig.current, world, view.lon, view.lat, { hi, pins: cur.pins, col: cur.col, pulse: s.reduce ? 0.3 : pulse });
-      if (!s.reduce) smallLon -= 0.35;
-      if (rgSmall.current) drawGlobe(rgSmall.current, world, smallLon, 18, { pulse: 0 });
+      const box = rgBig.current?.getBoundingClientRect();
+      if (rgBig.current && box && box.bottom > 0 && box.top < window.innerHeight) drawGlobe(rgBig.current, world, view.lon, view.lat, { hi, pins: cur.pins, col: cur.col, pulse: s.reduce ? 0.3 : pulse });
     }, 33);
     return () => {
       alive = false;
+      scene?.destroy();
       window.clearInterval(timer);
     };
   }, []);
@@ -269,12 +230,9 @@ export function useHomeAnimations() {
 
   const cur = REG_STEPS[rwStep];
   return {
-    fpRef: fp,
+    heroRef: hero,
+    heroRoutesRef: heroRoutes,
     rgBigRef: rgBig,
-    rgSmallRef: rgSmall,
-    toggleFp: () => setFpPaused((p) => !p),
-    fpIcon: fpPaused ? "▶" : "Ⅱ",
-    fpLabel: fpPaused ? "Play fingerprint animation" : "Pause fingerprint animation",
     rwToggle: () => {
       st.current.rwT0 = performance.now();
       setRwPaused((p) => !p);

@@ -1,10 +1,11 @@
+import { PartnerInvite } from "@/components/Grow";
 import Faq from "@/components/Faq";
 /* Generated from the approved mockup (IndConsult.html); edit freely. */
 
 export default function IndConsultContent() {
   return (
     <>
-      <section style={{ position: "relative", paddingTop: "72px", paddingBottom: "96px" }}>
+      <section style={{ position: "relative", paddingTop: "clamp(42px, 5.8vw, 72px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}>
         <div className="gridbg" style={{ position: "absolute", inset: "0", zIndex: "-1" }} aria-hidden="true"></div>
         <div
           className="orb"
@@ -20,16 +21,7 @@ export default function IndConsultContent() {
         ></div>
         <div className="wrap" style={{ display: "flex", flexWrap: "wrap", gap: "56px", alignItems: "center" }}>
           <div style={{ flex: "1 1 520px", display: "flex", flexDirection: "column", gap: "24px" }}>
-            <h1
-              style={{
-                margin: "0",
-                fontWeight: "300",
-                fontSize: "54px",
-                lineHeight: "1.06",
-                letterSpacing: "-0.03em",
-                color: "#FFFFFF",
-              }}
-            >
+            <h1 className="t-page">
               A due diligence engine for risk and advisory consultancies
             </h1>
             <p
@@ -37,9 +29,9 @@ export default function IndConsultContent() {
                 margin: "0",
                 fontSize: "18px",
                 lineHeight: "1.6",
-                color: "#A7B5CF",
+                color: "#475569",
                 maxWidth: "640px",
-                fontWeight: "300",
+                fontWeight: 400,
               }}
             >
               Clarytas gives risk consultancies, investigators and advisory firms an AI research engine and an analyst
@@ -47,31 +39,10 @@ export default function IndConsultContent() {
               white-label the output for your clients.
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
-              <a
-                href="/contact"
-                style={{
-                  background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
-                  color: "#FFFFFF",
-                  fontSize: "15px",
-                  fontWeight: "600",
-                  padding: "15px 26px",
-                  borderRadius: "999px",
-                  boxShadow: "0 8px 30px rgba(31,91,255,.45)",
-                }}
-              >
+              <a href="/contact/" className="btn-primary">
                 Request a demo
               </a>
-              <a
-                href="/platform"
-                style={{
-                  border: "1px solid rgba(160,190,255,.25)",
-                  color: "#E8EEFA",
-                  fontSize: "15px",
-                  fontWeight: "500",
-                  padding: "14px 26px",
-                  borderRadius: "999px",
-                }}
-              >
+              <a href="/platform" className="btn-ghost">
                 Explore the platform
               </a>
             </div>
@@ -82,11 +53,11 @@ export default function IndConsultContent() {
           >
             <div
               style={{
-                background: "linear-gradient(180deg, #0B1430, #070D22)",
-                border: "1px solid rgba(160,190,255,.16)",
+                background: "linear-gradient(180deg, #EEF3FB, #FFFFFF)",
+                border: "1px solid rgba(27,58,107,.16)",
                 borderRadius: "22px",
                 padding: "26px",
-                boxShadow: "0 40px 120px rgba(0,0,0,.45), 0 0 0 1px rgba(94,227,245,.05)",
+                boxShadow: "0 40px 120px rgba(15,30,70,.12), 0 0 0 1px rgba(14,165,200,.05)",
                 position: "relative",
                 overflow: "hidden",
               }}
@@ -95,8 +66,8 @@ export default function IndConsultContent() {
               <div style={{ display: "flex", alignItems: "center", gap: "12px", paddingBottom: "14px" }}>
                 <img src="/brand/clarytas-mark.png" alt="" style={{ width: "30px", height: "30px" }} />
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#FFFFFF" }}>One run, every source</b>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Investigations at scale</span>
+                  <b style={{ fontWeight: "600", fontSize: "16px", color: "#0B1736" }}>One run, many sources</b>
+                  <span style={{ fontSize: "13px", color: "#5A6A82" }}>Investigations at scale</span>
                 </span>
               </div>
               <div
@@ -105,7 +76,7 @@ export default function IndConsultContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -113,8 +84,8 @@ export default function IndConsultContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -125,8 +96,8 @@ export default function IndConsultContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Sanctions</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>OFAC · EU · UK · UN</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Sanctions</span>
+                  <span style={{ fontSize: "13px", color: "#5A6A82" }}>OFAC · EU · UK · UN</span>
                 </span>
                 <span
                   className="dot"
@@ -135,7 +106,7 @@ export default function IndConsultContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "0.0s",
                   }}
                   aria-hidden="true"
@@ -147,7 +118,7 @@ export default function IndConsultContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -155,8 +126,8 @@ export default function IndConsultContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -167,8 +138,8 @@ export default function IndConsultContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>PEP</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Officials and relatives</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>PEP</span>
+                  <span style={{ fontSize: "13px", color: "#5A6A82" }}>Officials and relatives</span>
                 </span>
                 <span
                   className="dot"
@@ -177,7 +148,7 @@ export default function IndConsultContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "0.3s",
                   }}
                   aria-hidden="true"
@@ -189,7 +160,7 @@ export default function IndConsultContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -197,8 +168,8 @@ export default function IndConsultContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -209,8 +180,8 @@ export default function IndConsultContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Adverse media</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Global news sources</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Adverse media</span>
+                  <span style={{ fontSize: "13px", color: "#5A6A82" }}>Global news sources</span>
                 </span>
                 <span
                   className="dot"
@@ -219,7 +190,7 @@ export default function IndConsultContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "0.6s",
                   }}
                   aria-hidden="true"
@@ -231,7 +202,7 @@ export default function IndConsultContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -239,8 +210,8 @@ export default function IndConsultContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -251,8 +222,8 @@ export default function IndConsultContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Litigation</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Court records</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Litigation</span>
+                  <span style={{ fontSize: "13px", color: "#5A6A82" }}>Court records</span>
                 </span>
                 <span
                   className="dot"
@@ -261,7 +232,7 @@ export default function IndConsultContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "0.9s",
                   }}
                   aria-hidden="true"
@@ -273,7 +244,7 @@ export default function IndConsultContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -281,8 +252,8 @@ export default function IndConsultContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -293,8 +264,8 @@ export default function IndConsultContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Registry &amp; UBO</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Ownership chain</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Registry &amp; UBO</span>
+                  <span style={{ fontSize: "13px", color: "#5A6A82" }}>Ownership chain</span>
                 </span>
                 <span
                   className="dot"
@@ -303,7 +274,7 @@ export default function IndConsultContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "1.2s",
                   }}
                   aria-hidden="true"
@@ -315,7 +286,7 @@ export default function IndConsultContent() {
                   alignItems: "center",
                   gap: "12px",
                   padding: "11px 0",
-                  borderTop: "1px solid rgba(160,190,255,.1)",
+                  borderTop: "1px solid rgba(27,58,107,.1)",
                 }}
               >
                 <span
@@ -323,8 +294,8 @@ export default function IndConsultContent() {
                     width: "26px",
                     height: "26px",
                     borderRadius: "50%",
-                    background: "rgba(94,227,245,.12)",
-                    color: "#5EE3F5",
+                    background: "rgba(14,165,200,.12)",
+                    color: "#2457E8",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -335,8 +306,8 @@ export default function IndConsultContent() {
                   ✓
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", lineHeight: "1.3" }}>
-                  <span style={{ fontSize: "15px", color: "#FFFFFF" }}>Regulatory</span>
-                  <span style={{ fontSize: "13px", color: "#8FA0C2" }}>Enforcement and licences</span>
+                  <span style={{ fontSize: "15px", color: "#0B1736" }}>Regulatory</span>
+                  <span style={{ fontSize: "13px", color: "#5A6A82" }}>Enforcement and licenses</span>
                 </span>
                 <span
                   className="dot"
@@ -345,7 +316,7 @@ export default function IndConsultContent() {
                     width: "7px",
                     height: "7px",
                     borderRadius: "50%",
-                    background: "#5EE3F5",
+                    background: "#22B8D6",
                     animationDelay: "1.5s",
                   }}
                   aria-hidden="true"
@@ -358,42 +329,32 @@ export default function IndConsultContent() {
                   justifyContent: "space-between",
                   alignItems: "center",
                   fontSize: "13px",
-                  color: "#A7B5CF",
+                  color: "#475569",
                 }}
               >
-                <span>Verified by a certified analyst</span>
-                <span style={{ color: "#5EE3F5" }}>L2</span>
+                <span>Certified analyst review</span>
+                <span style={{ color: "#2457E8" }}>Available</span>
               </div>
             </div>
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "40px",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#FFFFFF",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               What makes due diligence hard in risk
             </h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "16px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 300px), 1fr))", gap: "16px" }}>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -401,18 +362,18 @@ export default function IndConsultContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Analyst time is the bottleneck
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
-                Senior investigators spend hours on searches that do not need their judgement.
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
+                Senior investigators spend hours on searches that do not need their judgment.
               </p>
             </div>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -420,18 +381,18 @@ export default function IndConsultContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Uneven report quality
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Every analyst searches differently, and sources are not always cited.
               </p>
             </div>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -439,42 +400,32 @@ export default function IndConsultContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Peaks in demand
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Deal seasons and client projects arrive faster than the team can grow.
               </p>
             </div>
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "40px",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#FFFFFF",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               AI does the searching. Analysts confirm what matters.
             </h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "16px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", gap: "16px" }}>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -482,18 +433,18 @@ export default function IndConsultContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 AI Screening
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 The first pass of every report done in minutes, with sources numbered and linked.
               </p>
             </div>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -501,18 +452,18 @@ export default function IndConsultContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
-                L2 and L3 capacity
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
+                Extra analyst capacity
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Our certified analysts and senior investigators extend your team when volume peaks.
               </p>
             </div>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -520,18 +471,18 @@ export default function IndConsultContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
                 Claire AI
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Ask follow-up questions about a subject and get sourced answers in seconds.
               </p>
             </div>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
-                background: "rgba(255,255,255,.02)",
+                border: "1px solid rgba(27,58,107,.12)",
+                background: "#FFFFFF",
                 borderRadius: "18px",
                 padding: "28px",
                 display: "flex",
@@ -539,33 +490,23 @@ export default function IndConsultContent() {
                 gap: "12px",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#FFFFFF", lineHeight: "1.3" }}>
-                Partner programme
+              <h3 style={{ margin: "0", fontSize: "19px", fontWeight: "500", color: "#0B1736", lineHeight: "1.3" }}>
+                Partner program
               </h3>
-              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#A7B5CF" }}>
+              <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.6", color: "#475569" }}>
                 Resell or white-label Clarytas reports under your own brand.
               </p>
             </div>
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "40px",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#FFFFFF",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               Where risk &amp; advisory consultancies use Clarytas
             </h2>
           </div>
@@ -581,45 +522,37 @@ export default function IndConsultContent() {
                   gap: "14px",
                 }}
               >
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Background reports for corporate and legal clients</span>
                 </li>
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Pre-deal and pre-hire investigations</span>
                 </li>
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Asset tracing and source-language research</span>
                 </li>
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
-                  <span>White-labelled due diligence for your clients</span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
+                  <span>White-labeled due diligence for your clients</span>
                 </li>
               </ul>
             </div>
             <div
               style={{
                 flex: "1 1 360px",
-                border: "1px solid rgba(160,190,255,.14)",
+                border: "1px solid rgba(27,58,107,.14)",
                 borderRadius: "18px",
                 padding: "26px",
                 display: "flex",
                 flexDirection: "column",
                 gap: "14px",
-                background: "rgba(255,255,255,.02)",
+                background: "#FFFFFF",
               }}
             >
-              <h3 style={{ margin: "0", fontSize: "17px", fontWeight: "500", color: "#FFFFFF" }}>
+              <h3 style={{ margin: "0", fontSize: "17px", fontWeight: "500", color: "#0B1736" }}>
                 Rules this helps you meet
               </h3>
               <ul
@@ -632,77 +565,53 @@ export default function IndConsultContent() {
                   gap: "14px",
                 }}
               >
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Supports client obligations under EU, UK and US AML and anti-bribery laws</span>
                 </li>
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
-                  <span>Sources cited for every finding, ready for client and court scrutiny</span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
+                  <span>Sources cited for material findings, ready for client review</span>
                 </li>
               </ul>
             </div>
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "40px",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#FFFFFF",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               Questions we hear most
             </h2>
           </div>
-          <div style={{ borderTop: "1px solid rgba(160,190,255,.12)" }}>
+          <div style={{ borderTop: "1px solid rgba(27,58,107,.12)" }}>
             <Faq path="/industries/risk-consultancies" />
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "40px",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#FFFFFF",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               Other industries
             </h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "12px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", gap: "12px" }}>
             <a
               href="/industries/banks"
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
+                border: "1px solid rgba(27,58,107,.12)",
                 borderRadius: "14px",
                 padding: "18px 20px",
-                color: "#E8EEFA",
+                color: "#0B1736",
                 display: "flex",
                 justifyContent: "space-between",
                 gap: "12px",
@@ -710,16 +619,16 @@ export default function IndConsultContent() {
               }}
             >
               <span>Banks &amp; financial institutions</span>
-              <span style={{ color: "#5EE3F5" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/private-equity"
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
+                border: "1px solid rgba(27,58,107,.12)",
                 borderRadius: "14px",
                 padding: "18px 20px",
-                color: "#E8EEFA",
+                color: "#0B1736",
                 display: "flex",
                 justifyContent: "space-between",
                 gap: "12px",
@@ -727,16 +636,16 @@ export default function IndConsultContent() {
               }}
             >
               <span>Private equity &amp; venture capital</span>
-              <span style={{ color: "#5EE3F5" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/law-firms"
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
+                border: "1px solid rgba(27,58,107,.12)",
                 borderRadius: "14px",
                 padding: "18px 20px",
-                color: "#E8EEFA",
+                color: "#0B1736",
                 display: "flex",
                 justifyContent: "space-between",
                 gap: "12px",
@@ -744,16 +653,16 @@ export default function IndConsultContent() {
               }}
             >
               <span>Law firms &amp; professional services</span>
-              <span style={{ color: "#5EE3F5" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
             <a
               href="/industries/corporates"
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.12)",
+                border: "1px solid rgba(27,58,107,.12)",
                 borderRadius: "14px",
                 padding: "18px 20px",
-                color: "#E8EEFA",
+                color: "#0B1736",
                 display: "flex",
                 justifyContent: "space-between",
                 gap: "12px",
@@ -761,17 +670,18 @@ export default function IndConsultContent() {
               }}
             >
               <span>Corporates &amp; procurement</span>
-              <span style={{ color: "#5EE3F5" }}>→</span>
+              <span style={{ color: "#2457E8" }}>→</span>
             </a>
           </div>
         </div>
       </section>
+      <PartnerInvite type="resell" text="Deliver due diligence reports under your own brand, with partner pricing and our analysts behind you." />
       <section
         style={{
           position: "relative",
-          borderTop: "1px solid rgba(160,190,255,.08)",
-          paddingTop: "110px",
-          paddingBottom: "110px",
+          borderTop: "1px solid rgba(27,58,107,.08)",
+          paddingTop: "clamp(64px, 8.8vw, 110px)",
+          paddingBottom: "clamp(64px, 8.8vw, 110px)",
         }}
       >
         <div
@@ -791,57 +701,26 @@ export default function IndConsultContent() {
           className="wrap"
           style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: "22px" }}
         >
-          <h2
-            style={{
-              margin: "0",
-              fontSize: "46px",
-              lineHeight: "1.08",
-              fontWeight: "300",
-              letterSpacing: "-0.03em",
-              color: "#FFFFFF",
-              maxWidth: "760px",
-            }}
-          >
+          <h2 className="t-sec">
             Ready to see it on your own subjects?
           </h2>
           <p
             style={{
               margin: "0",
               fontSize: "18px",
-              color: "#A7B5CF",
+              color: "#475569",
               maxWidth: "600px",
               lineHeight: "1.6",
-              fontWeight: "300",
+              fontWeight: 400,
             }}
           >
             Tell us what you screen today. We will set up a demo on real cases from your industry.
           </p>
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center" }}>
-            <a
-              href="/contact"
-              style={{
-                background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
-                color: "#FFFFFF",
-                fontSize: "15px",
-                fontWeight: "600",
-                padding: "15px 26px",
-                borderRadius: "999px",
-                boxShadow: "0 8px 30px rgba(31,91,255,.45)",
-              }}
-            >
+            <a href="/contact/" className="btn-primary">
               Request a demo
             </a>
-            <a
-              href="/contact"
-              style={{
-                border: "1px solid rgba(160,190,255,.25)",
-                color: "#E8EEFA",
-                fontSize: "15px",
-                fontWeight: "500",
-                padding: "14px 26px",
-                borderRadius: "999px",
-              }}
-            >
+            <a href="/contact/" className="btn-ghost">
               Talk to our team
             </a>
           </div>

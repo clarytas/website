@@ -1,9 +1,11 @@
 ---
 title: Politically exposed person (PEP)
 description: Who counts as a PEP, including relatives and close associates, and why PEPs need enhanced checks.
+seoTitle: "What Is a Politically Exposed Person (PEP)? | Clarytas"
+seoDescription: "A politically exposed person (PEP) holds or recently held a prominent public function. Who counts, including family and associates, and which checks apply."
 date: 2026-12-21
 updated: 2026-12-21
-related: ["/industries/banks", "/industries/family-offices", "/industries/law-firms"]
+related: ["/solutions/sanctions-pep-screening", "/industries/banks", "/industries/family-offices", "/industries/law-firms"]
 faq:
   - q: Is it illegal to do business with a PEP?
     a: No. Being a PEP is not an accusation. It means the person's position creates a higher risk of corruption, so firms must apply enhanced due diligence and get senior management approval.

@@ -1,9 +1,11 @@
 ---
 title: Customer due diligence (CDD)
 description: The standard identification, verification and risk assessment that obliged entities apply to every customer.
+seoTitle: "What Is Customer Due Diligence (CDD)? | Clarytas"
+seoDescription: "Customer due diligence (CDD) is the standard identification and risk assessment of every customer. What it includes and when enhanced checks are needed."
 date: 2026-12-21
 updated: 2026-12-21
-related: ["/industries/banks", "/industries/law-firms", "/industries/fintech"]
+related: ["/solutions/enhanced-due-diligence", "/industries/banks", "/industries/law-firms", "/industries/fintech"]
 faq:
   - q: What is simplified due diligence?
     a: Where a relationship is shown to be low risk, firms may apply simplified measures, such as less frequent updates. They must still identify the customer and monitor the relationship.

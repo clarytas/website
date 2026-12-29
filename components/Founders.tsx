@@ -1,28 +1,42 @@
-// Founders on the About page. Photos live in public/team/.
+// Founders and principles on the About page. Photos live in public/team/.
 const FOUNDERS = [
-  { name: "Bryan Rosenthal", role: "CEO & Co-founder", photo: "/team/bryan-rosenthal.jpg" },
-  { name: "Adrian Dorogan", role: "Managing Director & Co-founder", photo: "/team/adrian-dorogan.jpg" },
+  {
+    name: "Bryan Rosenthal",
+    role: "CEO & Co-founder",
+    photo: "/team/bryan-rosenthal.jpg",
+    bio: "Bryan has worked in due diligence and investigations for about nine years. Before co-founding Clarytas, he helped build the compliance operations of an international compliance firm.",
+  },
+  {
+    name: "Adrian Dorogan, CAMS",
+    role: "Managing Director & Co-founder",
+    photo: "/team/adrian-dorogan.jpg",
+    bio: "Adrian is a Certified Anti-Money Laundering Specialist (CAMS). He built compliance operations at an international firm together with Bryan, and now leads investigations and training at Clarytas.",
+  },
 ];
+const BELIEFS = ["Evidence over scores", "Analysts stay in control", "Coverage is stated honestly", "Escalate when automation reaches its limits"];
 
 export default function Founders() {
   return (
-    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 320px))", gap: "24px" }}>
-      {FOUNDERS.map((f) => (
-        <figure key={f.name} style={{ margin: 0, display: "flex", flexDirection: "column", gap: "12px" }}>
-          <img
-            src={f.photo}
-            alt={f.name}
-            width={800}
-            height={800}
-            loading="lazy"
-            style={{ width: "100%", height: "auto", aspectRatio: "1 / 1", objectFit: "cover", borderRadius: "18px", border: "1px solid rgba(160,190,255,.14)", display: "block" }}
-          />
-          <figcaption style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
-            <span style={{ color: "#FFFFFF", fontSize: "17px" }}>{f.name}</span>
-            <span style={{ color: "#8FA0C2", fontSize: "14px" }}>{f.role}</span>
-          </figcaption>
-        </figure>
-      ))}
+    <div className="fd">
+      <div className="fd-grid">
+        {FOUNDERS.map((f) => (
+          <figure key={f.name} className="fd-card">
+            <img src={f.photo} alt={f.name} width={800} height={800} loading="lazy" />
+            <figcaption>
+              <b>{f.name}</b>
+              <span className="fd-role">{f.role}</span>
+              <p>{f.bio}</p>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      <div className="fd-beliefs">
+        <div>
+          <span className="eyebrow">Our approach</span>
+          <p>We believe AI should extend what investigators can do, not hide the evidence behind their decisions. We build around real research workflows and the judgment needed to interpret findings.</p>
+        </div>
+        <ul>{BELIEFS.map((b) => <li key={b}>{b}</li>)}</ul>
+      </div>
     </div>
   );
 }

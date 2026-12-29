@@ -2,11 +2,13 @@
 // Contact form handler for clarytas.com (static Next.js site on DirectAdmin hosting).
 // Receives the form from /contact/ and emails it to the Clarytas team with PHP mail().
 //
-// SETTINGS: change the two addresses below if needed.
-//   $TO   = the inbox that receives the messages
+// SETTINGS: change the addresses below if needed.
+//   $TO   = the inboxes that receive the messages, separated by commas
+//   $TO_PARTNERS = the inboxes for partner applications from /partners/ (the same by default)
 //   $FROM = an address on the clarytas.com domain (so the email passes SPF/DKIM on this server)
 
-$TO   = 'office@clarytas.com';
+$TO   = 'office@clarytas.com, adrian.dorogan@clarytas.com, bryan.rosenthal@clarytas.com';
+$TO_PARTNERS = $TO;
 $FROM = 'website@clarytas.com';
 
 header('Content-Type: application/json; charset=utf-8');
@@ -48,8 +50,16 @@ $topic   = field('topic', 80);
 $message = field('message', 5000);
 $consent = field('consent', 5);
 
-if ($name === '' || $company === '' || $role === '' || $consent !== 'yes') reply(422, ['ok' => false, 'error' => 'missing']);
+// Partner applications (components/PartnerForm.tsx) carry form=partner and get their own subject line.
+$isPartner = field('form', 20) === 'partner';
+$country = field('country', 80);
+$clients = field('clients', 40);
+$types = ['refer' => 'Refer', 'resell' => 'Resell', 'integrate' => 'Integrate', 'teach' => 'Training', 'unsure' => 'Not sure yet'];
+$type = $types[field('partner_type', 20)] ?? '';
+
+if ($name === '' || $company === '' || $consent !== 'yes') reply(422, ['ok' => false, 'error' => 'missing']);
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) reply(422, ['ok' => false, 'error' => 'email']);
+if ($isPartner && ($country === '' || $clients === '' || $type === '')) reply(422, ['ok' => false, 'error' => 'missing']);
 
 // Header fields must be single-line.
 $oneLine = fn($s) => preg_replace('/[\r\n]+/', ' ', $s);
@@ -63,6 +73,19 @@ $body = "New message from clarytas.com\n\n"
   . "Topic:   $topic\n\n"
   . "Message:\n$message\n\n"
   . "---\nSent " . gmdate('Y-m-d H:i') . " UTC from " . $ip . "\n";
+
+if ($isPartner) {
+  $TO = $TO_PARTNERS;
+  $subject = '[Partner] ' . $type . ' - ' . $oneLine($company) . ' (' . $oneLine($country) . ')';
+  $body = "New partner application from clarytas.com\n\n"
+    . "Name:    $name\n"
+    . "Email:   $email\n"
+    . "Firm:    $company\n"
+    . "Country: $country\n"
+    . "Type:    $type\n"
+    . "Clients: $clients\n\n"
+    . "---\nSent " . gmdate('Y-m-d H:i') . " UTC from " . $ip . "\n";
+}
 
 $headers = [
   'From: Clarytas website <' . $FROM . '>',

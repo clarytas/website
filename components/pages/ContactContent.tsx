@@ -4,7 +4,7 @@ import ContactForm from "@/components/ContactForm";
 export default function ContactContent() {
   return (
     <>
-      <section style={{ position: "relative", paddingTop: "72px", paddingBottom: "110px" }}>
+      <section style={{ position: "relative", paddingTop: "clamp(42px, 5.8vw, 72px)", paddingBottom: "clamp(64px, 8.8vw, 110px)" }}>
         <div className="gridbg" style={{ position: "absolute", inset: "0", zIndex: "-1" }} aria-hidden="true"></div>
         <div
           className="orb"
@@ -20,19 +20,10 @@ export default function ContactContent() {
         ></div>
         <div className="wrap" style={{ display: "flex", flexWrap: "wrap", gap: "56px", alignItems: "flex-start" }}>
           <div style={{ flex: "1 1 420px", display: "flex", flexDirection: "column", gap: "24px" }}>
-            <h1
-              style={{
-                margin: "0",
-                fontWeight: "300",
-                fontSize: "54px",
-                lineHeight: "1.06",
-                letterSpacing: "-0.03em",
-                color: "#FFFFFF",
-              }}
-            >
+            <h1 className="t-page">
               Talk to Clarytas
             </h1>
-            <p style={{ margin: "0", fontSize: "18px", lineHeight: "1.6", color: "#A7B5CF", fontWeight: "300" }}>
+            <p style={{ margin: "0", fontSize: "18px", lineHeight: "1.6", color: "#475569", fontWeight: 400 }}>
               Request a demo, ask about pricing or tell us about a case. Leave your details and we will get back to you.
             </p>
             <ul
@@ -49,7 +40,7 @@ export default function ContactContent() {
                 <span
                   style={{
                     fontFamily: "var(--font-mono), monospace",
-                    color: "#5EE3F5",
+                    color: "#2457E8",
                     fontSize: "13px",
                     paddingTop: "3px",
                   }}
@@ -57,15 +48,15 @@ export default function ContactContent() {
                   1
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
-                  <b style={{ fontWeight: "500", color: "#FFFFFF" }}>We read every message</b>
-                  <span style={{ color: "#A7B5CF" }}>A specialist, not a bot, reads your request.</span>
+                  <b style={{ fontWeight: "500", color: "#0B1736" }}>We read every message</b>
+                  <span style={{ color: "#475569" }}>A specialist, not a bot, reads your request.</span>
                 </span>
               </li>
               <li style={{ display: "flex", gap: "14px" }}>
                 <span
                   style={{
                     fontFamily: "var(--font-mono), monospace",
-                    color: "#5EE3F5",
+                    color: "#2457E8",
                     fontSize: "13px",
                     paddingTop: "3px",
                   }}
@@ -73,15 +64,15 @@ export default function ContactContent() {
                   2
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
-                  <b style={{ fontWeight: "500", color: "#FFFFFF" }}>We reply by email</b>
-                  <span style={{ color: "#A7B5CF" }}>With answers, a proposal or times for a demo.</span>
+                  <b style={{ fontWeight: "500", color: "#0B1736" }}>We reply by email</b>
+                  <span style={{ color: "#475569" }}>With answers, a proposal or times for a demo.</span>
                 </span>
               </li>
               <li style={{ display: "flex", gap: "14px" }}>
                 <span
                   style={{
                     fontFamily: "var(--font-mono), monospace",
-                    color: "#5EE3F5",
+                    color: "#2457E8",
                     fontSize: "13px",
                     paddingTop: "3px",
                   }}
@@ -89,23 +80,23 @@ export default function ContactContent() {
                   3
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
-                  <b style={{ fontWeight: "500", color: "#FFFFFF" }}>We run a demo on your cases</b>
-                  <span style={{ color: "#A7B5CF" }}>On real subjects from your industry, if you wish.</span>
+                  <b style={{ fontWeight: "500", color: "#0B1736" }}>We run a demo on your cases</b>
+                  <span style={{ color: "#475569" }}>On real subjects from your industry, if you wish.</span>
                 </span>
               </li>
             </ul>
-            <p style={{ margin: "0", fontSize: "15px", color: "#8FA0C2" }}>
-              Need an answer now? Ask the assistant in the corner of the page.
+            <p style={{ margin: "0", fontSize: "15px", color: "#5A6A82" }}>
+              Prefer email? Write to office@clarytas.com.
             </p>
           </div>
           <div className="rise" style={{ flex: "1 1 460px", "--d": ".15s" } as React.CSSProperties}>
             <div
               style={{
-                background: "linear-gradient(180deg, #0B1430, #070D22)",
-                border: "1px solid rgba(160,190,255,.16)",
+                background: "linear-gradient(180deg, #EEF3FB, #FFFFFF)",
+                border: "1px solid rgba(27,58,107,.16)",
                 borderRadius: "22px",
                 padding: "32px",
-                boxShadow: "0 40px 120px rgba(0,0,0,.45)",
+                boxShadow: "0 40px 120px rgba(15,30,70,.12)",
               }}
             >
               <ContactForm />

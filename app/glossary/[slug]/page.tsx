@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const p = getTerm(slug);
   if (!p) return {};
-  const m = pageMeta(`/glossary/${slug}`, `What is ${p.title}? Definition | Clarytas`, p.description);
+  const m = pageMeta(`/glossary/${slug}`, p.seoTitle || `${p.title}: Definition | Clarytas`, p.seoDescription || p.description);
   return m;
 }
 

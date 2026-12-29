@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { FALLBACK, HELLO, QA } from "@/lib/assistant";
+import { FALLBACK, HELLO, QA, STARTERS, findAnswer } from "@/lib/assistant";
 
 type Msg = { you?: boolean; text: string; link?: string; href?: string };
 
@@ -9,12 +9,12 @@ const bot: React.CSSProperties = {
   alignSelf: "flex-start",
   maxWidth: "88%",
   background: "rgba(255,255,255,.05)",
-  border: "1px solid rgba(160,190,255,.14)",
+  border: "1px solid rgba(27,58,107,.14)",
   borderRadius: "14px 14px 14px 4px",
   padding: "10px 12px",
   fontSize: "14px",
   lineHeight: 1.5,
-  color: "#E8EEFA",
+  color: "#0B1736",
 };
 const you: React.CSSProperties = {
   alignSelf: "flex-end",
@@ -28,9 +28,9 @@ const you: React.CSSProperties = {
 };
 const chip: React.CSSProperties = {
   textAlign: "left",
-  background: "rgba(94,227,245,.06)",
-  border: "1px solid rgba(94,227,245,.28)",
-  color: "#DDF7FB",
+  background: "rgba(14,165,200,.06)",
+  border: "1px solid rgba(14,165,200,.28)",
+  color: "#0E7490",
   borderRadius: "999px",
   padding: "8px 12px",
   font: "13px var(--font-inter), system-ui, sans-serif",
@@ -62,8 +62,7 @@ export default function Assistant() {
   }, [open]);
 
   const ask = (q: string, fixed?: number) => {
-    const t = q.toLowerCase();
-    let k = fixed ?? QA.findIndex((x) => x.keys.some((w) => t.includes(w)));
+    const k = fixed ?? findAnswer(q);
     const ans = k >= 0 ? { text: QA[k].a, link: QA[k].link, href: QA[k].href } : { text: FALLBACK.a, link: FALLBACK.link, href: FALLBACK.href };
     setLog((l) => [...l, { you: true, text: q }, ans]);
     setText("");
@@ -72,7 +71,7 @@ export default function Assistant() {
   const msgs: Msg[] = [{ text: HELLO }, ...log];
 
   return (
-    <div style={{ position: "fixed", right: "24px", bottom: "24px", zIndex: 50, display: "flex", flexDirection: "column", alignItems: "flex-end", gap: "12px" }}>
+    <div className="as-root">
       {open && (
         <div
           role="dialog"
@@ -84,25 +83,25 @@ export default function Assistant() {
             maxHeight: "calc(100vh - 120px)",
             display: "flex",
             flexDirection: "column",
-            background: "rgba(8,14,36,.98)",
-            border: "1px solid rgba(160,190,255,.2)",
+            background: "rgba(255,255,255,.98)",
+            border: "1px solid rgba(27,58,107,.2)",
             borderRadius: "20px",
-            boxShadow: "0 40px 100px rgba(0,0,0,.6), 0 0 0 1px rgba(94,227,245,.06)",
+            boxShadow: "0 40px 100px rgba(0,0,0,.6), 0 0 0 1px rgba(14,165,200,.06)",
             overflow: "hidden",
           }}
         >
-          <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "14px 16px", borderBottom: "1px solid rgba(160,190,255,.12)" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: "10px", padding: "14px 16px", borderBottom: "1px solid rgba(27,58,107,.12)" }}>
             <span style={{ width: "32px", height: "32px", borderRadius: "50%", background: "rgba(36,87,232,.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
               <img src="/brand/clarytas-mark.png" alt="" width={20} height={20} />
             </span>
             <span style={{ display: "flex", flexDirection: "column", lineHeight: 1.25 }}>
               <b style={{ fontSize: "14.5px", fontWeight: 600 }}>Ask Clarytas</b>
-              <span style={{ fontSize: "12px", color: "#8FA0C2" }}>Instant answers · a person follows up</span>
+              <span style={{ fontSize: "12px", color: "#5A6A82" }}>Preset answers · for anything else, write to us</span>
             </span>
             <button
               onClick={() => setOpen(false)}
               aria-label="Close assistant"
-              style={{ marginLeft: "auto", width: "40px", height: "40px", borderRadius: "50%", border: "1px solid rgba(160,190,255,.2)", background: "transparent", color: "#C9D4E6", cursor: "pointer", fontSize: "16px" }}
+              style={{ marginLeft: "auto", width: "40px", height: "40px", borderRadius: "50%", border: "1px solid rgba(27,58,107,.2)", background: "transparent", color: "#334155", cursor: "pointer", fontSize: "16px" }}
             >
               ×
             </button>
@@ -112,14 +111,14 @@ export default function Assistant() {
               <div key={i} style={m.you ? you : bot}>
                 <span>{m.text}</span>
                 {m.href && (
-                  <Link href={m.href} onClick={() => setOpen(false)} style={{ display: "block", marginTop: "8px", color: "#5EE3F5", fontWeight: 500 }}>
+                  <Link href={m.href} onClick={() => setOpen(false)} style={{ display: "block", marginTop: "8px", color: "#2457E8", fontWeight: 500 }}>
                     {m.link} →
                   </Link>
                 )}
               </div>
             ))}
             <div style={{ display: "flex", flexWrap: "wrap", gap: "6px", paddingTop: "4px" }}>
-              {QA.map((x, i) => (
+              {QA.slice(0, STARTERS).map((x, i) => (
                 <button key={x.q} onClick={() => ask(x.q, i)} style={chip}>
                   {x.q}
                 </button>
@@ -132,7 +131,7 @@ export default function Assistant() {
               const q = text.trim();
               if (q) ask(q);
             }}
-            style={{ display: "flex", gap: "8px", padding: "12px", borderTop: "1px solid rgba(160,190,255,.12)" }}
+            style={{ display: "flex", gap: "8px", padding: "12px", borderTop: "1px solid rgba(27,58,107,.12)" }}
           >
             <label htmlFor="a-input" className="sr-only">
               Your question
@@ -150,6 +149,7 @@ export default function Assistant() {
       )}
       <button
         ref={toggle}
+        className="as-btn"
         onClick={() => setOpen((o) => !o)}
         aria-label={open ? "Close the Clarytas assistant" : "Open the Clarytas assistant"}
         aria-expanded={open}
@@ -160,9 +160,9 @@ export default function Assistant() {
           height: "52px",
           padding: "0 20px 0 8px",
           borderRadius: "999px",
-          border: "1px solid rgba(94,227,245,.35)",
-          background: "rgba(8,14,36,.92)",
-          color: "#FFFFFF",
+          border: "1px solid rgba(14,165,200,.35)",
+          background: "rgba(255,255,255,.92)",
+          color: "#0B1736",
           font: "500 14.5px var(--font-inter), system-ui, sans-serif",
           cursor: "pointer",
           boxShadow: "0 12px 40px rgba(31,91,255,.35)",
@@ -171,7 +171,7 @@ export default function Assistant() {
         <span style={{ width: "36px", height: "36px", borderRadius: "50%", background: "rgba(36,87,232,.25)", display: "flex", alignItems: "center", justifyContent: "center" }}>
           <img src="/brand/clarytas-mark.png" alt="" width={22} height={22} />
         </span>
-        Ask Clarytas
+        <span className="as-t">Ask Clarytas</span>
       </button>
     </div>
   );

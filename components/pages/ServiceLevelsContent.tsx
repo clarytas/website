@@ -1,10 +1,11 @@
 import Faq from "@/components/Faq";
+import LevelFinder from "@/components/LevelFinder";
 /* Generated from the approved mockup (ServiceLevels.html); edit freely. */
 
 export default function ServiceLevelsContent() {
   return (
     <>
-      <section style={{ position: "relative", paddingTop: "72px", paddingBottom: "96px" }}>
+      <section style={{ position: "relative", paddingTop: "clamp(42px, 5.8vw, 72px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}>
         <div className="gridbg" style={{ position: "absolute", inset: "0", zIndex: "-1" }} aria-hidden="true"></div>
         <div
           className="orb"
@@ -20,16 +21,7 @@ export default function ServiceLevelsContent() {
         ></div>
         <div className="wrap" style={{ display: "flex", flexWrap: "wrap", gap: "56px", alignItems: "center" }}>
           <div style={{ flex: "1 1 520px", display: "flex", flexDirection: "column", gap: "24px" }}>
-            <h1
-              style={{
-                margin: "0",
-                fontWeight: "300",
-                fontSize: "54px",
-                lineHeight: "1.06",
-                letterSpacing: "-0.03em",
-                color: "#FFFFFF",
-              }}
-            >
+            <h1 className="t-page">
               Match the depth to the risk
             </h1>
             <p
@@ -37,82 +29,51 @@ export default function ServiceLevelsContent() {
                 margin: "0",
                 fontSize: "18px",
                 lineHeight: "1.6",
-                color: "#A7B5CF",
+                color: "#475569",
                 maxWidth: "640px",
-                fontWeight: "300",
+                fontWeight: 400,
               }}
             >
               Choose AI-only screening for routine checks, add an analyst for confirmed findings, or commission a full
               investigation when the stakes are high.
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
-              <a
-                href="/contact"
-                style={{
-                  background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
-                  color: "#FFFFFF",
-                  fontSize: "15px",
-                  fontWeight: "600",
-                  padding: "15px 26px",
-                  borderRadius: "999px",
-                  boxShadow: "0 8px 30px rgba(31,91,255,.45)",
-                }}
-              >
+              <a href="/contact/" className="btn-primary">
                 Request a demo
               </a>
-              <a
-                href="/contact"
-                style={{
-                  border: "1px solid rgba(160,190,255,.25)",
-                  color: "#E8EEFA",
-                  fontSize: "15px",
-                  fontWeight: "500",
-                  padding: "14px 26px",
-                  borderRadius: "999px",
-                }}
-              >
+              <a href="/contact/?topic=investigation" className="btn-ghost">
                 Talk to an analyst
               </a>
             </div>
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "40px",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#FFFFFF",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               Three levels, one platform
             </h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "16px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 300px), 1fr))", gap: "16px" }}>
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.14)",
+                border: "1px solid rgba(27,58,107,.14)",
                 borderRadius: "20px",
                 padding: "30px",
                 display: "flex",
                 flexDirection: "column",
                 gap: "16px",
-                background: "rgba(255,255,255,.02)",
+                background: "#FFFFFF",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#5EE3F5", fontSize: "13px" }}>L1</span>
-              <h3 style={{ margin: "0", fontSize: "26px", fontWeight: "400", color: "#FFFFFF" }}>AI Screening</h3>
-              <p style={{ margin: "0", color: "#A7B5CF", lineHeight: "1.6" }}>
+              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#2457E8", fontSize: "13px" }}>L1</span>
+              <h3 style={{ margin: "0", fontSize: "26px", fontWeight: "400", color: "#0B1736" }}>AI Screening</h3>
+              <p style={{ margin: "0", color: "#475569", lineHeight: "1.6" }}>
                 Fully automated. For routine, lower-risk, high-volume checks.
               </p>
               <ul
@@ -125,22 +86,16 @@ export default function ServiceLevelsContent() {
                   gap: "14px",
                 }}
               >
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Sanctions, PEP, adverse media, litigation and registry checks</span>
                 </li>
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Sourced findings in minutes</span>
                 </li>
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Ideal for onboarding and bulk rescreening</span>
                 </li>
               </ul>
@@ -148,18 +103,18 @@ export default function ServiceLevelsContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(94,227,245,.45)",
+                border: "1px solid rgba(14,165,200,.45)",
                 borderRadius: "20px",
                 padding: "30px",
                 display: "flex",
                 flexDirection: "column",
                 gap: "16px",
-                background: "rgba(94,227,245,.04)",
+                background: "rgba(14,165,200,.04)",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#5EE3F5", fontSize: "13px" }}>L2</span>
-              <h3 style={{ margin: "0", fontSize: "26px", fontWeight: "400", color: "#FFFFFF" }}>Analyst Review</h3>
-              <p style={{ margin: "0", color: "#A7B5CF", lineHeight: "1.6" }}>
+              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#2457E8", fontSize: "13px" }}>L2</span>
+              <h3 style={{ margin: "0", fontSize: "26px", fontWeight: "400", color: "#0B1736" }}>Analyst Review</h3>
+              <p style={{ margin: "0", color: "#475569", lineHeight: "1.6" }}>
                 AI research checked line by line by a certified analyst.
               </p>
               <ul
@@ -172,28 +127,20 @@ export default function ServiceLevelsContent() {
                   gap: "14px",
                 }}
               >
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Everything in L1</span>
                 </li>
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Matches confirmed or discarded by an analyst</span>
                 </li>
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Borderline items resolved by a human</span>
                 </li>
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Written conclusion, ready for audit</span>
                 </li>
               </ul>
@@ -201,18 +148,18 @@ export default function ServiceLevelsContent() {
             <div
               className="card"
               style={{
-                border: "1px solid rgba(160,190,255,.14)",
+                border: "1px solid rgba(27,58,107,.14)",
                 borderRadius: "20px",
                 padding: "30px",
                 display: "flex",
                 flexDirection: "column",
                 gap: "16px",
-                background: "rgba(255,255,255,.02)",
+                background: "#FFFFFF",
               }}
             >
-              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#5EE3F5", fontSize: "13px" }}>L3</span>
-              <h3 style={{ margin: "0", fontSize: "26px", fontWeight: "400", color: "#FFFFFF" }}>Full Investigation</h3>
-              <p style={{ margin: "0", color: "#A7B5CF", lineHeight: "1.6" }}>
+              <span style={{ fontFamily: "var(--font-mono), monospace", color: "#2457E8", fontSize: "13px" }}>L3</span>
+              <h3 style={{ margin: "0", fontSize: "26px", fontWeight: "400", color: "#0B1736" }}>Full Investigation</h3>
+              <p style={{ margin: "0", color: "#475569", lineHeight: "1.6" }}>
                 Led by a senior investigator for complex or high-stakes cases.
               </p>
               <ul
@@ -225,28 +172,20 @@ export default function ServiceLevelsContent() {
                   gap: "14px",
                 }}
               >
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Everything in L2</span>
                 </li>
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Manual registry, court and archive research</span>
                 </li>
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Source-language media research</span>
                 </li>
-                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#C9D4E6" }}>
-                  <span style={{ color: "#5EE3F5" }} aria-hidden="true">
-                    —
-                  </span>
+                <li style={{ display: "flex", gap: "12px", fontSize: "16px", lineHeight: "1.55", color: "#334155" }}>
+                  <span className="mk" aria-hidden="true" />
                   <span>Ownership and asset tracing across jurisdictions</span>
                 </li>
               </ul>
@@ -254,27 +193,22 @@ export default function ServiceLevelsContent() {
           </div>
         </div>
       </section>
-      <section style={{ borderTop: "1px solid rgba(160,190,255,.08)", position: "relative" }}>
+      <section className="alt" style={{ borderTop: "1px solid rgba(27,58,107,.08)" }}>
+        <div className="wrap" style={{ paddingTop: "clamp(51px, 7.0vw, 88px)", paddingBottom: "clamp(51px, 7.0vw, 88px)" }}>
+          <LevelFinder />
+        </div>
+      </section>
+      <section style={{ borderTop: "1px solid rgba(27,58,107,.08)", position: "relative" }}>
         <div
           className="wrap"
-          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "96px", paddingBottom: "96px" }}
+          style={{ display: "flex", flexDirection: "column", gap: "36px", paddingTop: "clamp(56px, 7.7vw, 96px)", paddingBottom: "clamp(56px, 7.7vw, 96px)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            <h2
-              style={{
-                margin: "0",
-                fontSize: "40px",
-                lineHeight: "1.1",
-                fontWeight: "300",
-                letterSpacing: "-0.03em",
-                color: "#FFFFFF",
-                maxWidth: "820px",
-              }}
-            >
+            <h2 className="t-sec">
               Choosing a level
             </h2>
           </div>
-          <div style={{ borderTop: "1px solid rgba(160,190,255,.12)" }}>
+          <div style={{ borderTop: "1px solid rgba(27,58,107,.12)" }}>
             <Faq path="/service-levels" />
           </div>
         </div>
@@ -282,9 +216,9 @@ export default function ServiceLevelsContent() {
       <section
         style={{
           position: "relative",
-          borderTop: "1px solid rgba(160,190,255,.08)",
-          paddingTop: "110px",
-          paddingBottom: "110px",
+          borderTop: "1px solid rgba(27,58,107,.08)",
+          paddingTop: "clamp(64px, 8.8vw, 110px)",
+          paddingBottom: "clamp(64px, 8.8vw, 110px)",
         }}
       >
         <div
@@ -304,57 +238,26 @@ export default function ServiceLevelsContent() {
           className="wrap"
           style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: "22px" }}
         >
-          <h2
-            style={{
-              margin: "0",
-              fontSize: "46px",
-              lineHeight: "1.08",
-              fontWeight: "300",
-              letterSpacing: "-0.03em",
-              color: "#FFFFFF",
-              maxWidth: "760px",
-            }}
-          >
+          <h2 className="t-sec">
             Ready to see it on your own subjects?
           </h2>
           <p
             style={{
               margin: "0",
               fontSize: "18px",
-              color: "#A7B5CF",
+              color: "#475569",
               maxWidth: "600px",
               lineHeight: "1.6",
-              fontWeight: "300",
+              fontWeight: 400,
             }}
           >
             Tell us what you screen today. We will set up a demo on real cases from your industry.
           </p>
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center" }}>
-            <a
-              href="/contact"
-              style={{
-                background: "linear-gradient(135deg,#1F5BFF,#2F7BFF)",
-                color: "#FFFFFF",
-                fontSize: "15px",
-                fontWeight: "600",
-                padding: "15px 26px",
-                borderRadius: "999px",
-                boxShadow: "0 8px 30px rgba(31,91,255,.45)",
-              }}
-            >
+            <a href="/contact/" className="btn-primary">
               Request a demo
             </a>
-            <a
-              href="/contact"
-              style={{
-                border: "1px solid rgba(160,190,255,.25)",
-                color: "#E8EEFA",
-                fontSize: "15px",
-                fontWeight: "500",
-                padding: "14px 26px",
-                borderRadius: "999px",
-              }}
-            >
+            <a href="/contact/" className="btn-ghost">
               Talk to our team
             </a>
           </div>

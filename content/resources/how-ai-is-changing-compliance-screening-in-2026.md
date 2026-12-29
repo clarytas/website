@@ -1,10 +1,14 @@
 ---
 title: "How AI Is Changing Compliance Screening in 2026"
-description: "Not long ago, the prevailing attitude toward AI in compliance and due diligence was cautious skepticism."
+description: "How compliance teams use AI for screening in 2026, where it saves time, where it still fails, and why human review remains part of the process."
+seoTitle: "AI in Compliance Screening in 2026 | Clarytas"
+seoDescription: "How compliance teams use AI for screening in 2026, where it saves time, where it still fails, and why human review remains part of the process."
 date: 2026-08-31
 updated: 2026-08-31
 category: "AI in Due Diligence"
-related: ["/platform", "/service-levels", "/glossary/sanctions-screening"]
+image: "/blog/ai-screening.jpg"
+imageAlt: "Data on several screens, seen through a pair of glasses"
+related: ["/solutions/sanctions-pep-screening", "/platform", "/service-levels", "/glossary/sanctions-screening"]
 # Migrated from https://clarytas.com/how-ai-is-changing-compliance-screening-in-2026/
 ---
 Not long ago, the prevailing attitude toward AI in compliance and due diligence was cautious skepticism. Financial institutions and corporates were watching the technology from a distance, running pilots quietly, and hedging their public positions. The consensus among compliance professionals was that AI might eventually have a role in the space, but that the risks, namely hallucinated outputs, regulatory uncertainty, lack of auditability, made meaningful adoption premature.

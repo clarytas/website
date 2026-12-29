@@ -2,6 +2,7 @@
 # Copy this file, rename it (the file name becomes the URL: my-article.md -> /resources/my-article/)
 # and remove the leading underscore. Files starting with "_" are never published.
 title: "KYB vs KYC: what is the difference?"
+seoTitle: "KYB vs. KYC: Key Differences | Clarytas"   # optional: title in search results, under 60 characters
 description: "One or two sentences shown under the title, in search results and on the article card (under 155 characters)."
 date: 2026-12-21          # publication date, YYYY-MM-DD
 updated: 2026-12-21       # optional: last update, shown on the page

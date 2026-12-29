@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const p = getPost(slug);
   if (!p) return {};
-  const m = pageMeta(`/resources/${slug}`, `${p.title} | Clarytas`, p.description);
+  const m = pageMeta(`/resources/${slug}`, p.seoTitle || `${p.title} | Clarytas`, p.seoDescription || p.description);
   return { ...m, openGraph: { ...m.openGraph, type: "article", publishedTime: p.date, modifiedTime: p.updated || p.date, images: [p.image || "/og.png"] } };
 }
 
