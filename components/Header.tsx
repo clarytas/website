@@ -8,12 +8,25 @@ import { MENU } from "@/lib/info";
 // Main menu: Platform, Solutions, Industries, Resources, Company. Edit the entries in lib/info.ts (MENU).
 const norm = (p: string) => p.replace(/\/$/, "") || "/";
 
+const dropFocus = (nav: HTMLElement) => {
+  const el = document.activeElement;
+  if (el instanceof HTMLElement && nav.contains(el)) el.blur();
+};
+
 export default function Header() {
   const path = norm(usePathname() || "/");
   const mobile = useRef<HTMLDetailsElement>(null);
   useEffect(() => {
     if (mobile.current) mobile.current.open = false;
   }, [path]);
+  // Phone menu: a tap outside it closes it.
+  useEffect(() => {
+    const close = (e: PointerEvent) => {
+      if (mobile.current?.open && !mobile.current.contains(e.target as Node)) mobile.current.open = false;
+    };
+    document.addEventListener("pointerdown", close);
+    return () => document.removeEventListener("pointerdown", close);
+  }, []);
 
   const groups = MENU.map((m) =>
     m.label === "Industries"
@@ -28,7 +41,16 @@ export default function Header() {
         <Link href="/" aria-label="Clarytas home" className="hd-logo">
           <img src="/brand/clarytas-logo-dark.png" alt="Clarytas" width={198} height={44} />
         </Link>
-        <nav className="hd-nav" aria-label="Main">
+        {/* The mouse never leaves focus behind in the menu, otherwise a clicked menu would stay open. */}
+        <nav
+          className="hd-nav"
+          aria-label="Main"
+          onMouseDown={(e) => {
+            e.preventDefault();
+            dropFocus(e.currentTarget);
+          }}
+          onMouseLeave={(e) => dropFocus(e.currentTarget)}
+        >
           {groups.map((m) => (
             <div className="dd" key={m.label}>
               <Link href={m.href} className="hd-top" aria-current={activeGroup(m) ? "page" : undefined}>
@@ -57,10 +79,20 @@ export default function Header() {
                 <path d="M4 7h16M4 12h16M4 17h16" />
               </svg>
             </summary>
-            <div className="mp hd-mp">
+            <div
+              className="mp hd-mp"
+              onClick={(e) => {
+                if ((e.target as HTMLElement).closest("a") && mobile.current) mobile.current.open = false;
+              }}
+            >
               {groups.map((m) => (
-                <details key={m.label} className="hd-mg">
-                  <summary>{m.label}</summary>
+                <details key={m.label} className="hd-mg" name="hd-mg">
+                  <summary>
+                    {m.label}
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                      <path d="M6 9l6 6 6-6" />
+                    </svg>
+                  </summary>
                   {(m.groups || []).map((g) => (
                     <Link key={g.href} href={g.href + "/"}>{g.label}</Link>
                   ))}
