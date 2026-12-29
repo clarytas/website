@@ -108,7 +108,7 @@ export default function ContactForm() {
         <input id="c-website" name="website" type="text" tabIndex={-1} autoComplete="off" />
       </div>
       <label htmlFor="c-ok" style={{ display: "flex", gap: "10px", alignItems: "flex-start", fontSize: "14px", color: "#475569", lineHeight: 1.5 }}>
-        <input id="c-ok" name="consent" value="yes" type="checkbox" required style={{ width: "20px", height: "20px", margin: "1px 0 0", accentColor: "#1F5BFF" }} />
+        <input id="c-ok" name="consent" value="yes" type="checkbox" required style={{ width: "20px", height: "20px", flexShrink: 0, margin: "1px 0 0", accentColor: "#1F5BFF" }} />
         <span>
           I agree that Clarytas may use these details to reply to my request. See our <a href="/privacy/">privacy notice</a>.
         </span>
