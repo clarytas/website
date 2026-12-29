@@ -71,6 +71,8 @@ De mână, dacă e nevoie: `npm run build`, apoi se urcă **conținutul** lui `o
 
 Fișierele sunt în `public/film/`, fereastra în `components/HeroFilm.tsx`. Pentru un film nou se schimbă numărul din nume (`platform-2`), fiindcă browserele păstrează o lună fișierele vechi.
 
+Cele două carduri din secțiunea „Agentic AI” nu sunt filme: sunt animate în pagină, din `components/AgenticScenes.tsx` (pașii și textele) și `components/SourceLand.tsx` (relieful cu puncte). Se testează pe calculator, pe telefon și cu „Reduce motion” pornit, când apare doar imaginea finală.
+
 Vechiul WordPress este în `wordpress-vechi`, în afara lui `public_html`. Nu se repune live.
 
 ### Paginile Developers
