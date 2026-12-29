@@ -402,6 +402,11 @@ ul:has(> li > .mk){background:#FFFFFF;border:1px solid rgba(27,58,107,.12);borde
 @media (max-width:1060px){.hero-row{min-height:0}.hero-land{position:relative;height:clamp(440px,75vw,620px);margin-top:-200px}}
 @media (max-width:900px){.hero-row{margin-top:-24px}.hero-text h1{font-size:clamp(38px,6.2vw,68px)!important}.hero-land{margin-top:-64px}}
 @media (max-width:480px){.hero-land{margin-top:-36px}}
+/* ---- Film of the platform on the homepage ---- */
+.hero-film{position:relative;border-radius:16px;overflow:hidden;background:#EEF3FB;box-shadow:0 0 0 1px rgba(27,58,107,.22),0 30px 90px rgba(31,91,255,.28),0 20px 60px rgba(15,30,70,.12)}
+.hero-film video{display:block;width:100%;height:auto;aspect-ratio:1000/476;object-fit:cover}
+.hero-film button{position:absolute;right:12px;bottom:12px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(27,58,107,.16);border-radius:50%;background:rgba(255,255,255,.86);color:#334155;cursor:pointer;opacity:.75;transition:opacity .2s}
+.hero-film button:hover,.hero-film button:focus-visible{opacity:1}
 /* ---- "Ask Clarytas" button ---- */
 .as-root{position:fixed;right:24px;bottom:24px;z-index:50;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
 /* ---- Phones ---- */
@@ -414,12 +419,7 @@ ul:has(> li > .mk){background:#FFFFFF;border:1px solid rgba(27,58,107,.12);borde
 .hd-cta{font-size:13px;padding:10px 14px}.hd-burger{margin-left:2px}
 .mods-grid{grid-template-columns:1fr;gap:10px}
 .mod{display:grid;grid-template-columns:24px 1fr;column-gap:14px;row-gap:3px;padding:16px 18px}.mod svg{grid-row:span 2;margin-top:2px}.mod b{font-size:16px}
-.kx-app{height:auto!important}
-.kx-side{display:none!important}
-.kx-card{flex-direction:column;align-items:stretch!important;padding:6px 10px 10px!important}
-.kx-card>div:first-child{margin:0 auto}
-.kx-res{flex:none!important;}
-.kx-sub{display:none}
+.hero-film button{width:32px;height:32px;right:8px;bottom:8px}
 .rw-globe{flex-direction:column;min-height:0!important;gap:14px;flex-basis:100%!important}
 .rw-head{position:static!important;order:-1;align-self:flex-start;min-height:72px}
 .rw-key{position:static!important;gap:8px 14px!important}
